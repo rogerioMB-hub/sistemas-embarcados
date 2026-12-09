@@ -13,7 +13,7 @@
 - [x] IDs dos vídeos do Módulo 1 aplicados.
 - [x] Aula 1.2: vídeos mantidos inteiros (nota: 2#6 foca no binário a partir de 1:40).
 - [ ] Validar a ferramenta `ferramentas/conversor-bases.html`.
-- [ ] Banner (`assets/banner.png`) — o README referencia e a imagem ainda não existe (aparece quebrada).
+- [x] Banner provisório (Pillow, estilo dos minicursos). Pode ser trocado por versão do Gemini/ChatGPT.
 - [ ] Criar o repositório no GitHub e confirmar o nome (`sistemas-embarcados`?).
 - [ ] Lista de exercícios do Módulo 1 com gabarito.
 
@@ -45,6 +45,12 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 - Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aguardando aprovação** antes das demais.
 - Wokwi no Módulo 2: **em aberto** — não verificado se um projeto só com portas lógicas roda sem placa/aba de código. A aula 2.2 usa o simulador próprio; decisão com o professor.
 - Barras de negação nas aulas: usar `<span class="ov">…</span>` (CSS em `assets/css/style.scss`). Aparece no site (Pages); na visualização do GitHub a barra não aparece.
+
+## Decisões do professor (09/12, 15:39)
+- Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅
+- Wokwi no Módulo 2: seguir com o simulador próprio. ✅
+- Adaptar o Módulo 1 ao novo padrão. ✅ (próxima tarefa)
+- Professor vai procurar: IDs dos vídeos Dúvidas #03 e Tinkercad; edições dos livros na biblioteca.
 
 ## Novas diretrizes (09/12/2026)
 - Acessibilidade TDAH/TEA (DUA), desenhos SVG, animações controladas pelo aluno, referências verificadas — ver GUIA-CONSTRUCAO.
