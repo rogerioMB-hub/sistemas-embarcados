@@ -4,7 +4,10 @@ Referências gerais usadas na disciplina. Cada aula lista as suas próprias refe
 
 > Regra: só entram aqui obras **verificadas** (dados conferidos em catálogo ou na página da editora/periódico). Itens marcados com ⚠️ precisam ter a edição confirmada pelo professor com o exemplar da biblioteca.
 
-## Livros-texto
+## Livros-texto (leitura recomendada)
+
+> Indicados pelo professor. As aulas são escritas com palavras próprias e não reproduzem trechos desses livros.
+
 
 - IDOETA, Ivan Valeije; CAPUANO, Francisco Gabriel. **Elementos de eletrônica digital**. 40. ed. São Paulo: Érica, 2008. ⚠️ *confirmar a edição disponível na biblioteca do campus (há edições mais novas, ex.: 41. ed.)*
 - TOCCI, Ronald J.; WIDMER, Neal S.; MOSS, Gregory L. **Digital systems: principles and applications**. 12. ed. Upper Saddle River: Pearson, 2017. ISBN 978-0-13-422013-0. ⚠️ *edição em português: Sistemas digitais: princípios e aplicações (Pearson) — confirmar edição e ano com o exemplar da biblioteca*

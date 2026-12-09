@@ -16,7 +16,6 @@
   <path class="c" d="M70 50 H110 A40 40 0 0 1 110 130 H70 Z"/>
   <line class="f" x1="150" y1="90" x2="190" y2="90"/><text class="l" x="196" y="96">S</text>
   <text class="e" x="95" y="172" text-anchor="middle">S = A·B</text>
-  <text class="m" x="95" y="194" text-anchor="middle">CI 7408</text>
   <!-- OU -->
   <text class="n" x="355" y="28" text-anchor="middle">OU (OR)</text>
   <line class="f" x1="280" y1="70" x2="334" y2="70"/><line class="f" x1="280" y1="110" x2="334" y2="110"/>
@@ -24,7 +23,6 @@
   <path class="c" d="M320 50 Q343 90 320 130 Q385 130 415 90 Q385 50 320 50 Z"/>
   <line class="f" x1="415" y1="90" x2="450" y2="90"/><text class="l" x="456" y="96">S</text>
   <text class="e" x="355" y="172" text-anchor="middle">S = A + B</text>
-  <text class="m" x="355" y="194" text-anchor="middle">CI 7432</text>
   <!-- NÃO -->
   <text class="n" x="615" y="28" text-anchor="middle">NÃO (NOT)</text>
   <line class="f" x1="540" y1="90" x2="580" y2="90"/><text class="l" x="522" y="96">A</text>
@@ -33,5 +31,4 @@
   <text class="e" x="600" y="172" text-anchor="middle">S = </text>
   <text class="e" x="632" y="172" text-anchor="middle">A</text>
   <line x1="624" y1="152" x2="640" y2="152" stroke="#1d2b4f" stroke-width="2"/>
-  <text class="m" x="615" y="194" text-anchor="middle">CI 7404</text>
 </svg>

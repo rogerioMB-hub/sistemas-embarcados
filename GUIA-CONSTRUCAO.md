@@ -53,6 +53,8 @@ Front matter Jekyll → ⏱️ tempo + 📋 roteiro → 🎯 **Objetivos** → �
 
 Desenhos da aula ficam em `assets/img/moduloN/` (SVG).
 
+**Barra de negação:** escrever `<span class="ov">A</span>` ou `<span class="ov">A + B</span>` (aninhável). O estilo está em `assets/css/style.scss`. Não usar o caractere combinante (A̅) — não funciona sobre grupos.
+
 ### Módulo 4 (prática)
 Mesma estrutura dos minicursos: Objetivos → Conceito → Circuito → `diagram.json` → Código → Experimento → Desafio → Resumo → navegação.
 

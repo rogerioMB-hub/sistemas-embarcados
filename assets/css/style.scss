@@ -1,0 +1,14 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Barra de negação (NÃO) — funciona sobre uma letra ou um grupo:
+   <span class="ov">A</span>   <span class="ov">A + B</span>
+   Barras aninhadas: <span class="ov"><span class="ov">A</span>·B</span> */
+.ov {
+  display: inline-block;
+  border-top: 0.1em solid currentColor;
+  padding-top: 0.08em;
+  line-height: 1.1;
+}
