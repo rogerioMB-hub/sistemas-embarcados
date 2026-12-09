@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧰 Gerador de tabela verdade</title>
+<style>
+  :root{--bg:#0f1e3a;--card:#16294d;--line:#2b4577;--txt:#e8eefc;--muted:#a9bce0;--acc:#3ddc84;--hl:#ffd166;--zero:#7f93bd}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;font-size:17px}
+  main{max-width:900px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+  h2{font-size:1.08rem;margin:0 0 10px;color:var(--hl)}
+  .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+  .tabs button{font:inherit;padding:10px 16px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer}
+  .tabs button[aria-selected="true"]{border-color:var(--acc);color:var(--acc);font-weight:700}
+  label{display:block;font-size:.9rem;color:var(--muted);margin-bottom:4px}
+  input[type=text]{font:inherit;font-family:ui-monospace,Consolas,monospace;font-size:1.25rem;width:100%;padding:10px 12px;border-radius:8px;border:2px solid var(--line);background:#0b1730;color:var(--txt);text-transform:uppercase}
+  input[type=text]:focus,button:focus-visible,select:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+  select{font:inherit;padding:8px 10px;border-radius:8px;border:2px solid var(--line);background:#0b1730;color:var(--txt)}
+  .hint{color:var(--muted);font-size:.9rem;margin:8px 0 0}
+  .hint code,.ref code{background:#0b1730;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--txt)}
+  .eq{font-family:"Times New Roman",Georgia,serif;font-size:1.7rem;margin:12px 0 0;letter-spacing:.03em}
+  .ov{display:inline-block;border-top:2px solid currentColor;padding-top:2px;margin-top:3px;line-height:1.1}
+  .err{color:#ff8a8a;font-weight:600;font-size:1rem;font-family:system-ui,sans-serif}
+  .exemplos{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .exemplos button{font:inherit;font-size:.9rem;font-family:ui-monospace,Consolas,monospace;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer}
+  .row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+  .chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--txt)}
+  table{border-collapse:collapse;font-family:ui-monospace,Consolas,monospace;font-size:1.05rem;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:6px 12px;text-align:center;min-width:2.6em}
+  th{background:#0b1730;color:var(--muted);font-weight:600;font-family:"Times New Roman",Georgia,serif;font-size:1.1rem}
+  th.out{color:var(--acc)}
+  td.v0{color:var(--zero)} td.v1{color:var(--txt);font-weight:700}
+  td.out{background:#10301f}
+  td.out.v1{color:var(--acc)}
+  td.n{color:var(--muted);font-size:.85rem}
+  th.sep,td.sep{border-left:3px solid var(--hl)}
+  .scroll{overflow-x:auto}
+  .cell{font:inherit;font-family:ui-monospace,Consolas,monospace;font-size:1.05rem;width:3em;padding:4px 0;border-radius:6px;border:2px solid var(--line);background:#0b1730;color:var(--zero);cursor:pointer}
+  .cell[aria-pressed="true"]{color:#08160e;background:var(--acc);border-color:var(--acc);font-weight:700}
+  .termos{font-family:"Times New Roman",Georgia,serif;font-size:1.25rem;margin:6px 0}
+  .termos li{margin:4px 0}
+  .ref{color:var(--muted);font-size:.85rem;margin-top:22px}
+  .leg{display:flex;flex-wrap:wrap;gap:14px;font-size:.88rem;color:var(--muted);margin-top:8px}
+  .sr{position:absolute;left:-9999px}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <h1>🧰 Gerador de tabela verdade</h1>
+  <p class="sub">Digite uma equação e veja a tabela verdade — ou monte a tabela e veja a equação.</p>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-eq" aria-selected="true" aria-controls="painel-eq">Equação → Tabela</button>
+    <button role="tab" id="tab-tv" aria-selected="false" aria-controls="painel-tv">Tabela → Equação</button>
+  </div>
+
+  <!-- ===================== MODO 1 ===================== -->
+  <section id="painel-eq" role="tabpanel" aria-labelledby="tab-eq">
+    <div class="card">
+      <label for="expr">Equação lógica</label>
+      <input type="text" id="expr" value="A.B + C'" autocomplete="off" spellcheck="false" aria-describedby="como">
+      <p class="hint" id="como">
+        E: <code>.</code> &nbsp;·&nbsp; OU: <code>+</code> &nbsp;·&nbsp; NÃO: <code>'</code> depois da letra ou do parêntese
+        (<code>A'</code>, <code>(A+B)'</code>) &nbsp;·&nbsp; variáveis: letras <code>A</code> a <code>E</code>
+      </p>
+      <div class="exemplos" aria-label="Exemplos">
+        <button>A.B</button><button>A+B</button><button>A'</button><button>A.B + C'</button>
+        <button>(A+B)'</button><button>A'.B'</button><button>A.B' + A'.B</button><button>(A+B).(C+D)</button>
+      </div>
+      <div class="eq" id="eq-bonita" aria-live="polite"></div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="interm"> Mostrar colunas intermediárias (passo a passo)</label>
+      </div>
+      <div class="scroll"><div id="tv1"></div></div>
+      <div class="leg" id="leg1"></div>
+    </div>
+  </section>
+
+  <!-- ===================== MODO 2 ===================== -->
+  <section id="painel-tv" role="tabpanel" aria-labelledby="tab-tv" hidden>
+    <div class="card">
+      <div class="row">
+        <label for="nvars" style="margin:0">Número de variáveis</label>
+        <select id="nvars"><option>2</option><option selected>3</option><option>4</option></select>
+        <span class="hint" style="margin:0">Clique na coluna <b>S</b> para trocar 0 ↔ 1.</span>
+      </div>
+      <div class="scroll"><div id="tv2"></div></div>
+    </div>
+
+    <div class="card">
+      <h2>Soma de produtos</h2>
+      <div id="sdp" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <p class="ref">Notação usual nos livros de eletrônica digital: E = <code>·</code>, OU = <code>+</code>, NÃO = barra sobre a variável.
+  Ordem de prioridade: <b>NÃO</b>, depois <b>E</b>, depois <b>OU</b> (os parênteses mudam a ordem).<br>
+  Material de apoio — Sistemas Embarcados · IFRS Campus Rio Grande · Prof. Rogério Malta Branco</p>
+</main>
+
+<script>
+/* =========================================================
+   Analisador de expressões booleanas
+   Gramática (prioridade: NÃO > E > OU):
+     ou    := e ( '+' e )*
+     e     := nao ( ['.'] nao )*        -> E explícito "." ou implícito "AB"
+     nao   := base ( "'" )*
+     base  := VAR | '0' | '1' | '(' ou ')' | '/' base
+   ========================================================= */
+const VARS_OK = "ABCDE";
+
+function tokens(txt) {
+  const t = [];
+  for (const c0 of txt.toUpperCase()) {
+    const c = c0 === "·" || c0 === "*" ? "." : (c0 === "’" || c0 === "´" ? "'" : c0);
+    if (c === " ") continue;
+    if (VARS_OK.includes(c) || "01+.'()/".includes(c)) t.push(c);
+    else throw new Error(`O símbolo "${c0}" não é reconhecido. Use letras A a E, . + ' ( )`);
+  }
+  return t;
+}
+
+function analisa(txt) {
+  const t = tokens(txt);
+  if (!t.length) throw new Error("Digite uma equação.");
+  let i = 0;
+  const ver = () => t[i];
+  const come = c => { if (t[i] !== c) throw new Error(c === ")" ? "Falta fechar um parêntese ')'." : `Esperava "${c}".`); i++; };
+  const iniciaBase = c => c !== undefined && (VARS_OK.includes(c) || c === "0" || c === "1" || c === "(" || c === "/");
+
+  function ou() {
+    let n = e();
+    while (ver() === "+") { i++; if (!iniciaBase(ver())) throw new Error("Depois do '+' falta um termo."); n = {op: "+", a: n, b: e()}; }
+    return n;
+  }
+  function e() {
+    let n = nao();
+    while (ver() === "." || iniciaBase(ver())) {
+      if (ver() === ".") { i++; if (!iniciaBase(ver())) throw new Error("Depois do '.' falta um termo."); }
+      n = {op: ".", a: n, b: nao()};
+    }
+    return n;
+  }
+  function nao() {
+    let n = base();
+    while (ver() === "'") { i++; n = {op: "'", a: n}; }
+    return n;
+  }
+  function base() {
+    const c = ver();
+    if (c === undefined) throw new Error("A equação terminou antes do esperado.");
+    if (VARS_OK.includes(c)) { i++; return {v: c}; }
+    if (c === "0" || c === "1") { i++; return {k: +c}; }
+    if (c === "/") { i++; return {op: "'", a: base()}; }
+    if (c === "(") { i++; const n = ou(); come(")"); return {par: n}; }
+    if (c === ")") throw new Error("Há um ')' sem o '(' correspondente.");
+    throw new Error(`"${c}" está num lugar inesperado.`);
+  }
+  const arv = ou();
+  if (i < t.length) throw new Error(t[i] === ")" ? "Há um ')' sem o '(' correspondente." : `"${t[i]}" está num lugar inesperado.`);
+  return arv;
+}
+
+const tira = n => n.par ? tira(n.par) : n;
+function avalia(n, amb) {
+  if (n.par) return avalia(n.par, amb);
+  if (n.v) return amb[n.v];
+  if ("k" in n) return n.k;
+  if (n.op === "'") return 1 - avalia(n.a, amb);
+  if (n.op === ".") return avalia(n.a, amb) & avalia(n.b, amb);
+  return avalia(n.a, amb) | avalia(n.b, amb);
+}
+function variaveis(n, s = new Set()) {
+  if (n.par) variaveis(n.par, s);
+  else if (n.v) s.add(n.v);
+  else if (n.a) { variaveis(n.a, s); if (n.b) variaveis(n.b, s); }
+  return [...s].sort();
+}
+
+/* ---------- desenho com barra real ---------- */
+function html(n, pai) {
+  if (n.par) {
+    const dentro = html(n.par, "par");
+    return `(${dentro})`;
+  }
+  if (n.v) return n.v;
+  if ("k" in n) return String(n.k);
+  if (n.op === "'") {
+    const filho = tira(n.a);
+    // barra sobre o grupo inteiro: parênteses dispensáveis sob a barra
+    return `<span class="ov">${html(filho, "'")}</span>`;
+  }
+  const sim = n.op === "." ? "·" : " + ";
+  return html(n.a, n.op) + sim + html(n.b, n.op);
+}
+function texto(n) {           // versão em texto, para leitores de tela e cabeçalhos
+  if (n.par) return "(" + texto(n.par) + ")";
+  if (n.v) return n.v;
+  if ("k" in n) return String(n.k);
+  if (n.op === "'") return "NÃO(" + texto(tira(n.a)) + ")";
+  return texto(n.a) + (n.op === "." ? " E " : " OU ") + texto(n.b);
+}
+
+/* ---------- subexpressões para o passo a passo ---------- */
+function subexpr(n, lista = [], vistos = new Set()) {
+  const m = tira(n);
+  if (m.v || "k" in m) return lista;
+  subexpr(m.a, lista, vistos);
+  if (m.b) subexpr(m.b, lista, vistos);
+  const chave = html(m);
+  if (!vistos.has(chave)) { vistos.add(chave); lista.push(m); }
+  return lista;
+}
+
+/* ---------- linhas da tabela ---------- */
+function linhas(vars) {
+  const L = [];
+  for (let k = 0; k < 2 ** vars.length; k++) {
+    const amb = {};
+    vars.forEach((v, j) => amb[v] = (k >> (vars.length - 1 - j)) & 1);
+    L.push(amb);
+  }
+  return L;
+}
+
+/* =================== MODO 1 =================== */
+const $ = id => document.getElementById(id);
+function modo1() {
+  const txt = $("expr").value;
+  let arv;
+  try { arv = analisa(txt); }
+  catch (e) { $("eq-bonita").innerHTML = `<span class="err">⚠ ${e.message}</span>`; $("tv1").innerHTML = ""; $("leg1").innerHTML = ""; return; }
+
+  $("eq-bonita").innerHTML = `S = ${html(tira(arv))}<span class="sr"> (S = ${texto(tira(arv))})</span>`;
+  const vars = variaveis(arv);
+  const interm = $("interm").checked ? subexpr(arv).slice(0, -1) : [];
+  const L = linhas(vars);
+
+  let h = "<table><thead><tr><th class='n'>#</th>";
+  vars.forEach(v => h += `<th>${v}</th>`);
+  interm.forEach((s, j) => h += `<th class="${j === 0 ? "sep" : ""}">${html(s)}</th>`);
+  h += `<th class="out ${interm.length ? "" : "sep"}">S</th></tr></thead><tbody>`;
+  L.forEach((amb, k) => {
+    h += `<tr><td class="n">${k}</td>`;
+    vars.forEach(v => h += `<td class="v${amb[v]}">${amb[v]}</td>`);
+    interm.forEach((s, j) => { const r = avalia(s, amb); h += `<td class="v${r} ${j === 0 ? "sep" : ""}">${r}</td>`; });
+    const s = avalia(arv, amb);
+    h += `<td class="out v${s} ${interm.length ? "" : "sep"}">${s}</td></tr>`;
+  });
+  $("tv1").innerHTML = h + "</tbody></table>";
+  const n = vars.length;
+  $("leg1").innerHTML = n
+    ? `<span>${n} variáve${n > 1 ? "is" : "l"} → 2<sup>${n}</sup> = <b>${2 ** n} linhas</b></span>` +
+      (interm.length ? `<span>Colunas entre as barras amarelas: cálculo passo a passo, da esquerda para a direita.</span>` : "")
+    : "<span>Equação sem variáveis: o resultado é constante.</span>";
+}
+
+/* =================== MODO 2 =================== */
+let saidas = [0, 0, 0, 1, 0, 1, 1, 1];          // exemplo inicial: maioria de 3
+function modo2() {
+  const n = +$("nvars").value;
+  const vars = VARS_OK.slice(0, n).split("");
+  if (saidas.length !== 2 ** n) saidas = Array(2 ** n).fill(0);
+  const L = linhas(vars);
+
+  let h = "<table><thead><tr><th class='n'>#</th>";
+  vars.forEach(v => h += `<th>${v}</th>`);
+  h += "<th class='out sep'>S</th><th>termo</th></tr></thead><tbody>";
+  L.forEach((amb, k) => {
+    h += `<tr><td class="n">${k}</td>`;
+    vars.forEach(v => h += `<td class="v${amb[v]}">${amb[v]}</td>`);
+    h += `<td class="sep"><button class="cell" data-k="${k}" aria-pressed="${saidas[k] ? "true" : "false"}" aria-label="Linha ${k}: saída ${saidas[k]}">${saidas[k]}</button></td>`;
+    h += `<td>${saidas[k] ? termo(vars, amb) : ""}</td></tr>`;
+  });
+  $("tv2").innerHTML = h + "</tbody></table>";
+  $("tv2").querySelectorAll(".cell").forEach(b => b.onclick = () => { const k = +b.dataset.k; saidas[k] ^= 1; modo2(); $("tv2").querySelector(`[data-k="${k}"]`).focus(); });
+
+  const uns = L.map((amb, k) => [amb, k]).filter(([, k]) => saidas[k]);
+  let s;
+  if (!uns.length) s = `<p>Nenhuma linha com S = 1 → <b>S = 0</b> (sempre desligada).</p>`;
+  else if (uns.length === L.length) s = `<p>Todas as linhas com S = 1 → <b>S = 1</b> (sempre ligada).</p>`;
+  else {
+    s = `<p>1) Pegue só as linhas em que <b>S = 1</b>.<br>
+         2) Em cada uma, escreva um termo <b>E</b>: a variável que vale 1 entra normal; a que vale 0 entra <b>barrada</b>.<br>
+         3) Junte os termos com <b>OU</b> (+).</p><ul class="termos">`;
+    uns.forEach(([amb, k]) => s += `<li>linha ${k} (${vars.map(v => amb[v]).join("")}) → ${termo(vars, amb)}</li>`);
+    s += `</ul><p class="eq">S = ${uns.map(([amb]) => termo(vars, amb)).join(" + ")}</p>
+          <p class="hint">Essa equação ainda <b>não está simplificada</b>. Simplificar é o assunto das aulas 2.6 a 2.8 e dos Mapas de Karnaugh.</p>
+          <p><button class="cell" style="width:auto;padding:6px 12px;color:var(--txt)" id="conferir">Conferir no modo Equação → Tabela</button></p>`;
+  }
+  $("sdp").innerHTML = s;
+  const c = $("conferir");
+  if (c) c.onclick = () => {
+    $("expr").value = uns.map(([amb]) => vars.map(v => amb[v] ? v : v + "'").join(".")).join(" + ");
+    abre("eq");
+  };
+}
+function termo(vars, amb) {
+  return vars.map(v => amb[v] ? v : `<span class="ov">${v}</span>`).join("·");
+}
+
+/* =================== interface =================== */
+function abre(qual) {
+  $("tab-eq").setAttribute("aria-selected", qual === "eq");
+  $("tab-tv").setAttribute("aria-selected", qual === "tv");
+  $("painel-eq").hidden = qual !== "eq";
+  $("painel-tv").hidden = qual !== "tv";
+  qual === "eq" ? modo1() : modo2();
+}
+$("tab-eq").onclick = () => abre("eq");
+$("tab-tv").onclick = () => abre("tv");
+$("expr").addEventListener("input", modo1);
+$("interm").addEventListener("change", modo1);
+$("nvars").addEventListener("change", () => { saidas = []; modo2(); });
+document.querySelectorAll(".exemplos button").forEach(b => b.onclick = () => { $("expr").value = b.textContent; modo1(); });
+modo1();
+</script>
+</body>
+</html>

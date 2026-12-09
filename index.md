@@ -27,7 +27,7 @@ No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele
 | [1.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-4-qualquer-base-para-decimal) | De qualquer base para o decimal |
 
 ## Módulo 2 — Lógica combinatória
-*Em construção.*
+*Em construção.* Aula piloto: [2.2 — Portas E, OU e NÃO](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-2-portas-e-ou-nao) ⚠️ em validação
 
 ## Módulo 3 — Lógica sequencial
 *Em construção.*

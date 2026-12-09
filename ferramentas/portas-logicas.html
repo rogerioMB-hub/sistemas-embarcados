@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧰 Portas lógicas E, OU e NÃO — chaves, lâmpada e tabela verdade</title>
+<style>
+  :root{--bg:#0f1e3a;--card:#16294d;--line:#2b4577;--txt:#e8eefc;--muted:#a9bce0;--acc:#3ddc84;--hl:#ffd166;--off:#5b6f99;--fio:#9fb3d9}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;font-size:17px}
+  main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 18px}
+  .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+  .tabs button{font:inherit;padding:10px 18px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer}
+  .tabs button[aria-selected="true"]{border-color:var(--acc);color:var(--acc);font-weight:700}
+  button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+  h2{font-size:1.08rem;margin:0 0 10px;color:var(--hl)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:760px){.grid{grid-template-columns:1fr}}
+  .chaves{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .chave{font:inherit;font-size:1.05rem;padding:10px 16px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer;min-width:150px}
+  .chave[aria-pressed="true"]{border-color:var(--acc);background:#10301f}
+  .chave b{font-family:ui-monospace,Consolas,monospace}
+  svg{width:100%;height:auto;display:block}
+  .fio{stroke:var(--fio);stroke-width:3;fill:none}
+  .simb{stroke:var(--txt);stroke-width:3;fill:#0b1730}
+  .lbl{fill:var(--txt);font:600 15px system-ui,sans-serif}
+  .lbl-m{fill:var(--muted);font:13px system-ui,sans-serif}
+  .bit{font:700 18px ui-monospace,Consolas,monospace}
+  table{border-collapse:collapse;font-family:ui-monospace,Consolas,monospace;font-size:1.05rem}
+  th,td{border:1px solid var(--line);padding:6px 14px;text-align:center}
+  th{background:#0b1730;color:var(--muted)}
+  tr.atual td{background:#3a3210;color:var(--hl);font-weight:700}
+  .eq{font-family:"Times New Roman",Georgia,serif;font-size:1.6rem}
+  .ov{display:inline-block;border-top:2px solid currentColor;line-height:1.1;padding-top:2px}
+  .frase{font-size:1.05rem;margin-top:10px}
+  .ref{color:var(--muted);font-size:.85rem;margin-top:22px}
+  .estado{font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>🧰 Portas lógicas: E, OU e NÃO</h1>
+  <p class="sub">Ligue e desligue as chaves. Compare o circuito elétrico, a porta lógica e a tabela verdade — os três dizem a mesma coisa.</p>
+
+  <div class="tabs" role="tablist" aria-label="Escolha a porta">
+    <button role="tab" data-p="E" aria-selected="true">Porta E</button>
+    <button role="tab" data-p="OU" aria-selected="false">Porta OU</button>
+    <button role="tab" data-p="NAO" aria-selected="false">Porta NÃO</button>
+  </div>
+
+  <div class="card">
+    <div class="chaves" id="chaves"></div>
+    <div class="grid">
+      <div>
+        <h2>1. Circuito com chaves e lâmpada</h2>
+        <div id="circ"></div>
+      </div>
+      <div>
+        <h2>2. Porta lógica</h2>
+        <div id="porta"></div>
+      </div>
+    </div>
+    <p class="frase" id="frase" aria-live="polite"></p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>3. Tabela verdade</h2>
+      <div id="tv"></div>
+      <p class="lbl-m" style="fill:none;color:var(--muted);font-size:.9rem;margin:8px 0 0">A linha amarela é a situação atual das chaves.</p>
+    </div>
+    <div class="card">
+      <h2>4. Equação</h2>
+      <p class="eq" id="eq"></p>
+      <p id="leitura"></p>
+    </div>
+  </div>
+
+  <p class="ref">Convenção: chave <b>fechada</b> = 1, chave <b>aberta</b> = 0; lâmpada <b>acesa</b> = 1, <b>apagada</b> = 0.<br>
+  Material de apoio — Sistemas Embarcados · IFRS Campus Rio Grande · Prof. Rogério Malta Branco</p>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+let porta = "E";
+const est = {A: 0, B: 0};
+
+const PORTAS = {
+  E:   {vars: ["A", "B"], f: (a, b) => a & b, eq: "S = A·B", leitura: "Lê-se: <b>S é igual a A E B</b>.",
+        frase: s => `A lâmpada só acende quando <b>A E B</b> estão fechadas. Agora ela está <span class="estado">${s ? "ACESA (S = 1)" : "APAGADA (S = 0)"}</span>.`},
+  OU:  {vars: ["A", "B"], f: (a, b) => a | b, eq: "S = A + B", leitura: "Lê-se: <b>S é igual a A OU B</b>.",
+        frase: s => `A lâmpada acende quando <b>A OU B</b> (ou as duas) estão fechadas. Agora ela está <span class="estado">${s ? "ACESA (S = 1)" : "APAGADA (S = 0)"}</span>.`},
+  NAO: {vars: ["A"], f: a => 1 - a, eq: 'S = <span class="ov">A</span>', leitura: "Lê-se: <b>S é igual a A barrado</b> (ou NÃO A). A saída é sempre o <b>inverso</b> da entrada.",
+        frase: s => `Fechar a chave A desvia a corrente e <b>apaga</b> a lâmpada: a saída é o contrário da entrada. Agora ela está <span class="estado">${s ? "ACESA (S = 1)" : "APAGADA (S = 0)"}</span>.`}
+};
+
+/* ---------- desenhos ---------- */
+function chaveSVG(x, y, fechada, nome, vertical) {
+  // chave horizontal de (x,y) a (x+50,y); vertical de (x,y) a (x,y+50)
+  const cor = fechada ? "var(--acc)" : "var(--txt)";
+  let linha;
+  if (!vertical) linha = fechada ? `<line x1="${x+6}" y1="${y}" x2="${x+44}" y2="${y}" stroke="${cor}" stroke-width="4"/>`
+                                 : `<line x1="${x+6}" y1="${y}" x2="${x+40}" y2="${y-22}" stroke="${cor}" stroke-width="4"/>`;
+  else linha = fechada ? `<line x1="${x}" y1="${y+6}" x2="${x}" y2="${y+44}" stroke="${cor}" stroke-width="4"/>`
+                       : `<line x1="${x}" y1="${y+6}" x2="${x+22}" y2="${y+40}" stroke="${cor}" stroke-width="4"/>`;
+  const p2 = vertical ? [x, y + 50] : [x + 50, y];
+  const lx = vertical ? x - 26 : x + 18, ly = vertical ? y + 30 : y + 26;
+  return `<circle cx="${x}" cy="${y}" r="4" fill="var(--txt)"/><circle cx="${p2[0]}" cy="${p2[1]}" r="4" fill="var(--txt)"/>${linha}
+          <text class="lbl" x="${lx}" y="${ly}">${nome}</text>`;
+}
+function lampada(x, y, acesa) {
+  return `<circle cx="${x}" cy="${y}" r="20" fill="${acesa ? "#ffd166" : "#0b1730"}" stroke="${acesa ? "#ffd166" : "var(--txt)"}" stroke-width="3"/>
+          <line x1="${x-13}" y1="${y-13}" x2="${x+13}" y2="${y+13}" stroke="${acesa ? "#5a4300" : "var(--txt)"}" stroke-width="2"/>
+          <line x1="${x+13}" y1="${y-13}" x2="${x-13}" y2="${y+13}" stroke="${acesa ? "#5a4300" : "var(--txt)"}" stroke-width="2"/>
+          <text class="lbl" x="${x+28}" y="${y+5}">L</text>`;
+}
+function bateria(x, y) { // vertical, + em cima
+  return `<line x1="${x-16}" y1="${y-6}" x2="${x+16}" y2="${y-6}" stroke="var(--txt)" stroke-width="3"/>
+          <line x1="${x-9}" y1="${y+6}" x2="${x+9}" y2="${y+6}" stroke="var(--txt)" stroke-width="5"/>
+          <text class="lbl-m" x="${x+22}" y="${y-2}">+</text><text class="lbl-m" x="${x+22}" y="${y+16}">pilha</text>`;
+}
+
+function circuito(s) {
+  const A = est.A, B = est.B;
+  let fios = "", extra = "";
+  if (porta === "E") {        // série
+    fios = `<path class="fio" d="M40 70 V30 H90 M140 30 H180 M230 30 H300 V60 M300 100 V150 H40 V100"/>`;
+    extra = chaveSVG(90, 30, A, "A") + chaveSVG(180, 30, B, "B") + lampada(300, 80, s) + bateria(40, 85);
+  } else if (porta === "OU") { // paralelo
+    fios = `<path class="fio" d="M40 70 V30 H110 M160 30 H220 M80 30 V100 H110 M160 100 H190 V30 M220 30 H300 V60 M300 100 V160 H40 V100"/>`;
+    extra = chaveSVG(110, 30, A, "A") + chaveSVG(110, 100, B, "B") + lampada(300, 80, s) + bateria(40, 85);
+  } else {                     // NÃO: chave em paralelo com a lâmpada, resistor em série
+    fios = `<path class="fio" d="M40 70 V30 H70 M120 30 H200 V55 M200 105 V150 H40 V100 M200 30 H300 V60 M300 100 V150 H200"/>
+            <rect x="70" y="20" width="50" height="20" fill="#0b1730" stroke="var(--txt)" stroke-width="3" rx="3"/><text class="lbl-m" x="78" y="60">resistor</text>`;
+    extra = chaveSVG(200, 55, A, "A", true) + lampada(300, 80, s) + bateria(40, 85);
+  }
+  const alt = porta === "E" ? "Pilha, chave A, chave B e lâmpada ligadas em série."
+            : porta === "OU" ? "Pilha e lâmpada; as chaves A e B estão em paralelo entre si."
+            : "Pilha, resistor e lâmpada em série; a chave A está em paralelo com a lâmpada.";
+  return `<svg viewBox="0 0 360 180" role="img" aria-label="${alt} Lâmpada ${s ? "acesa" : "apagada"}.">${fios}${extra}</svg>`;
+}
+
+function simbolo(s) {
+  const A = est.A, B = est.B;
+  const corIn = v => v ? "var(--acc)" : "var(--off)";
+  let corpo, entradas;
+  if (porta === "E") corpo = `<path class="simb" d="M110 30 H150 A40 40 0 0 1 150 110 H110 Z"/>`;
+  else if (porta === "OU") corpo = `<path class="simb" d="M105 30 Q128 70 105 110 Q170 110 200 70 Q170 30 105 30 Z"/>`;
+  else corpo = `<path class="simb" d="M110 30 L180 70 L110 110 Z"/><circle class="simb" cx="188" cy="70" r="8"/>`;
+  if (porta === "NAO")
+    entradas = `<line x1="30" y1="70" x2="110" y2="70" stroke="${corIn(A)}" stroke-width="4"/><text class="lbl" x="8" y="75">A</text>
+                <text class="bit" x="60" y="60" fill="${corIn(A)}">${A}</text>`;
+  else
+    entradas = `<line x1="30" y1="50" x2="${porta === "OU" ? 118 : 110}" y2="50" stroke="${corIn(A)}" stroke-width="4"/>
+                <line x1="30" y1="90" x2="${porta === "OU" ? 118 : 110}" y2="90" stroke="${corIn(B)}" stroke-width="4"/>
+                <text class="lbl" x="8" y="55">A</text><text class="lbl" x="8" y="95">B</text>
+                <text class="bit" x="60" y="42" fill="${corIn(A)}">${A}</text><text class="bit" x="60" y="82" fill="${corIn(B)}">${B}</text>`;
+  const xs = porta === "NAO" ? 196 : 190;
+  const nome = {E: "porta E (AND)", OU: "porta OU (OR)", NAO: "porta NÃO (NOT)"}[porta];
+  return `<svg viewBox="0 0 360 140" role="img" aria-label="Símbolo da ${nome}. Saída S = ${s}.">${entradas}${corpo}
+    <line x1="${xs}" y1="70" x2="290" y2="70" stroke="${corIn(s)}" stroke-width="4"/>
+    <circle cx="305" cy="70" r="13" fill="${s ? "var(--acc)" : "#0b1730"}" stroke="${corIn(s)}" stroke-width="3"/>
+    <text class="lbl" x="285" y="105">S = ${s}</text><text class="lbl-m" x="120" y="132">${nome}</text></svg>`;
+}
+
+function tabela() {
+  const P = PORTAS[porta];
+  let h = "<table><thead><tr>" + P.vars.map(v => `<th>${v}</th>`).join("") + "<th>S</th></tr></thead><tbody>";
+  const n = P.vars.length;
+  for (let k = 0; k < 2 ** n; k++) {
+    const bits = P.vars.map((v, j) => (k >> (n - 1 - j)) & 1);
+    const s = P.f(...bits);
+    const atual = P.vars.every((v, j) => est[v] === bits[j]);
+    h += `<tr class="${atual ? "atual" : ""}">${bits.map(b => `<td>${b}</td>`).join("")}<td>${s}</td></tr>`;
+  }
+  return h + "</tbody></table>";
+}
+
+function chaves() {
+  const P = PORTAS[porta];
+  $("chaves").innerHTML = P.vars.map(v =>
+    `<button class="chave" aria-pressed="${est[v] ? "true" : "false"}" data-v="${v}">Chave <b>${v}</b>: ${est[v] ? "fechada (1)" : "aberta (0)"}</button>`).join("");
+  $("chaves").querySelectorAll("button").forEach(b => b.onclick = () => { est[b.dataset.v] ^= 1; desenha(); $("chaves").querySelector(`[data-v="${b.dataset.v}"]`).focus(); });
+}
+
+function desenha() {
+  const P = PORTAS[porta];
+  const s = P.f(...P.vars.map(v => est[v]));
+  chaves();
+  $("circ").innerHTML = circuito(s);
+  $("porta").innerHTML = simbolo(s);
+  $("tv").innerHTML = tabela();
+  $("eq").innerHTML = P.eq;
+  $("leitura").innerHTML = P.leitura;
+  $("frase").innerHTML = P.frase(s);
+}
+
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  porta = b.dataset.p; est.A = 0; est.B = 0;
+  document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  desenha();
+});
+desenha();
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="t d">
+  <title id="t">Símbolos das portas E, OU e NÃO</title>
+  <desc id="d">Três símbolos lado a lado. Porta E: corpo em forma de D, entradas A e B à esquerda, saída S = A·B à direita. Porta OU: corpo curvo em forma de escudo, entradas A e B, saída S = A + B. Porta NÃO: triângulo com uma bolinha na ponta, entrada A, saída S = A barrado.</desc>
+  <style>
+    .c{fill:#eef4ff;stroke:#1d2b4f;stroke-width:3}
+    .f{stroke:#1d2b4f;stroke-width:3}
+    .l{font:600 18px system-ui,sans-serif;fill:#1d2b4f}
+    .n{font:700 20px system-ui,sans-serif;fill:#1d2b4f}
+    .e{font:22px "Times New Roman",Georgia,serif;fill:#1d2b4f}
+    .m{font:14px system-ui,sans-serif;fill:#5a6b8c}
+  </style>
+  <!-- E -->
+  <text class="n" x="95" y="28" text-anchor="middle">E (AND)</text>
+  <line class="f" x1="20" y1="70" x2="70" y2="70"/><line class="f" x1="20" y1="110" x2="70" y2="110"/>
+  <text class="l" x="2" y="76">A</text><text class="l" x="2" y="116">B</text>
+  <path class="c" d="M70 50 H110 A40 40 0 0 1 110 130 H70 Z"/>
+  <line class="f" x1="150" y1="90" x2="190" y2="90"/><text class="l" x="196" y="96">S</text>
+  <text class="e" x="95" y="172" text-anchor="middle">S = A·B</text>
+  <text class="m" x="95" y="194" text-anchor="middle">CI 7408</text>
+  <!-- OU -->
+  <text class="n" x="355" y="28" text-anchor="middle">OU (OR)</text>
+  <line class="f" x1="280" y1="70" x2="334" y2="70"/><line class="f" x1="280" y1="110" x2="334" y2="110"/>
+  <text class="l" x="262" y="76">A</text><text class="l" x="262" y="116">B</text>
+  <path class="c" d="M320 50 Q343 90 320 130 Q385 130 415 90 Q385 50 320 50 Z"/>
+  <line class="f" x1="415" y1="90" x2="450" y2="90"/><text class="l" x="456" y="96">S</text>
+  <text class="e" x="355" y="172" text-anchor="middle">S = A + B</text>
+  <text class="m" x="355" y="194" text-anchor="middle">CI 7432</text>
+  <!-- NÃO -->
+  <text class="n" x="615" y="28" text-anchor="middle">NÃO (NOT)</text>
+  <line class="f" x1="540" y1="90" x2="580" y2="90"/><text class="l" x="522" y="96">A</text>
+  <path class="c" d="M580 55 L645 90 L580 125 Z"/><circle class="c" cx="653" cy="90" r="8"/>
+  <line class="f" x1="661" y1="90" x2="695" y2="90"/><text class="l" x="700" y="96">S</text>
+  <text class="e" x="600" y="172" text-anchor="middle">S = </text>
+  <text class="e" x="632" y="172" text-anchor="middle">A</text>
+  <line x1="624" y1="152" x2="640" y2="152" stroke="#1d2b4f" stroke-width="2"/>
+  <text class="m" x="615" y="194" text-anchor="middle">CI 7404</text>
+</svg>

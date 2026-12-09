@@ -39,6 +39,12 @@
 
 Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprovação) → 2.1, 2.3–2.8 → Treinador → 2.9–2.14.
 
+## Feito em 09/12 (tarde)
+- 🧰 Gerador de tabela verdade (testado: 407 expressões aleatórias + ida e volta tabela→equação, 0 falhas) — **validar**.
+- 🧰 Simulador de portas E/OU/NÃO (chaves, lâmpada, símbolo, TV) — **validar**.
+- Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aguardando aprovação** antes das demais.
+- Wokwi: não usado no Módulo 2 por enquanto (exigiria placa e aba de código); simulação feita nas ferramentas próprias, Logic Circuit e Tinkercad.
+
 ## Novas diretrizes (09/12/2026)
 - Acessibilidade TDAH/TEA (DUA), desenhos SVG, animações controladas pelo aluno, referências verificadas — ver GUIA-CONSTRUCAO.
 - Módulo 1 foi feito antes dessas diretrizes: **adaptar depois** que a aula piloto 2.2 for aprovada (tempo/roteiro, desenhos, degraus nos exercícios, 📚 Para saber mais).

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" role="img" aria-labelledby="t d">
+  <title id="t">Equivalentes elétricos das portas E, OU e NÃO</title>
+  <desc id="d">Três circuitos com pilha e lâmpada L. Porta E: chaves A e B em série com a lâmpada. Porta OU: chaves A e B em paralelo entre si, em série com a lâmpada. Porta NÃO: resistor em série, e a chave A em paralelo com a lâmpada; fechar A desvia a corrente e apaga a lâmpada.</desc>
+  <style>
+    .w{stroke:#1d2b4f;stroke-width:3;fill:none}
+    .k{stroke:#1d2b4f;stroke-width:4}
+    .p{fill:#1d2b4f}
+    .l{font:600 16px system-ui,sans-serif;fill:#1d2b4f}
+    .n{font:700 18px system-ui,sans-serif;fill:#1d2b4f}
+    .m{font:13px system-ui,sans-serif;fill:#5a6b8c}
+  </style>
+  <defs>
+    <g id="lamp"><circle r="18" fill="#fff8e0" stroke="#1d2b4f" stroke-width="3"/><path d="M-12 -12 L12 12 M12 -12 L-12 12" stroke="#1d2b4f" stroke-width="2"/></g>
+    <g id="bat"><line x1="-14" y1="-5" x2="14" y2="-5" stroke="#1d2b4f" stroke-width="3"/><line x1="-8" y1="6" x2="8" y2="6" stroke="#1d2b4f" stroke-width="5"/></g>
+  </defs>
+
+  <!-- E: série -->
+  <text class="n" x="140" y="24" text-anchor="middle">E — chaves em série</text>
+  <path class="w" d="M30 110 V60 H70 M115 60 H150 M195 60 H250 V92 M250 128 V180 H30 V130"/>
+  <use href="#bat" x="30" y="120"/>
+  <circle class="p" cx="70" cy="60" r="4"/><circle class="p" cx="115" cy="60" r="4"/><line class="k" x1="74" y1="60" x2="108" y2="40"/>
+  <circle class="p" cx="150" cy="60" r="4"/><circle class="p" cx="195" cy="60" r="4"/><line class="k" x1="154" y1="60" x2="188" y2="40"/>
+  <text class="l" x="85" y="84">A</text><text class="l" x="165" y="84">B</text>
+  <use href="#lamp" x="250" y="110"/><text class="l" x="274" y="116">L</text>
+  <text class="m" x="140" y="210" text-anchor="middle">L acende só se A E B estiverem fechadas</text>
+
+  <!-- OU: paralelo -->
+  <text class="n" x="450" y="24" text-anchor="middle">OU — chaves em paralelo</text>
+  <path class="w" d="M340 110 V60 H390 M435 60 H480 M370 60 V120 H390 M435 120 H480 V60 M480 60 H560 V92 M560 128 V180 H340 V130"/>
+  <use href="#bat" x="340" y="120"/>
+  <circle class="p" cx="390" cy="60" r="4"/><circle class="p" cx="435" cy="60" r="4"/><line class="k" x1="394" y1="60" x2="428" y2="40"/>
+  <circle class="p" cx="390" cy="120" r="4"/><circle class="p" cx="435" cy="120" r="4"/><line class="k" x1="394" y1="120" x2="428" y2="100"/>
+  <text class="l" x="405" y="84">A</text><text class="l" x="405" y="144">B</text>
+  <use href="#lamp" x="560" y="110"/><text class="l" x="584" y="116">L</text>
+  <text class="m" x="450" y="210" text-anchor="middle">L acende se A OU B (ou as duas) estiverem fechadas</text>
+
+  <!-- NÃO -->
+  <text class="n" x="770" y="24" text-anchor="middle">NÃO — chave em paralelo</text>
+  <path class="w" d="M650 110 V60 H670 M710 60 H760 V88 M760 132 V180 H650 V130 M760 60 H850 V92 M850 128 V180 H760"/>
+  <use href="#bat" x="650" y="120"/>
+  <rect x="670" y="50" width="40" height="20" rx="3" fill="#eef4ff" stroke="#1d2b4f" stroke-width="3"/>
+  <text class="m" x="690" y="88" text-anchor="middle">resistor</text>
+  <circle class="p" cx="760" cy="88" r="4"/><circle class="p" cx="760" cy="132" r="4"/><line class="k" x1="760" y1="92" x2="780" y2="126"/>
+  <text class="l" x="736" y="116">A</text>
+  <use href="#lamp" x="850" y="110"/><text class="l" x="874" y="116">L</text>
+  <text class="m" x="770" y="210" text-anchor="middle">fechar A desvia a corrente: L apaga</text>
+</svg>

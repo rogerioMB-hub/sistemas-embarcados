@@ -10,7 +10,8 @@ Páginas prontas para praticar. Você digita, clica e vê o resultado — não p
 | Ferramenta | Para que serve | Aulas |
 |---|---|---|
 | [Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/conversor-bases.html) | Converte entre as bases 2 a 16 mostrando cada passo | 1.1 a 1.4 |
-| Gerador de tabela verdade | *em breve* | 2.3, 2.5 |
+| [Portas lógicas E, OU e NÃO](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/portas-logicas.html) ⚠️ *em validação* | Chaves, lâmpada, símbolo e tabela verdade lado a lado | 2.2 |
+| [Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/gerador-tabela-verdade.html) ⚠️ *em validação* | Equação → tabela (com passo a passo) e tabela → equação (soma de produtos) | 2.2 a 2.8 |
 | Treinador de Karnaugh | *em breve* | 2.11 |
 
 **Dica:** resolva primeiro no caderno e use a ferramenta para conferir.
