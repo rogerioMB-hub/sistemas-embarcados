@@ -54,7 +54,7 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 ## Módulo 3 — esboço aprovado (09/12)
 3.1 o que é sequencial · 3.2 FF RS em detalhe · 3.3 RS com clock (bloco) · 3.4 JK + Preset/Clear · 3.5 mestre-escravo e borda · 3.6 T e D (+ latch) · 3.7 registradores (→ 74HC595) · 3.8 contadores/divisores + **ESP32 caixa-preta no Wokwi** (contador no 74HC595, sem mostrar código).
 Ferramenta: simulador de flip-flops com diagrama de tempo desenhado a cada clique.
-Sem limite rígido de aulas. Aguardando do professor: IDs + resumos dos vídeos de FFs (prompt do Gemini já enviado).
+Sem limite rígido de aulas. Links dos vídeos de FFs: ✅ (VIDEOS.md). Resumos com minutos: opcionais.
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅
@@ -144,7 +144,7 @@ Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de des
 
 ## Levantamento do canal (Gemini, 09/12) — vídeos candidatos fora da playlist
 
-> Sem IDs ainda. Itens 101–150 do Studio não foram incluídos no levantamento.
+> Links de todos os vídeos úteis estão em **VIDEOS.md** (09/12).
 
 **Módulo 2**
 - O vídeo de portas lógicas também mostra **NAND e NOR** → considerar incluir na 2.2 ou na 2.7 (De Morgan).
