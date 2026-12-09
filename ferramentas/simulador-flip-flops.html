@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧰 Simulador de flip-flops</title>
+<style>
+  :root{--bg:#0f1e3a;--card:#16294d;--line:#2b4577;--txt:#e8eefc;--muted:#a9bce0;--acc:#3ddc84;--hl:#ffd166;--off:#8a9cc4;--err:#ff8a8a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;font-size:17px}
+  main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.5rem;margin:0 0 4px} .sub{color:var(--muted);margin:0 0 18px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .tabs button{font:inherit;padding:9px 14px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer}
+  .tabs button[aria-selected="true"]{border-color:var(--acc);color:var(--acc);font-weight:700}
+  button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+  h2{font-size:1.08rem;margin:0 0 10px;color:var(--hl)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px} @media (max-width:760px){.grid{grid-template-columns:1fr}}
+  .ent{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .bt{font:inherit;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer;min-width:120px}
+  .bt[aria-pressed="true"]{border-color:var(--acc);background:#10301f}
+  .bt.clk{border-color:var(--hl);color:var(--hl);font-weight:700}
+  .bt b{font-family:ui-monospace,Consolas,monospace}
+  svg{width:100%;height:auto;display:block}
+  .simb{fill:#0b1730;stroke:var(--txt);stroke-width:3}
+  .t{fill:var(--txt);font:600 16px system-ui,sans-serif} .tm{fill:var(--muted);font:13px system-ui,sans-serif}
+  .q{font:700 22px ui-monospace,Consolas,monospace}
+  table{border-collapse:collapse;font-family:ui-monospace,Consolas,monospace;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:4px 10px;text-align:center} th{background:#0b1730;color:var(--muted)}
+  tr.atual td{background:#3a3210;color:var(--hl);font-weight:700}
+  .msg{font-size:1.02rem;margin:8px 0 0} .bad{color:var(--err);font-weight:700}
+  .ov{display:inline-block;border-top:2px solid currentColor;line-height:1.1;padding-top:1px}
+  .ref{color:var(--muted);font-size:.85rem;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+  <h1>🧰 Simulador de flip-flops</h1>
+  <p class="sub">Mude as entradas, dê pulsos de clock e veja a saída Q e o diagrama de tempo. Nada acontece sozinho: o tempo só anda quando você clica.</p>
+
+  <div class="tabs" role="tablist" aria-label="Tipo de flip-flop" id="tabs"></div>
+
+  <div class="card">
+    <div class="ent" id="ent"></div>
+    <div class="grid">
+      <div><h2>Símbolo</h2><div id="simb"></div></div>
+      <div><h2>Tabela</h2><div id="tab"></div><p class="msg" id="msg" aria-live="polite"></p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Diagrama de tempo <span class="tm" style="font-weight:400">(cada coluna = uma ação sua)</span></h2>
+    <div id="diag"></div>
+    <p><button class="bt" id="limpar">Limpar diagrama</button></p>
+  </div>
+
+  <p class="ref">Convenção: 1 = nível alto, 0 = nível baixo. Os flip-flops com clock desta ferramenta mudam na <b>borda de subida</b> (de 0 para 1), exceto o RS com clock, que responde enquanto o clock está em 1 (nível).<br>
+  Material de apoio — Sistemas Embarcados · IFRS Campus Rio Grande · Prof. Rogério Malta Branco</p>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const TIPOS = {
+  RS:   {nome: "RS", ent: ["S", "R"], clk: null},
+  RSC:  {nome: "RS com clock", ent: ["S", "R"], clk: "nivel"},
+  JK:   {nome: "JK", ent: ["J", "K"], clk: "borda", pc: true},
+  T:    {nome: "T", ent: ["T"], clk: "borda"},
+  D:    {nome: "D", ent: ["D"], clk: "borda"}
+};
+let tipo = "RS", e = {}, clk = 0, Q = 0, Qn = 1, indef = false, hist = [], msg = "";
+
+function reset() { e = {S: 0, R: 0, J: 0, K: 0, T: 0, D: 0, PR: 1, CL: 1}; clk = 0; Q = 0; Qn = 1; indef = false; hist = []; msg = ""; grava("início"); }
+
+/* ---------- lógica ---------- */
+function rsAplica(S, R) {
+  if (S && R) { Q = 0; Qn = 0; indef = false; msg = '<span class="bad">S = R = 1: estado proibido! Q e Q̄ ficam iguais (0 e 0). Quando S e R voltarem a 0 ao mesmo tempo, não dá para saber o resultado.</span>'; return; }
+  if (Q === 0 && Qn === 0) { // saindo do proibido
+    if (!S && !R) { indef = true; Q = Math.random() < .5 ? 1 : 0; Qn = 1 - Q; msg = '<span class="bad">Saiu de S = R = 1 direto para 0 e 0: o resultado é imprevisível (indeterminado).</span>'; return; }
+  }
+  indef = false;
+  if (S) { Q = 1; Qn = 0; msg = "S = 1: <b>seta</b> (Q vai para 1)."; }
+  else if (R) { Q = 0; Qn = 1; msg = "R = 1: <b>reseta</b> (Q vai para 0)."; }
+  else msg = "S = R = 0: <b>memória</b> — Q mantém o valor anterior.";
+}
+function bordaSubida() {
+  const t = tipo;
+  if (t === "JK") {
+    if (!e.PR || !e.CL) { msg = "Preset ou Clear ativo: o clock é ignorado."; return; }
+    if (e.J && e.K) { Q = 1 - Q; msg = "J = K = 1: <b>inverte</b> (toggle)."; }
+    else if (e.J) { Q = 1; msg = "J = 1, K = 0: Q vai para 1."; }
+    else if (e.K) { Q = 0; msg = "J = 0, K = 1: Q vai para 0."; }
+    else msg = "J = K = 0: <b>memória</b>.";
+  } else if (t === "T") {
+    if (e.T) { Q = 1 - Q; msg = "T = 1: Q <b>inverte</b> a cada borda."; } else msg = "T = 0: <b>memória</b>.";
+  } else if (t === "D") { Q = e.D; msg = `Na borda, Q copia D: Q = ${e.D}.`; }
+  Qn = 1 - Q; indef = false;
+}
+function assincronas() {
+  if (tipo !== "JK") return false;
+  if (!e.PR && !e.CL) { Q = 1; Qn = 1; msg = '<span class="bad">Preset e Clear ativos ao mesmo tempo: não use!</span>'; return true; }
+  if (!e.PR) { Q = 1; Qn = 0; msg = "Preset ativo (<span class='ov'>PR</span> = 0): Q = 1 na hora, sem esperar o clock."; return true; }
+  if (!e.CL) { Q = 0; Qn = 1; msg = "Clear ativo (<span class='ov'>CL</span> = 0): Q = 0 na hora, sem esperar o clock."; return true; }
+  return false;
+}
+function avalia() {
+  if (tipo === "RS") rsAplica(e.S, e.R);
+  else if (tipo === "RSC") { if (clk) rsAplica(e.S, e.R); else msg = "Clock = 0: o flip-flop <b>não escuta</b> S e R. Q mantém o valor."; }
+  else assincronas();
+}
+
+/* ---------- ações ---------- */
+function muda(v) { e[v] ^= 1; avalia(); if (TIPOS[tipo].clk === "borda" && !["PR", "CL"].includes(v)) msg = `${v} = ${e[v]}. Nada muda até a <b>borda de subida</b> do clock.`; grava(v); desenha(); }
+function pulso() {
+  clk = 1; if (!assincronas()) bordaSubida(); grava("↑");
+  clk = 0; grava("");
+  desenha();
+}
+function nivel() { clk ^= 1; avalia(); grava("clk"); desenha(); }
+function grava(acao) { hist.push({e: {...e}, clk, Q, Qn, acao}); if (hist.length > 24) hist.shift(); }
+
+/* ---------- desenho ---------- */
+function simbolo() {
+  const T = TIPOS[tipo], ins = T.ent, n = ins.length;
+  let s = `<rect class="simb" x="110" y="20" width="140" height="150" rx="6"/>`;
+  const ys = n === 1 ? [55] : [55, 135];
+  ins.forEach((v, i) => s += `<line x1="40" y1="${ys[i]}" x2="110" y2="${ys[i]}" stroke="${e[v] ? "var(--acc)" : "var(--off)"}" stroke-width="4"/>
+     <text class="t" x="10" y="${ys[i] + 6}">${v}</text><text class="q" x="70" y="${ys[i] - 8}" fill="${e[v] ? "var(--acc)" : "var(--off)"}">${e[v]}</text>
+     <text class="t" x="120" y="${ys[i] + 6}">${v}</text>`);
+  if (T.clk) {
+    const y = n === 1 ? 135 : 95;
+    s += `<line x1="40" y1="${y}" x2="110" y2="${y}" stroke="var(--hl)" stroke-width="4"/><text class="t" x="0" y="${y + 6}">CLK</text>`;
+    if (T.clk === "borda") s += `<path d="M110 ${y - 10} L124 ${y} L110 ${y + 10}" fill="none" stroke="var(--txt)" stroke-width="3"/>`;
+    else s += `<text class="t" x="120" y="${y + 6}">C</text>`;
+  }
+  if (T.pc) s += `<line x1="180" y1="0" x2="180" y2="20" stroke="${e.PR ? "var(--off)" : "var(--hl)"}" stroke-width="3"/><circle cx="180" cy="26" r="5" class="simb"/><text class="tm" x="188" y="12">PR</text>
+                 <line x1="180" y1="170" x2="180" y2="192" stroke="${e.CL ? "var(--off)" : "var(--hl)"}" stroke-width="3"/><circle cx="180" cy="164" r="5" class="simb"/><text class="tm" x="188" y="190">CL</text>`;
+  const cq = v => indef ? "var(--hl)" : v ? "var(--acc)" : "var(--off)";
+  s += `<text class="t" x="225" y="61">Q</text><line x1="250" y1="55" x2="320" y2="55" stroke="${cq(Q)}" stroke-width="4"/><text class="q" x="330" y="63" fill="${cq(Q)}">${Q}</text>
+        <text class="t" x="225" y="141">Q̄</text><line x1="250" y1="135" x2="320" y2="135" stroke="${cq(Qn)}" stroke-width="4"/><text class="q" x="330" y="143" fill="${cq(Qn)}">${Qn}</text>
+        <text class="tm" x="20" y="205">flip-flop ${T.nome}</text>`;
+  return `<svg viewBox="0 0 370 212" role="img" aria-label="Flip-flop ${T.nome}. ${ins.map(v => v + " = " + e[v]).join(", ")}. Q = ${Q}, Q barrado = ${Qn}.">${s}</svg>`;
+}
+function tabela() {
+  const linhas = {
+    RS:  [["S", "R", "Q"], [[0, 0, "mantém (memória)"], [1, 0, "1 (seta)"], [0, 1, "0 (reseta)"], [1, 1, "proibido"]]],
+    RSC: [["C", "S", "R", "Q"], [[0, "x", "x", "mantém"], [1, 0, 0, "mantém"], [1, 1, 0, "1"], [1, 0, 1, "0"], [1, 1, 1, "proibido"]]],
+    JK:  [["CLK", "J", "K", "Q"], [["↑", 0, 0, "mantém"], ["↑", 1, 0, "1"], ["↑", 0, 1, "0"], ["↑", 1, 1, "inverte"]]],
+    T:   [["CLK", "T", "Q"], [["↑", 0, "mantém"], ["↑", 1, "inverte"]]],
+    D:   [["CLK", "D", "Q"], [["↑", 0, "0"], ["↑", 1, "1"]]]
+  }[tipo];
+  const ins = TIPOS[tipo].ent;
+  let h = "<table><thead><tr>" + linhas[0].map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>";
+  linhas[1].forEach(r => {
+    const vals = r.slice(0, -1).filter(x => x !== "↑");
+    let at;
+    if (tipo === "RSC") at = clk ? (r[0] === 1 && r[1] === e.S && r[2] === e.R) : r[0] === 0;
+    else { const off = tipo === "RS" ? 0 : 1; at = ins.every((v, i) => r[i + off] === e[v]); }
+    h += `<tr class="${at ? "atual" : ""}">${r.map(c => `<td>${c}</td>`).join("")}</tr>`;
+  });
+  return h + "</tbody></table>" + (TIPOS[tipo].pc ? `<p class="tm" style="color:var(--muted);font-size:.9rem">Preset e Clear são <b>ativos em 0</b> e agem <b>na hora</b>, sem esperar o clock.</p>` : "");
+}
+function diagrama() {
+  const T = TIPOS[tipo], sinais = [...T.ent];
+  if (T.clk) sinais.push("CLK");
+  if (T.pc) sinais.push("PR", "CL");
+  sinais.push("Q");
+  const W = 34, H = 30, x0 = 50, n = hist.length;
+  let s = "";
+  sinais.forEach((sg, k) => {
+    const y = 10 + k * (H + 14);
+    s += `<text class="t" x="0" y="${y + H - 6}">${sg}</text>`;
+    let d = "";
+    hist.forEach((h, i) => {
+      const v = sg === "Q" ? h.Q : sg === "CLK" ? h.clk : h.e[sg];
+      const yy = v ? y : y + H;
+      d += (i === 0 ? `M${x0} ${yy}` : `L${x0 + i * W} ${yy}`) + ` L${x0 + (i + 1) * W} ${yy} `;
+    });
+    s += `<path d="${d}" fill="none" stroke="${sg === "Q" ? "var(--acc)" : sg === "CLK" ? "var(--hl)" : "var(--txt)"}" stroke-width="3"/>`;
+  });
+  hist.forEach((h, i) => { if (h.acao === "↑") s += `<line x1="${x0 + i * W}" y1="0" x2="${x0 + i * W}" y2="${10 + sinais.length * (H + 14)}" stroke="var(--hl)" stroke-dasharray="3 4" stroke-width="1"/>`; });
+  const Wt = x0 + Math.max(n, 12) * W + 10, Ht = 14 + sinais.length * (H + 14);
+  return `<svg viewBox="0 0 ${Wt} ${Ht}" role="img" aria-label="Diagrama de tempo com ${n} passos. Valores atuais: ${sinais.map(sg => sg + " = " + (sg === "Q" ? Q : sg === "CLK" ? clk : e[sg])).join(", ")}." style="max-width:${Wt}px">${s}</svg>
+          <p class="tm" style="color:var(--muted);font-size:.9rem;margin:4px 0 0">Linhas tracejadas amarelas = bordas de subida do clock.</p>`;
+}
+function entradas() {
+  const T = TIPOS[tipo];
+  let h = T.ent.map(v => `<button class="bt" aria-pressed="${e[v] ? "true" : "false"}" data-v="${v}"><b>${v}</b> = ${e[v]}</button>`).join("");
+  if (T.clk === "borda") h += `<button class="bt clk" id="pulso">⏵ Pulso de clock (↑)</button>`;
+  if (T.clk === "nivel") h += `<button class="bt clk" aria-pressed="${clk ? "true" : "false"}" id="nivel">Clock = ${clk}</button>`;
+  if (T.pc) h += ["PR", "CL"].map(v => `<button class="bt" aria-pressed="${e[v] ? "false" : "true"}" data-v="${v}"><b>${v === "PR" ? "Preset" : "Clear"}</b> = ${e[v]}${e[v] ? "" : " (ativo)"}</button>`).join("");
+  $("ent").innerHTML = h;
+  $("ent").querySelectorAll("[data-v]").forEach(b => b.onclick = () => { muda(b.dataset.v); $("ent").querySelector(`[data-v="${b.dataset.v}"]`).focus(); });
+  if ($("pulso")) $("pulso").onclick = () => { pulso(); $("pulso").focus(); };
+  if ($("nivel")) $("nivel").onclick = () => { nivel(); $("nivel").focus(); };
+}
+function desenha() {
+  $("tabs").innerHTML = Object.entries(TIPOS).map(([k, t]) => `<button role="tab" aria-selected="${k === tipo}" data-t="${k}">${t.nome}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { tipo = b.dataset.t; reset(); avalia(); msg = ""; desenha(); });
+  entradas(); $("simb").innerHTML = simbolo(); $("tab").innerHTML = tabela(); $("msg").innerHTML = msg; $("diag").innerHTML = diagrama();
+}
+$("limpar").onclick = () => { hist = []; grava("início"); desenha(); };
+const p = new URLSearchParams(location.search).get("ff"); if (p && TIPOS[p]) tipo = p;
+reset(); desenha();
+</script>
+</body>
+</html>

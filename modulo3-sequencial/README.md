@@ -1,3 +1,7 @@
-# modulo3-sequencial
+# Módulo 3 — Lógica sequencial
 
-*Em construção.*
+| Aula | Tema |
+|---|---|
+| [3.1](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-1-o-que-e-logica-sequencial) | O que é lógica sequencial |
+| [3.2](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-2-flip-flop-rs) | O flip-flop RS |
+| 3.3 a 3.8 | RS com clock, JK, mestre-escravo, T e D, registradores, contadores — *em construção* |
