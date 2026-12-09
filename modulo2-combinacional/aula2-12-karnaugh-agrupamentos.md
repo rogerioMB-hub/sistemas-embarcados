@@ -87,7 +87,10 @@ Três **pares**, todos usando a célula 7 (pode repetir!). Na aula 2.13 vamos tr
 
 ## 🎬 Vídeo
 
-🎬 [Lógica combinatória: mapas de Karnaugh (parte I)](https://youtu.be/9utSVAJsyQs) — 42 min *(parte dos **agrupamentos**)*
+🎬 Lógica combinatória: mapas de Karnaugh (parte I) — trechos desta aula:
+
+- [06:59 — agrupamentos (laços): buscar o maior grupo possível](https://youtu.be/9utSVAJsyQs?t=419)
+- [31:48 — mapa de 4 variáveis: bordas conectadas e quartetos](https://youtu.be/9utSVAJsyQs?t=1908)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

@@ -124,6 +124,8 @@ Módulo 4 — vídeo "Sistemas microcontrolados e microprocessados" (Lpu1YhLejHg
 - 15:20–16:54 exemplo Arduino (8 bits, Harvard) → 4.1/4.4 (comparativo)
 - Usar links com `?t=` (ex.: https://youtu.be/Lpu1YhLejHg?t=756 para Harvard).
 
+Karnaugh parte I (9utSVAJsyQs): trechos aplicados nas aulas 2.11 (01:23, 06:35, 22:39), 2.12 (06:59, 31:48) e 2.13 (07:04). ✅
+
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)

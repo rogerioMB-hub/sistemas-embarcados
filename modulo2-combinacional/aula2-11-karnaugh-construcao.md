@@ -93,8 +93,11 @@ Confira a linha 6: A = 1, B = 1, C = 0 → linha A = 1, coluna BC = 10 → últi
 
 ## 🎬 Vídeo
 
-🎬 [Lógica combinatória: mapas de Karnaugh (parte I) - simplificando eq. lógicas de 2, 3 e 4 variáveis](https://youtu.be/9utSVAJsyQs) — 42 min
-*(Nesta aula, assista à parte da **construção do mapa**. O vídeo é longo: as aulas 2.12 e 2.13 usam o restante.)*
+🎬 Lógica combinatória: mapas de Karnaugh (parte I) — o vídeo tem 42 min. Para esta aula, assista a estes trechos:
+
+- [01:23 — adjacência e laços: as duas ideias básicas](https://youtu.be/9utSVAJsyQs?t=83) (até 03:47)
+- [06:35 — mapa de 2 variáveis](https://youtu.be/9utSVAJsyQs?t=395)
+- [22:39 — mapa de 3 variáveis: por que a ordem das colunas importa](https://youtu.be/9utSVAJsyQs?t=1359)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

@@ -98,7 +98,7 @@ Sem o mapa, a soma de produtos teria **8 termos de 4 variáveis**. Agora são **
 
 ## 🎬 Vídeos
 
-- 🎬 [Lógica combinatória: mapas de Karnaugh (parte I)](https://youtu.be/9utSVAJsyQs) — 42 min *(parte final: equação simplificada)*
+- 🎬 [Mapas de Karnaugh (parte I) — 07:04: extraindo a equação simplificada](https://youtu.be/9utSVAJsyQs?t=424)
 - 🎬 [Lógica Combinatória: Mapa de Karnaugh (parte II) - exercício de simplificação de equação](https://youtu.be/O8ci61EfWEI) — 9 min
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
