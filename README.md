@@ -34,30 +34,30 @@ No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele
 
 | Aula | Tema |
 |---|---|
-| [1.1](modulo1-numeracao/aula1-1-sistema-decimal.md) | O sistema decimal e a formação de um número |
-| [1.2](modulo1-numeracao/aula1-2-bases-2-8-16.md) | As bases 2, 8 e 16 |
-| [1.3](modulo1-numeracao/aula1-3-conversao-entre-bases.md) | Conversão entre bases |
-| [1.4](modulo1-numeracao/aula1-4-qualquer-base-para-decimal.md) | De qualquer base para o decimal |
+| [1.1](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-1-sistema-decimal) | O sistema decimal e a formação de um número |
+| [1.2](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-2-bases-2-8-16) | As bases 2, 8 e 16 |
+| [1.3](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-3-conversao-entre-bases) | Conversão entre bases |
+| [1.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-4-qualquer-base-para-decimal) | De qualquer base para o decimal |
 
 ### Módulo 2 — Lógica combinatória
 
 | Aula | Tema |
 |---|---|
-| [2.1](modulo2-combinacional/aula2-1-o-que-e-logica-combinatoria.md) | O que é lógica combinatória |
-| [2.2](modulo2-combinacional/aula2-2-portas-e-ou-nao.md) | Portas lógicas E, OU e NÃO |
-| [2.3](modulo2-combinacional/aula2-3-equacao-para-tabela-verdade.md) | Da equação para a tabela verdade |
-| [2.4](modulo2-combinacional/aula2-4-circuito-e-equacao.md) | Do circuito para a equação (e vice-versa) |
-| [2.5](modulo2-combinacional/aula2-5-tabela-verdade-para-equacao.md) | Da tabela verdade para a equação |
-| [2.5 extra](modulo2-combinacional/aula2-5-extra-simulando-circuitos.md) | Simulando circuitos (Logic Circuit e Tinkercad) |
-| [2.6](modulo2-combinacional/aula2-6-postulados.md) | Postulados |
-| [2.7](modulo2-combinacional/aula2-7-propriedades-e-identidades.md) | Propriedades, De Morgan e identidades auxiliares |
-| [2.8](modulo2-combinacional/aula2-8-simplificacao.md) | Simplificação de circuitos |
-| [2.9](modulo2-combinacional/aula2-9-codigos.md) | Códigos e codificadores |
-| [2.10](modulo2-combinacional/aula2-10-decodificadores.md) | Decodificadores |
-| [2.11](modulo2-combinacional/aula2-11-karnaugh-construcao.md) | Mapas de Karnaugh (1): construção e transferência |
-| [2.12](modulo2-combinacional/aula2-12-karnaugh-agrupamentos.md) | Mapas de Karnaugh (2): agrupamentos |
-| [2.13](modulo2-combinacional/aula2-13-karnaugh-equacao.md) | Mapas de Karnaugh (3): do grupo para a equação |
-| [2.14](modulo2-combinacional/aula2-14-karnaugh-decodificadores.md) | Karnaugh nos decodificadores |
+| [2.1](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-1-o-que-e-logica-combinatoria) | O que é lógica combinatória |
+| [2.2](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-2-portas-e-ou-nao) | Portas lógicas E, OU e NÃO |
+| [2.3](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-3-equacao-para-tabela-verdade) | Da equação para a tabela verdade |
+| [2.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-4-circuito-e-equacao) | Do circuito para a equação (e vice-versa) |
+| [2.5](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-5-tabela-verdade-para-equacao) | Da tabela verdade para a equação |
+| [2.5 extra](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-5-extra-simulando-circuitos) | Simulando circuitos (Logic Circuit e Tinkercad) |
+| [2.6](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-6-postulados) | Postulados |
+| [2.7](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-7-propriedades-e-identidades) | Propriedades, De Morgan e identidades auxiliares |
+| [2.8](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-8-simplificacao) | Simplificação de circuitos |
+| [2.9](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-9-codigos) | Códigos e codificadores |
+| [2.10](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-10-decodificadores) | Decodificadores |
+| [2.11](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-11-karnaugh-construcao) | Mapas de Karnaugh (1): construção e transferência |
+| [2.12](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-12-karnaugh-agrupamentos) | Mapas de Karnaugh (2): agrupamentos |
+| [2.13](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-13-karnaugh-equacao) | Mapas de Karnaugh (3): do grupo para a equação |
+| [2.14](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-14-karnaugh-decodificadores) | Karnaugh nos decodificadores |
 
 ### Módulo 3 — Lógica sequencial
 *Em construção.*

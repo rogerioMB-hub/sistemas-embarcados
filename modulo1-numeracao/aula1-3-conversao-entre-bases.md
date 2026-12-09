@@ -152,19 +152,23 @@ No [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados
 
 🟢 **Para começar**
 
-1. Converta para binário: **a)** 13 **b)** 64 **c)** 100 **d)** 255
-2. Converta para octal: **a)** 30 **b)** 100 **c)** 511
+**1.** Converta para binário: **a)** 13 **b)** 64 **c)** 100 **d)** 255
+
+**2.** Converta para octal: **a)** 30 **b)** 100 **c)** 511
 
 🟡 **Aplicando**
 
-3. Converta para hexadecimal: **a)** 31 **b)** 200 **c)** 255
-4. Converta 50₁₀ para a base 5.
-5. Agrupando bits, converta 11010110₂ para octal e para hexadecimal.
+**3.** Converta para hexadecimal: **a)** 31 **b)** 200 **c)** 255
+
+**4.** Converta 50₁₀ para a base 5.
+
+**5.** Agrupando bits, converta 11010110₂ para octal e para hexadecimal.
 
 🔴 **Desafio**
 
-6. Converta para binário: **a)** A7₁₆ **b)** 63₈
-7. Por que 255₁₀ fica tão "redondo" em binário e em hexa?
+**6.** Converta para binário: **a)** A7₁₆ **b)** 63₈
+
+**7.** Por que 255₁₀ fica tão "redondo" em binário e em hexa?
 
 ---
 

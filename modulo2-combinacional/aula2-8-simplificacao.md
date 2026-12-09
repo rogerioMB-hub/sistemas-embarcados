@@ -61,9 +61,10 @@ As identidades da aula 2.7 **não são regras novas**. Cada uma é uma sequênci
 
 | Passo | Expressão | O que foi feito |
 |---|---|---|
-| 1 | (A + <span class="ov">A</span>)·(A + B) | distributiva da adição (propriedade) |
-| 2 | 1·(A + B) | A + <span class="ov">A</span> = 1 (postulado) |
-| 3 | **A + B** | 1·X = X (postulado) |
+| 1 | A + A·B + <span class="ov">A</span>·B | A = A + A·B (a identidade que acabamos de provar) |
+| 2 | A + B·(A + <span class="ov">A</span>) | B em evidência (propriedade) |
+| 3 | A + B·1 | A + <span class="ov">A</span> = 1 (postulado) |
+| 4 | **A + B** | B·1 = B (postulado) |
 
 **(A + B)·(A + C) = A + B·C**
 
@@ -101,6 +102,8 @@ Agora juntamos em pares:
 
 Leitura: "a bomba liga quando **A e B**, ou **A e C**, ou **B e C** estão em 1" — exatamente "pelo menos dois sensores"!
 
+![Circuito simplificado da bomba: três portas E de duas entradas (A·B, A·C e B·C) ligadas a uma porta OU de três entradas, sem inversores](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/bomba-simplificada.svg)
+
 | | Antes | Depois |
 |---|---|---|
 | Termos | 4 termos de 3 variáveis | 3 termos de 2 variáveis |
@@ -132,18 +135,21 @@ Leitura: "a bomba liga quando **A e B**, ou **A e C**, ou **B e C** estão em 1"
 
 🟢 **Para começar**
 
-1. Diga se cada passo **organiza** ou **reduz**: **a)** A·B + A·C = A·(B + C) **b)** C + <span class="ov">C</span> = 1 **c)** A·B = B·A
-2. Simplifique: **a)** S = X·Y + X·<span class="ov">Y</span> **b)** S = A + A·B
+**1.** Diga se cada passo **organiza** ou **reduz**: **a)** A·B + A·C = A·(B + C) **b)** C + <span class="ov">C</span> = 1 **c)** A·B = B·A
+
+**2.** Simplifique: **a)** S = X·Y + X·<span class="ov">Y</span> **b)** S = A + A·B
 
 🟡 **Aplicando**
 
-3. Simplifique e confira no gerador: **a)** S = <span class="ov">A</span>·B + A·B **b)** S = A·B·C + A·B·<span class="ov">C</span> **c)** S = A + <span class="ov">A</span>·C
-4. Simplifique a soma de produtos que você obteve no exercício 3 da aula 2.5 (portão automático).
+**3.** Simplifique e confira no gerador: **a)** S = <span class="ov">A</span>·B + A·B **b)** S = A·B·C + A·B·<span class="ov">C</span> **c)** S = A + <span class="ov">A</span>·C
+
+**4.** Simplifique a soma de produtos que você obteve no exercício 3 da aula 2.5 (portão automático).
 
 🔴 **Desafio**
 
-5. Simplifique S = <span class="ov">A</span>·<span class="ov">B</span> + <span class="ov">A</span>·B + A·<span class="ov">B</span>. (Dica: repita um termo, como no exemplo da bomba.)
-6. Mostre, passo a passo, que A·(<span class="ov">A</span> + B) = A·B. Indique em cada passo se você organizou ou reduziu.
+**5.** Simplifique S = <span class="ov">A</span>·<span class="ov">B</span> + <span class="ov">A</span>·B + A·<span class="ov">B</span>. (Dica: repita um termo, como no exemplo da bomba.)
+
+**6.** Mostre, passo a passo, que A·(<span class="ov">A</span> + B) = A·B. Indique em cada passo se você organizou ou reduziu.
 
 ---
 

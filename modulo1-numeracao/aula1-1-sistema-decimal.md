@@ -102,17 +102,19 @@ Abra o [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarc
 
 🟢 **Para começar**
 
-1. Quantos símbolos tem o sistema decimal? Por que ele se chama "base 10"?
-2. No número 8 205, qual é o **peso** da posição do algarismo 2? Quanto ele **vale**?
+**1.** Quantos símbolos tem o sistema decimal? Por que ele se chama "base 10"?
+
+**2.** No número 8 205, qual é o **peso** da posição do algarismo 2? Quanto ele **vale**?
 
 🟡 **Aplicando**
 
-3. Escreva na forma polinomial: **a)** 507 **b)** 6 030 **c)** 91 284
-4. Que número é este? `2·10³ + 0·10² + 4·10¹ + 9·10⁰`
+**3.** Escreva na forma polinomial: **a)** 507 **b)** 6 030 **c)** 91 284
+
+**4.** Que número é este? `2·10³ + 0·10² + 4·10¹ + 9·10⁰`
 
 🔴 **Desafio**
 
-5. Por que o zero é importante, mesmo sem acrescentar nada à soma?
+**5.** Por que o zero é importante, mesmo sem acrescentar nada à soma?
 
 ---
 

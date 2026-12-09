@@ -114,18 +114,21 @@ Abra o [🧰 Treinador de Mapas de Karnaugh](https://rogeriomb-hub.github.io/sis
 
 🟢 **Para começar**
 
-1. Quantas células tem um mapa de 4 variáveis?
-2. Desenhe um mapa de 3 variáveis vazio, com os rótulos das linhas e colunas e o número de cada célula.
+**1.** Quantas células tem um mapa de 4 variáveis?
+
+**2.** Desenhe um mapa de 3 variáveis vazio, com os rótulos das linhas e colunas e o número de cada célula.
 
 🟡 **Aplicando**
 
-3. Transfira para o mapa a tabela de S = A + B·C (faça primeiro a tabela verdade).
-4. Num mapa de 4 variáveis, em que célula fica a linha A = 1, B = 1, C = 0, D = 1? Qual é o número dela?
+**3.** Transfira para o mapa a tabela de S = A + B·C (faça primeiro a tabela verdade).
+
+**4.** Num mapa de 4 variáveis, em que célula fica a linha A = 1, B = 1, C = 0, D = 1? Qual é o número dela?
 
 🔴 **Desafio**
 
-5. Explique, com suas palavras, por que a coluna 10 é "vizinha" da coluna 00.
-6. O que aconteceria se as colunas fossem colocadas na ordem 00, 01, 10, 11? Que vizinhança seria perdida?
+**5.** Explique, com suas palavras, por que a coluna 10 é "vizinha" da coluna 00.
+
+**6.** O que aconteceria se as colunas fossem colocadas na ordem 00, 01, 10, 11? Que vizinhança seria perdida?
 
 ---
 

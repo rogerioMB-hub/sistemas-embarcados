@@ -61,7 +61,7 @@ Truque: a última coluna alterna 0, 1, 0, 1...; a do meio, de 2 em 2; a primeira
 
 Numa equação, as operações são feitas nesta ordem:
 
-1. **parênteses**
+1. **parênteses** — e uma **barra sobre um grupo** funciona como parênteses: primeiro calcule o que está embaixo dela
 2. **NÃO** (barra)
 3. **E** (·)
 4. **OU** (+)
@@ -134,18 +134,21 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟢 **Para começar**
 
-1. Quantas linhas tem a tabela verdade de uma equação com 4 variáveis?
-2. Escreva as colunas de entrada (A, B, C) de uma tabela com 3 variáveis.
+**1.** Quantas linhas tem a tabela verdade de uma equação com 4 variáveis?
+
+**2.** Escreva as colunas de entrada (A, B, C) de uma tabela com 3 variáveis.
 
 🟡 **Aplicando**
 
-3. Monte a tabela verdade de: **a)** S = A + B·C **b)** S = <span class="ov">A</span>·B **c)** S = (A + B)·C
-4. Monte as tabelas de S = <span class="ov">A·B</span> e de S = <span class="ov">A</span>·<span class="ov">B</span>. São iguais? Em que linhas diferem?
+**3.** Monte a tabela verdade de: **a)** S = A + B·C **b)** S = <span class="ov">A</span>·B **c)** S = (A + B)·C
+
+**4.** Monte as tabelas de S = <span class="ov">A·B</span> e de S = <span class="ov">A</span>·<span class="ov">B</span>. São iguais? Em que linhas diferem?
 
 🔴 **Desafio**
 
-5. Monte a tabela de S = A·<span class="ov">B</span> + <span class="ov">A</span>·B. Em palavras, quando a saída vale 1?
-6. Uma equação tem 5 variáveis. Quantas linhas tem a tabela? Por que fazer essa tabela à mão é trabalhoso?
+**5.** Monte a tabela de S = A·<span class="ov">B</span> + <span class="ov">A</span>·B. Em palavras, quando a saída vale 1?
+
+**6.** Uma equação tem 5 variáveis. Quantas linhas tem a tabela? Por que fazer essa tabela à mão é trabalhoso?
 
 ---
 

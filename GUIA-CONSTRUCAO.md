@@ -35,6 +35,7 @@ A turma tem estudantes com TDAH e TEA. O material segue o **Desenho Universal pa
 
 **Várias formas de responder**
 - Exercícios mistos: calcular, completar tabela, desenhar, escolher, explicar com as próprias palavras.
+- Numerar exercícios como texto: `**4.** enunciado` (com linha em branco entre eles). Listas `4.` do Markdown recomeçam em 1 no site.
 - Exercícios em **degraus** (do mais simples ao mais difícil), com a indicação 🟢 🟡 🔴.
 - Ferramentas 🧰 servem para **conferir** a resposta, dando retorno imediato.
 
@@ -100,6 +101,7 @@ Nome dos arquivos de aula: `aulaM-N-tema.md` (ex.: `aula1-3-conversao-entre-base
 - **Antes de editar:** comparar as duas e trabalhar sobre a mais nova.
 - **Em caso de dúvida ou divergência: o repositório é a referência.**
 - **Depois de cada entrega:** atualizar o repositório e a pasta do Mac.
+- Para detectar edições do professor no Mac, comparar com o **último commit sincronizado** (git archive), nunca com cópias do próprio Mac.
 
 ## Publicação
 

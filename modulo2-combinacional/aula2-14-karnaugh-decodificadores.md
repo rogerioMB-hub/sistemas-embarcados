@@ -92,18 +92,21 @@ No [🧰 Treinador de Mapas de Karnaugh](https://rogeriomb-hub.github.io/sistema
 
 🟢 **Para começar**
 
-1. Por que as linhas 10 a 15 recebem X no decodificador BCD → 7 segmentos?
-2. Um X é obrigatório num grupo? Explique.
+**1.** Por que as linhas 10 a 15 recebem X no decodificador BCD → 7 segmentos?
+
+**2.** Um X é obrigatório num grupo? Explique.
 
 🟡 **Aplicando**
 
-3. Simplifique o **segmento b** (1 nos dígitos 0, 1, 2, 3, 4, 7, 8, 9).
-4. Simplifique o **segmento c** (1 em todos os dígitos, menos o 2).
+**3.** Simplifique o **segmento b** (1 nos dígitos 0, 1, 2, 3, 4, 7, 8, 9).
+
+**4.** Simplifique o **segmento c** (1 em todos os dígitos, menos o 2).
 
 🔴 **Desafio**
 
-5. Simplifique os segmentos **d**, **e**, **f** e **g**.
-6. Some o número de portas dos 7 segmentos antes e depois de simplificar. Quanto o circuito diminuiu?
+**5.** Simplifique os segmentos **d**, **e**, **f** e **g**.
+
+**6.** Some o número de portas dos 7 segmentos antes e depois de simplificar. Quanto o circuito diminuiu?
 
 > ✅ Para conferir: **b = <span class="ov">B</span> + <span class="ov">C</span>·<span class="ov">D</span> + C·D** e **c = B + <span class="ov">C</span> + D**. Os outros segmentos, confira no treinador.
 

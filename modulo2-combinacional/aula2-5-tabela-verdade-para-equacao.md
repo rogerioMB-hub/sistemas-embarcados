@@ -95,8 +95,9 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟢 **Para começar**
 
-1. Na linha A = 1, B = 0, C = 1, qual é o termo E correspondente?
-2. Escreva a soma de produtos da tabela:
+**1.** Na linha A = 1, B = 0, C = 1, qual é o termo E correspondente?
+
+**2.** Escreva a soma de produtos da tabela:
 
 | A | B | S |
 |:-:|:-:|:-:|
@@ -107,12 +108,13 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟡 **Aplicando**
 
-3. Um portão automático abre (S = 1) quando o **controle** (C) é apertado **ou** quando o **sensor de veículo** (V) detecta um carro, mas **nunca** se o **sensor de obstáculo** (O) estiver acionado. Monte a tabela verdade (3 variáveis) e escreva a soma de produtos.
-4. Escreva a soma de produtos de uma tabela de 3 variáveis em que S = 1 **somente** nas linhas 0 e 7.
+**3.** Um portão automático abre (S = 1) quando o **controle** (C) é apertado **ou** quando o **sensor de veículo** (V) detecta um carro, mas **nunca** se o **sensor de obstáculo** (O) estiver acionado. Monte a tabela verdade (3 variáveis) e escreva a soma de produtos.
+
+**4.** Escreva a soma de produtos de uma tabela de 3 variáveis em que S = 1 **somente** nas linhas 0 e 7.
 
 🔴 **Desafio**
 
-5. Uma tabela de 3 variáveis tem S = 1 em **7 das 8 linhas**. Quantos termos terá a soma de produtos? Pense numa forma mais curta de escrever essa equação.
+**5.** Uma tabela de 3 variáveis tem S = 1 em **7 das 8 linhas**. Quantos termos terá a soma de produtos? Pense numa forma mais curta de escrever essa equação.
 
 ---
 

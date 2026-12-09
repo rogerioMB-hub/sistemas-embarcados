@@ -121,18 +121,21 @@ No [🧰 Treinador de Mapas de Karnaugh](https://rogeriomb-hub.github.io/sistema
 
 🟢 **Para começar**
 
-1. Num grupo, A vale 1 em todas as células, B muda e C vale 0 em todas. Qual é o termo?
-2. Num mapa de 3 variáveis, qual termo corresponde ao grupo {0, 2, 4, 6}?
+**1.** Num grupo, A vale 1 em todas as células, B muda e C vale 0 em todas. Qual é o termo?
+
+**2.** Num mapa de 3 variáveis, qual termo corresponde ao grupo {0, 2, 4, 6}?
 
 🟡 **Aplicando**
 
-3. Simplifique pelo mapa: S = 1 nas linhas 1, 3, 5 e 7 de uma tabela de 3 variáveis.
-4. Simplifique a soma de produtos do portão automático (exercício 3 da aula 2.5). Compare com o resultado da aula 2.8.
+**3.** Simplifique pelo mapa: S = 1 nas linhas 1, 3, 5 e 7 de uma tabela de 3 variáveis.
+
+**4.** Simplifique a soma de produtos do portão automático (exercício 3 da aula 2.5). Compare com o resultado da aula 2.8.
 
 🔴 **Desafio**
 
-5. Simplifique pelo mapa (4 variáveis): S = 1 nas linhas 0, 1, 2, 3, 8, 9, 10 e 11.
-6. Simplifique: S = <span class="ov">A</span>·<span class="ov">B</span>·<span class="ov">C</span>·<span class="ov">D</span> + <span class="ov">A</span>·<span class="ov">B</span>·C·<span class="ov">D</span> + A·<span class="ov">B</span>·<span class="ov">C</span>·<span class="ov">D</span> + A·<span class="ov">B</span>·C·<span class="ov">D</span> + A·B·C·D.
+**5.** Simplifique pelo mapa (4 variáveis): S = 1 nas linhas 0, 1, 2, 3, 8, 9, 10 e 11.
+
+**6.** Simplifique: S = <span class="ov">A</span>·<span class="ov">B</span>·<span class="ov">C</span>·<span class="ov">D</span> + <span class="ov">A</span>·<span class="ov">B</span>·C·<span class="ov">D</span> + A·<span class="ov">B</span>·<span class="ov">C</span>·<span class="ov">D</span> + A·<span class="ov">B</span>·C·<span class="ov">D</span> + A·B·C·D.
 
 ---
 

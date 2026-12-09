@@ -78,16 +78,17 @@ Faça o caminho contrário: **escreva a expressão na saída de cada porta**, da
 
 🟢 **Para começar**
 
-1. Desenhe o circuito de: **a)** S = A + <span class="ov">B</span> **b)** S = <span class="ov">A</span>·B
+**1.** Desenhe o circuito de: **a)** S = A + <span class="ov">B</span> **b)** S = <span class="ov">A</span>·B
 
 🟡 **Aplicando**
 
-2. Desenhe o circuito de: **a)** S = A·B + C·D **b)** S = (A + B)·(C + D) **c)** S = <span class="ov">A·B</span>
-3. Um circuito tem uma porta E com entradas A e <span class="ov">B</span>, e uma porta E com entradas <span class="ov">A</span> e B. As duas saídas vão para uma porta OU. Escreva a equação.
+**2.** Desenhe o circuito de: **a)** S = A·B + C·D **b)** S = (A + B)·(C + D) **c)** S = <span class="ov">A·B</span>
+
+**3.** Um circuito tem uma porta E com entradas A e <span class="ov">B</span>, e uma porta E com entradas <span class="ov">A</span> e B. As duas saídas vão para uma porta OU. Escreva a equação.
 
 🔴 **Desafio**
 
-4. Desenhe os circuitos de S = <span class="ov">A + B</span> e de S = <span class="ov">A</span> + <span class="ov">B</span>. Quantas portas cada um usa? Eles fazem a mesma coisa? (Use a tabela verdade para responder.)
+**4.** Desenhe os circuitos de S = <span class="ov">A + B</span> e de S = <span class="ov">A</span> + <span class="ov">B</span>. Quantas portas cada um usa? Eles fazem a mesma coisa? (Use a tabela verdade para responder.)
 
 ---
 

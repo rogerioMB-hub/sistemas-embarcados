@@ -140,20 +140,25 @@ Depois, no [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sist
 
 🟢 **Para começar**
 
-1. Desenhe o símbolo das portas E, OU e NÃO e escreva a equação de cada uma.
-2. Complete: na porta **E**, a saída é 1 quando ______. Na porta **OU**, a saída é 0 quando ______.
-3. Quanto vale `1 + 1` na lógica booleana? Por que é diferente da matemática comum?
+**1.** Desenhe o símbolo das portas E, OU e NÃO e escreva a equação de cada uma.
+
+**2.** Complete: na porta **E**, a saída é 1 quando ______. Na porta **OU**, a saída é 0 quando ______.
+
+**3.** Quanto vale `1 + 1` na lógica booleana? Por que é diferente da matemática comum?
 
 🟡 **Aplicando**
 
-4. Monte a tabela verdade de uma porta **E de três entradas** (`S = A·B·C`). Quantas linhas ela tem? Em quantas a saída é 1?
-5. Faça o mesmo para uma porta **OU de três entradas** (`S = A + B + C`).
-6. Um alarme toca (S = 1) se o **sensor da janela** (J) **ou** o **sensor da porta de entrada** (P) for acionado. Que porta lógica representa esse alarme? Escreva a equação e a tabela verdade.
+**4.** Monte a tabela verdade de uma porta **E de três entradas** (`S = A·B·C`). Quantas linhas ela tem? Em quantas a saída é 1?
+
+**5.** Faça o mesmo para uma porta **OU de três entradas** (`S = A + B + C`).
+
+**6.** Um alarme toca (S = 1) se o **sensor da janela** (J) **ou** o **sensor de presença** (P) for acionado. Que porta lógica representa esse alarme? Escreva a equação e a tabela verdade.
 
 🔴 **Desafio**
 
-7. Uma máquina só liga se a **tampa de proteção estiver fechada** (T = 1) **e** o botão de partida for apertado (B = 1). Escreva a equação e a tabela verdade. Depois, desenhe o circuito com chaves e lâmpada.
-8. Pense em uma situação do seu dia a dia que funcione como uma porta NÃO. Descreva a entrada, a saída e a tabela.
+**7.** Uma máquina só liga se a **tampa de proteção estiver fechada** (T = 1) **e** o botão de partida for apertado (B = 1). Escreva a equação e a tabela verdade. Depois, desenhe o circuito com chaves e lâmpada.
+
+**8.** Pense em uma situação do seu dia a dia que funcione como uma porta NÃO. Descreva a entrada, a saída e a tabela.
 
 ---
 

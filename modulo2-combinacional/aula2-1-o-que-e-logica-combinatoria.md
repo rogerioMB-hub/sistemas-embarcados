@@ -89,17 +89,19 @@ Nas próximas aulas vamos escrever a tabela verdade e a equação deste tipo de 
 
 🟢 **Para começar**
 
-1. Quantos valores uma variável lógica pode ter? Quais são?
-2. Dê dois exemplos de variáveis lógicas da sua casa ou do seu trabalho. Diga o que significa 0 e 1 em cada uma.
+**1.** Quantos valores uma variável lógica pode ter? Quais são?
+
+**2.** Dê dois exemplos de variáveis lógicas da sua casa ou do seu trabalho. Diga o que significa 0 e 1 em cada uma.
 
 🟡 **Aplicando**
 
-3. Um alarme toca quando o sensor de fumaça detecta fumaça. Esse circuito é combinacional? Por quê?
-4. Uma lâmpada acende com um toque no botão e só apaga com outro toque. Esse circuito é combinacional ou sequencial? Explique.
+**3.** Um alarme toca quando o sensor de fumaça detecta fumaça. Esse circuito é combinacional? Por quê?
+
+**4.** Uma lâmpada acende com um toque no botão e só apaga com outro toque. Esse circuito é combinacional ou sequencial? Explique.
 
 🔴 **Desafio**
 
-5. Uma bomba d'água liga quando o tanque está vazio e **continua ligada** até o tanque encher, mesmo que o sensor de "vazio" desligue no meio do caminho. Esse circuito precisa de memória? Explique com suas palavras.
+**5.** Uma bomba d'água liga quando o tanque está vazio e **continua ligada** até o tanque encher, mesmo que o sensor de "vazio" desligue no meio do caminho. Esse circuito precisa de memória? Explique com suas palavras.
 
 ---
 

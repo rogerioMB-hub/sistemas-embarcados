@@ -115,19 +115,23 @@ No [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados
 
 🟢 **Para começar**
 
-1. Quais são os símbolos de cada base: 2, 8 e 16?
-2. Por que o hexadecimal precisa de letras?
-3. Quanto vale a letra C em hexadecimal? E a letra F?
+**1.** Quais são os símbolos de cada base: 2, 8 e 16?
+
+**2.** Por que o hexadecimal precisa de letras?
+
+**3.** Quanto vale a letra C em hexadecimal? E a letra F?
 
 🟡 **Aplicando**
 
-4. Continue a contagem em binário: `1100, 1101, 1110, 1111, ____, ____`
-5. Continue a contagem em hexa: `18, 19, ____, ____, ____`
+**4.** Continue a contagem em binário: `1100, 1101, 1110, 1111, ____, ____`
+
+**5.** Continue a contagem em hexa: `18, 19, ____, ____, ____`
 
 🔴 **Desafio**
 
-6. O número `19` pode ser binário? E octal? Justifique.
-7. Por que os sistemas digitais trabalham com o binário?
+**6.** O número `19` pode ser binário? E octal? Justifique.
+
+**7.** Por que os sistemas digitais trabalham com o binário?
 
 ---
 

@@ -261,7 +261,7 @@ function clicaTransfer(k) {
 }
 function painelPasso1() {
   $("painel").innerHTML = `<p class="msg">Cada célula do mapa é uma <b>linha</b> da tabela. O número pequeno no canto é o número da linha.
-    Passe o mouse (ou clique) numa linha da tabela ou numa célula do mapa para ver a correspondência.</p>
+    Passe o mouse sobre uma linha da tabela, ou clique numa célula do mapa, para ver a correspondência.</p>
     <p class="expl">Repare na ordem das colunas: <b>00, 01, 11, 10</b> — de uma coluna para a vizinha, <b>só um bit muda</b>.</p>
     <p><button class="btn pri" id="transf">${mostrarMapa ? "Esconder valores" : "Transferir os valores para o mapa"}</button></p>`;
   $("transf").onclick = () => { mostrarMapa = !mostrarMapa; tudo(); };

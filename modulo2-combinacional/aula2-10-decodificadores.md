@@ -30,7 +30,7 @@ O **decodificador** faz o caminho contrário do codificador: recebe um **código
 
 ### Decodificador 2 → 4
 
-Duas entradas (A, B) e quatro saídas (Y0 a Y3). Só **uma** saída fica em 1: a do número formado por A e B.
+Duas entradas (A, B) e quatro saídas (Y0 a Y3). Aqui **A é o bit mais significativo**: AB = 10 vale 2. Só **uma** saída fica em 1: a do número formado por A e B.
 
 | A | B | Y0 | Y1 | Y2 | Y3 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -52,7 +52,7 @@ Pela soma de produtos (aula 2.5), cada saída tem **um único termo**:
 
 O 74138 é um decodificador pronto, em circuito integrado:
 
-- **3 entradas** de seleção (A, B, C) → **8 saídas** (Y0 a Y7);
+- **3 entradas** de seleção (A, B, C) → **8 saídas** (Y0 a Y7). ⚠️ Atenção: no 74138, **C é o bit mais significativo** e **A é o menos significativo** (ao contrário do nosso decodificador 2 → 4). CBA = 110 seleciona Y6;
 - as saídas são **ativas em nível baixo**: a saída escolhida vai para **0**, e as outras ficam em **1**;
 - tem **3 entradas de habilitação** (G1, <span class="ov">G2A</span>, <span class="ov">G2B</span>). O CI só funciona com G1 = 1, <span class="ov">G2A</span> = 0 e <span class="ov">G2B</span> = 0. Caso contrário, todas as saídas ficam em 1.
 
@@ -120,18 +120,21 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟢 **Para começar**
 
-1. Num decodificador 2 → 4, qual saída fica ativa quando A = 0 e B = 1?
-2. Quais segmentos acendem para mostrar o número 4?
+**1.** Num decodificador 2 → 4, qual saída fica ativa quando A = 0 e B = 1?
+
+**2.** Quais segmentos acendem para mostrar o número 4?
 
 🟡 **Aplicando**
 
-3. Monte a tabela de um decodificador **3 → 8** (saídas ativas em nível alto) e escreva as equações de Y0 e Y5.
-4. No 74138 habilitado, as entradas são C = 1, B = 1, A = 0 (C é o bit mais significativo). Qual saída vai para 0?
+**3.** Monte a tabela de um decodificador **3 → 8** (saídas ativas em nível alto) e escreva as equações de Y0 e Y5.
+
+**4.** No 74138 habilitado, as entradas são C = 1, B = 1, A = 0 (C é o bit mais significativo). Qual saída vai para 0?
 
 🔴 **Desafio**
 
-5. Escreva a soma de produtos (sem simplificar) do segmento **e**. Quantos termos ela tem?
-6. Por que o 74138 tem três entradas de habilitação? Pense em como ligar dois deles para formar um decodificador 4 → 16.
+**5.** Escreva a soma de produtos (sem simplificar) do segmento **e**. Quantos termos ela tem?
+
+**6.** Por que o 74138 tem três entradas de habilitação? Pense em como ligar dois deles para formar um decodificador 4 → 16.
 
 ---
 
@@ -150,7 +153,7 @@ Leituras recomendadas (procure **decodificadores** e **display de 7 segmentos**)
 
 - IDOETA, Ivan V.; CAPUANO, Francisco G. **Elementos de eletrônica digital**. São Paulo: Érica.
 - TOCCI, Ronald J.; WIDMER, Neal S.; MOSS, Gregory L. **Sistemas digitais: princípios e aplicações**. Pearson.
-- Folha de dados do **74HC138** (Texas Instruments ou outro fabricante).
+- TEXAS INSTRUMENTS. **SNx4HC138 3-Line to 8-Line Decoders/Demultiplexers** (folha de dados SCLS107). Disponível em: <https://www.ti.com/lit/gpn/SN74HC138>.
 
 Referências completas em [REFERENCIAS.md](https://github.com/rogerioMB-hub/sistemas-embarcados/blob/main/REFERENCIAS.md).
 

@@ -112,18 +112,21 @@ No [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados
 
 🟢 **Para começar**
 
-1. Converta para decimal: **a)** 1011₂ **b)** 11111111₂ **c)** 10000000₂
-2. Converta para decimal: **a)** 17₈ **b)** 377₈
+**1.** Converta para decimal: **a)** 1011₂ **b)** 11111111₂ **c)** 10000000₂
+
+**2.** Converta para decimal: **a)** 17₈ **b)** 377₈
 
 🟡 **Aplicando**
 
-3. Converta para decimal: **a)** 1F₁₆ **b)** FF₁₆ **c)** 100₁₆
-4. Converta 243₅ para decimal.
+**3.** Converta para decimal: **a)** 1F₁₆ **b)** FF₁₆ **c)** 100₁₆
+
+**4.** Converta 243₅ para decimal.
 
 🔴 **Desafio**
 
-5. Escolha um número entre 50 e 200. Converta para binário (aula 1.3) e depois volte para o decimal. Deu certo?
-6. Qual é o maior número que cabe em **8 bits**? E em hexa, quantos algarismos ele ocupa?
+**5.** Escolha um número entre 50 e 200. Converta para binário (aula 1.3) e depois volte para o decimal. Deu certo?
+
+**6.** Qual é o maior número que cabe em **8 bits**? E em hexa, quantos algarismos ele ocupa?
 
 ---
 

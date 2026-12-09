@@ -78,6 +78,8 @@ Por que isso importa? Imagine um sensor de posição (*encoder*) passando de 3 (
 
 Um **codificador** transforma uma informação "comum" num código. Exemplo: um teclado com 10 teclas (T0 a T9) que gera o BCD da tecla apertada (saídas S3 S2 S1 S0, de pesos 8, 4, 2, 1).
 
+![Teclado com dez teclas, T0 a T9, ligado a um codificador decimal para BCD com quatro saídas: S3 de peso 8, S2 de peso 4, S1 de peso 2 e S0 de peso 1. A tecla 6 gera 0110](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/codificador-bcd.svg)
+
 Considerando que só uma tecla é apertada por vez, cada saída é o **OU** das teclas em que aquele bit vale 1:
 
 | Saída (peso) | Vale 1 nas teclas | Equação |
@@ -113,19 +115,23 @@ Escreva **259** em BCD.
 
 🟢 **Para começar**
 
-1. Escreva em BCD: **a)** 36 **b)** 90 **c)** 2025
-2. Que número decimal é este BCD: 0111 0000 0011?
+**1.** Escreva em BCD: **a)** 36 **b)** 90 **c)** 2025
+
+**2.** Que número decimal é este BCD: 0111 0000 0011?
 
 🟡 **Aplicando**
 
-3. Escreva em Excesso-3 os algarismos 0, 4 e 9.
-4. Na tabela do código Gray, confira que de cada linha para a seguinte **só um bit muda**. Em binário puro isso acontece?
-5. O código 1011 pode aparecer em BCD? Por quê?
+**3.** Escreva em Excesso-3 os algarismos 0, 4 e 9.
+
+**4.** Na tabela do código Gray, confira que de cada linha para a seguinte **só um bit muda**. Em binário puro isso acontece?
+
+**5.** O código 1011 pode aparecer em BCD? Por quê?
 
 🔴 **Desafio**
 
-6. Desenhe o circuito do codificador decimal → BCD (quatro portas OU).
-7. Pesquise: onde o código Gray é usado na indústria?
+**6.** Desenhe o circuito do codificador decimal → BCD (quatro portas OU).
+
+**7.** Pesquise: onde o código Gray é usado na indústria?
 
 ---
 

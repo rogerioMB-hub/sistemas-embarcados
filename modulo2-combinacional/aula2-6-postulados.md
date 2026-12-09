@@ -58,6 +58,8 @@ Eles saem diretamente das tabelas das portas NÃO, OU e E (aula 2.2).
 
 > ⚠️ Atenção ao **A + A = A** e ao **A + 1 = 1**: na matemática comum daria 2A e A + 1. Na álgebra de Boole só existem 0 e 1!
 
+![Postulados com chaves: A + 1 = 1 é uma chave em paralelo com um fio, sempre passa corrente; A·0 = 0 é uma chave em série com uma chave sempre aberta, nunca passa corrente; A + A barrado = 1 são duas chaves que funcionam ao contrário, em paralelo, e uma sempre está fechada](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/postulados-chaves.svg)
+
 ### Provando com a tabela verdade
 
 Um postulado vale para **todos** os valores de A. Como A só pode ser 0 ou 1, basta testar as duas linhas.
@@ -109,16 +111,17 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟢 **Para começar**
 
-1. Complete: A + 0 = ___ · A · 0 = ___ · A + 1 = ___ · A · 1 = ___
-2. Prove com a tabela verdade: **a)** A · <span class="ov">A</span> = 0 **b)** A + A = A
+**1.** Complete: A + 0 = ___ · A · 0 = ___ · A + 1 = ___ · A · 1 = ___
+
+**2.** Prove com a tabela verdade: **a)** A · <span class="ov">A</span> = 0 **b)** A + A = A
 
 🟡 **Aplicando**
 
-3. Simplifique usando só postulados: **a)** S = B + B **b)** S = C·<span class="ov">C</span> + D **c)** S = <span class="ov"><span class="ov">A</span></span>·1
+**3.** Simplifique usando só postulados: **a)** S = B + B **b)** S = C·<span class="ov">C</span> + D **c)** S = <span class="ov"><span class="ov">A</span></span>·1
 
 🔴 **Desafio**
 
-4. Simplifique S = (A + <span class="ov">A</span>)·B + B·0. Diga qual postulado usou em cada passo.
+**4.** Simplifique S = (A + <span class="ov">A</span>)·B + B·0. Diga qual postulado usou em cada passo.
 
 ---
 

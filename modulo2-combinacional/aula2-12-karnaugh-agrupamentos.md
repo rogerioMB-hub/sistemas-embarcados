@@ -107,18 +107,21 @@ No [🧰 Treinador de Mapas de Karnaugh](https://rogeriomb-hub.github.io/sistema
 
 🟢 **Para começar**
 
-1. Quais tamanhos de grupo são permitidos?
-2. Num mapa de 3 variáveis, as células 4 e 6 podem formar um par? Por quê?
+**1.** Quais tamanhos de grupo são permitidos?
+
+**2.** Num mapa de 3 variáveis, as células 4 e 6 podem formar um par? Por quê?
 
 🟡 **Aplicando**
 
-3. Num mapa de 4 variáveis, todas as células da primeira coluna (0, 4, 12, 8) valem 1. Que grupo você faria?
-4. Agrupe o mapa de 3 variáveis com S = 1 nas células 0, 2, 4 e 6.
+**3.** Num mapa de 4 variáveis, todas as células da primeira coluna (0, 4, 12, 8) valem 1. Que grupo você faria?
+
+**4.** Agrupe o mapa de 3 variáveis com S = 1 nas células 0, 2, 4 e 6.
 
 🔴 **Desafio**
 
-5. Num mapa de 4 variáveis, S = 1 nas células 0, 2, 8, 10 e 5. Quantos grupos são necessários? Desenhe-os.
-6. Por que é melhor fazer **uma quadra** do que **dois pares** cobrindo as mesmas 4 células?
+**5.** Num mapa de 4 variáveis, S = 1 nas células 0, 2, 8, 10 e 5. Quantos grupos são necessários? Desenhe-os.
+
+**6.** Por que é melhor fazer **uma quadra** do que **dois pares** cobrindo as mesmas 4 células?
 
 ---
 

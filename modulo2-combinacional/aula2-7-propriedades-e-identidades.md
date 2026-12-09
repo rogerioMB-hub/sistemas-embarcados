@@ -115,18 +115,21 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 
 🟢 **Para começar**
 
-1. Aplique De Morgan: **a)** <span class="ov">X·Y</span> **b)** <span class="ov">X + Y</span>
-2. Coloque em evidência: **a)** A·B + A·C **b)** A·<span class="ov">B</span> + A·B
+**1.** Aplique De Morgan: **a)** <span class="ov">X·Y</span> **b)** <span class="ov">X + Y</span>
+
+**2.** Coloque em evidência: **a)** A·B + A·C **b)** A·<span class="ov">B</span> + A·B
 
 🟡 **Aplicando**
 
-3. Prove o 2º teorema de De Morgan com a tabela verdade.
-4. Aplique De Morgan até não restar barra sobre grupos: **a)** <span class="ov">A·B·C</span> **b)** <span class="ov">A·B + C</span>
+**3.** Prove o 2º teorema de De Morgan com a tabela verdade.
+
+**4.** Aplique De Morgan até não restar barra sobre grupos: **a)** <span class="ov">A·B·C</span> **b)** <span class="ov">A·B + C</span>
 
 🔴 **Desafio**
 
-5. Prove a identidade A + A·B = A com a tabela verdade.
-6. Mostre que uma porta E com uma bolinha em **cada** entrada e uma na saída se comporta como uma porta OU. (Dica: use De Morgan e o postulado <span class="ov"><span class="ov">A</span></span> = A.)
+**5.** Prove a identidade A + A·B = A com a tabela verdade.
+
+**6.** Mostre que uma porta E com uma bolinha em **cada** entrada e uma na saída se comporta como uma porta OU. (Dica: use De Morgan e o postulado <span class="ov"><span class="ov">A</span></span> = A.)
 
 ---
 
