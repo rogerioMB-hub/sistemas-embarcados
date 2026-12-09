@@ -81,7 +81,9 @@ Na **aula 2.8** vamos ver de onde elas vêm — e descobrir que não são regras
 
 ## 🎬 Vídeos
 
-- 🎬 [Lógica combinatória: teoremas da álgebra booleana](https://youtu.be/8mZhkvgO23w) — 26 min *(parte das propriedades e identidades)*
+- 🎬 Teoremas da álgebra booleana — trechos desta aula:
+  - [8:24 — propriedades comutativa, associativa e distributiva](https://youtu.be/8mZhkvgO23w?t=504) (até 12:50)
+  - [13:46 — provando igualdades passo a passo (identidades)](https://youtu.be/8mZhkvgO23w?t=826)
 - 🎬 [Lógica combinatória: os teoremas de Morgan](https://youtu.be/VQXLuodRhg8) — 12 min
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.

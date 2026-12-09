@@ -116,7 +116,7 @@ Leitura: "a bomba liga quando **A e B**, ou **A e C**, ou **B e C** estão em 1"
 
 ## 🎬 Vídeo
 
-🎬 [Lógica combinatória: teoremas da álgebra booleana](https://youtu.be/8mZhkvgO23w) — 26 min *(parte de simplificação)*
+🎬 [Teoremas da álgebra booleana — 13:46: manipulação algébrica passo a passo](https://youtu.be/8mZhkvgO23w?t=826) (até o fim)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

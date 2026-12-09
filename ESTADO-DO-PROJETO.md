@@ -128,6 +128,8 @@ Karnaugh parte I (9utSVAJsyQs): trechos aplicados nas aulas 2.11 (01:23, 06:35, 
 
 Karnaugh parte II (O8ci61EfWEI): trechos na 2.13 (0:24, 1:43, 3:22, 5:11). O vídeo usa AB nas linhas e C nas colunas no mapa de 3 variáveis → nota na 2.11 e na 2.13. Termos "laço" e "empréstimo" incluídos como sinônimos na 2.12.
 
+Teoremas (8mZhkvgO23w): 2.6 → 0:26–8:20; 2.7 → 8:24–12:50 e 13:46; 2.8 → 13:46–fim. ✅
+
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)

@@ -77,8 +77,11 @@ A última coluna é sempre 1. ✔️ Provado.
 
 ## 🎬 Vídeo
 
-🎬 [Lógica combinatória: teoremas da álgebra booleana](https://youtu.be/8mZhkvgO23w) — 26 min
-*(Nesta aula, foque na parte dos **postulados**. O restante do vídeo será usado nas aulas 2.7 e 2.8.)*
+🎬 Lógica combinatória: teoremas da álgebra booleana — para esta aula:
+
+- [0:26 — regras de uma variável: operações com 0 e 1 e com o complemento, provadas pela tabela verdade](https://youtu.be/8mZhkvgO23w?t=26) (até 8:20)
+
+*(O restante do vídeo é usado nas aulas 2.7 e 2.8.)*
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
