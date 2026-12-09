@@ -136,6 +136,37 @@ Códigos II (W1AtIoAacjA): 2.10 → 00:21, 12:16 (7442), 15:34; 2.14 → 02:22, 
 
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
+## Levantamento do canal (Gemini, 09/12) — vídeos candidatos fora da playlist
+
+> Sem IDs ainda. Itens 101–150 do Studio não foram incluídos no levantamento.
+
+**Módulo 2**
+- O vídeo de portas lógicas também mostra **NAND e NOR** → considerar incluir na 2.2 ou na 2.7 (De Morgan).
+- Resolução das provas do 1º bimestre (2022) → `exercicios/`.
+
+**Módulo 4 — sem código (podem entrar cedo)**
+- Sistemas microcontrolados: uma breve introdução (Lpu1YhLejHg) → 4.1/4.3 ✅ já mapeado
+- Memórias: expansão de endereços (parte I) → 4.2 (aprofundamento)
+- Conhecendo o ESP32: falando (bem) dele (20:33) → **4.4b**
+- Hands On da placa Raspberry Pi Pico (8:05) → **4.4c**; Soldando barras de pinos no Pi Pico (4:48) → 4.4c
+- Primeiro contato com a bluepill – STM32 (21:21; código C a partir de 03:48) → 4.4 (comparativo, só o início)
+- Aquisição e processamento de sinais: conversão A/D partes I e II (teoria) → aula de ADC
+- Controle de velocidade de motor CC com PWM e MOSFET; MOSFETs tipo intensificação: condições de projeto → aula de PWM (teoria/hardware)
+- Arduino Básico #15: teoria da comunicação serial → UART (só teoria)
+
+**Módulo 4 — MicroPython (linguagem do curso)**
+- Raspberry Pi Pico: programando com MicroPython e Thonny – pisca-led (18:17) → **4.5** (instalação, firmware, primeiro programa)
+- Raspberry Pi Pico e o laço FOR (MicroPython) (5:24) → 4.5/4.6
+- Utilizando duas instâncias do Thonny (2:25) → trilhas UART/I2C
+- Comunicação de duas Pico por I2C (2:00, não listado) → trilha I2C (MC03)
+
+**Módulo 4 — em C/Arduino (usar só trechos de teoria, se usar)**
+- Arduino básico #2 (placa Uno R3, sem código) → comparativo de placas
+- Arduino básico #4 (teoria de quantização) → ADC
+- Arduino básico #8 (PWM) → PWM
+- 74HC595 com Arduino → 4.7 (só a teoria)
+- Techno drops 010 (timer, prescaler — STM32) → aula de timers (só a ideia de prescaler)
+
 ## A produzir (sem vídeo)
 2.1 · 2.8.c (identidades auxiliares) · 2.11.c (MK nos decodificadores) · 3.1 · 3.5 (contadores) · 4.1–4.5 · 4.8+ (ADC, PWM, interrupções, timers).
 
