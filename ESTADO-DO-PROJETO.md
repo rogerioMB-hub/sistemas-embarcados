@@ -65,6 +65,10 @@ Sem limite rígido de aulas. Links dos vídeos de FFs: ✅ (VIDEOS.md). Resumos 
 - Adaptar o Módulo 1 ao novo padrão. ✅ feito: tempo/roteiro, 5 desenhos SVG, exercícios em degraus, 📚 Para saber mais, dica do resumo no YouTube.
 - Professor vai procurar: IDs dos vídeos Dúvidas #03 e Tinkercad; edições dos livros na biblioteca.
 
+## Decisão estratégica (09/12, 17:15)
+- **Os minicursos MC01–MC06 serão substituídos por este repositório.** O conteúdo deles será **migrado** (não apenas linkado) e adaptado ao novo padrão (acessibilidade, tempo/roteiro, 🟢🟡🔴, referências, vídeos).
+- Enquanto a migração não termina, os minicursos continuam no ar. Ao final, cada minicurso recebe um aviso apontando para a disciplina.
+
 ## Novas diretrizes (09/12/2026)
 - Acessibilidade TDAH/TEA (DUA), desenhos SVG, animações controladas pelo aluno, referências verificadas — ver GUIA-CONSTRUCAO.
 - Módulo 1 foi feito antes dessas diretrizes: **adaptar depois** que a aula piloto 2.2 for aprovada (tempo/roteiro, desenhos, degraus nos exercícios, 📚 Para saber mais).
