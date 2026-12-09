@@ -45,7 +45,9 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 - Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aprovada** (formato).
 
 ## Próximo
-Módulo 2: aula 2.1, depois 2.3 a 2.8.
+- Aulas 2.1 a 2.8 (+ 2.5 extra) publicadas em 09/12. Equivalências conferidas no gerador (16 pares). **Professor revisar.**
+- Seguir: Treinador de Karnaugh → 2.9 a 2.14.
+- Link "próxima" da 2.8 aponta para 2.9 (ainda não existe).
 - Wokwi no Módulo 2: **em aberto** — não verificado se um projeto só com portas lógicas roda sem placa/aba de código. A aula 2.2 usa o simulador próprio; decisão com o professor.
 - Barras de negação nas aulas: usar `<span class="ov">…</span>` (CSS em `assets/css/style.scss`). Aparece no site (Pages); na visualização do GitHub a barra não aparece.
 

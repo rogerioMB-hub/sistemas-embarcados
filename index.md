@@ -27,7 +27,19 @@ No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele
 | [1.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-4-qualquer-base-para-decimal) | De qualquer base para o decimal |
 
 ## Módulo 2 — Lógica combinatória
-*Em construção.* Aula piloto: [2.2 — Portas E, OU e NÃO](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-2-portas-e-ou-nao) ⚠️ em validação
+
+| Aula | Tema |
+|---|---|
+| [2.1](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-1-o-que-e-logica-combinatoria) | O que é lógica combinatória |
+| [2.2](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-2-portas-e-ou-nao) | Portas lógicas E, OU e NÃO |
+| [2.3](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-3-equacao-para-tabela-verdade) | Da equação para a tabela verdade |
+| [2.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-4-circuito-e-equacao) | Do circuito para a equação (e vice-versa) |
+| [2.5](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-5-tabela-verdade-para-equacao) | Da tabela verdade para a equação |
+| [2.5 extra](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-5-extra-simulando-circuitos) | Simulando circuitos (Logic Circuit e Tinkercad) |
+| [2.6](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-6-postulados) | Postulados |
+| [2.7](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-7-propriedades-e-identidades) | Propriedades, De Morgan e identidades auxiliares |
+| [2.8](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-8-simplificacao) | Simplificação de circuitos |
+| 2.9 a 2.14 | Códigos, decodificadores e Mapas de Karnaugh — *em construção* |
 
 ## Módulo 3 — Lógica sequencial
 *Em construção.*
