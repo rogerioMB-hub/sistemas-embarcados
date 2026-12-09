@@ -2,7 +2,13 @@
 
 > Leia este arquivo ao retomar o trabalho.
 
-**Última atualização:** 09/12/2026 (tarde)
+**Última atualização:** 09/12/2026 (fim do dia)
+
+## ▶ Retomar aqui (10/12)
+1. Esboço do **Módulo 4 — Por dentro do microcontrolador** (sem código; vídeos já mapeados em VIDEOS.md).
+2. Depois: Módulo 5 = migração do **MC01** (ler os repositórios `rogerioMB-hub/minicurso_0X-embarcados` direto pelo GitHub).
+3. Pendências com o professor: carga horária (núcleo × aprofundamento); link do projeto Wokwi da 3.8; resumos dos vídeos de registradores, latch e FF D; validar as 4 ferramentas 🧰.
+4. Ordem de módulos proposta: 4 µC por dentro · 5 primeiros programas (MC01) · 6 periféricos internos (novo) · 7 saídas visuais (MC05) · 8 UART (MC02) · 9 I2C/SPI (MC03, MC04) · 10 ESP-NOW (MC06).
 
 ## Feito
 - Esboço v2 aprovado (4 módulos, ferramentas fechadas nos Módulos 1 a 3, vídeos do canal mapeados).
