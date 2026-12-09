@@ -27,6 +27,8 @@ Ao final desta aula você será capaz de:
 
 Na aula 2.5 a equação da bomba ficou com 4 termos. Para deixá-la menor, precisamos de **regras** que digam quando duas expressões são iguais. As mais básicas são os **postulados**.
 
+> 📖 No vídeo, os postulados aparecem com o nome de **teoremas de uma variável**.
+
 > Os **postulados** são as regras que **reduzem**: cada um troca uma expressão por outra **mais curta** (às vezes por 0 ou 1).
 
 Eles saem diretamente das tabelas das portas NÃO, OU e E (aula 2.2).
