@@ -56,6 +56,8 @@ A variável **A** fica nas linhas e **B** nas colunas:
 
 ![Mapas de 3 e 4 variáveis com as células numeradas. As colunas e as linhas de dois bits seguem a ordem 00, 01, 11, 10](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/mk-estrutura.svg)
 
+> 📌 **Outra forma de desenhar:** o mapa de 3 variáveis também pode ter **AB nas linhas** e **C nas colunas** (o mapa fica "em pé", com 4 linhas e 2 colunas). É assim no vídeo da parte II. O resultado é o mesmo, desde que as variáveis de 2 bits sigam a ordem 00, 01, 11, 10.
+
 ### A ordem 00, 01, 11, 10
 
 Repare: as colunas **não** seguem a contagem binária (00, 01, **10**, **11**). Elas seguem **00, 01, 11, 10** — o **código Gray** da aula 2.9.

@@ -33,13 +33,15 @@ A·B·C + A·B·<span class="ov">C</span> = A·B·(C + <span class="ov">C</span>
 
 No mapa, termos assim estão em **células vizinhas**. **Agrupar** células vizinhas é fazer essa simplificação **sem contas**.
 
+> 📖 Nos vídeos, o grupo também é chamado de **laço**.
+
 ### As regras
 
 1. Agrupe **somente células com 1**. (Células com X — "tanto faz" — podem entrar se ajudarem.)
 2. Cada grupo tem **1, 2, 4, 8 ou 16** células (potências de 2). **Nunca 3, 5, 6...**
 3. O grupo tem forma de **retângulo** (ou quadrado). Nada de "L" nem diagonal.
 4. **Todo 1** precisa estar em **pelo menos um** grupo.
-5. Um 1 **pode** estar em mais de um grupo, se isso deixar os grupos maiores.
+5. Um 1 **pode** estar em mais de um grupo, se isso deixar os grupos maiores. (Nos vídeos, isso é chamado de **"empréstimo"**: um grupo "pega emprestado" um 1 que já está em outro.)
 
 ### As bordas
 

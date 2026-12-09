@@ -99,7 +99,13 @@ Sem o mapa, a soma de produtos teria **8 termos de 4 variáveis**. Agora são **
 ## 🎬 Vídeos
 
 - 🎬 [Mapas de Karnaugh (parte I) — 07:04: extraindo a equação simplificada](https://youtu.be/9utSVAJsyQs?t=424)
-- 🎬 [Lógica Combinatória: Mapa de Karnaugh (parte II) - exercício de simplificação de equação](https://youtu.be/O8ci61EfWEI) — 9 min
+- 🎬 Mapa de Karnaugh (parte II) — um exercício completo, do começo ao fim (9 min):
+  - [0:24 — montagem do mapa](https://youtu.be/O8ci61EfWEI?t=24)
+  - [1:43 — transferência dos valores](https://youtu.be/O8ci61EfWEI?t=103)
+  - [3:22 — agrupamentos e "empréstimo"](https://youtu.be/O8ci61EfWEI?t=202)
+  - [5:11 — extração da equação: fica o que não muda](https://youtu.be/O8ci61EfWEI?t=311)
+
+> 📌 No vídeo da parte II, o mapa de 3 variáveis está desenhado com **AB nas linhas** e **C nas colunas** — o contrário do que usamos nestas aulas. **As duas formas funcionam**: o que importa é manter a ordem 00, 01, 11, 10. Veja a nota na aula 2.11.
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

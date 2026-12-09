@@ -126,6 +126,8 @@ Módulo 4 — vídeo "Sistemas microcontrolados e microprocessados" (Lpu1YhLejHg
 
 Karnaugh parte I (9utSVAJsyQs): trechos aplicados nas aulas 2.11 (01:23, 06:35, 22:39), 2.12 (06:59, 31:48) e 2.13 (07:04). ✅
 
+Karnaugh parte II (O8ci61EfWEI): trechos na 2.13 (0:24, 1:43, 3:22, 5:11). O vídeo usa AB nas linhas e C nas colunas no mapa de 3 variáveis → nota na 2.11 e na 2.13. Termos "laço" e "empréstimo" incluídos como sinônimos na 2.12.
+
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)
