@@ -45,11 +45,10 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 - Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aprovada** (formato).
 
 ## Próximo
-- Aulas 2.1 a 2.8 (+ 2.5 extra) publicadas em 09/12. Equivalências conferidas no gerador (16 pares). **Professor revisar.**
-- Seguir: Treinador de Karnaugh → 2.9 a 2.14.
-- Link "próxima" da 2.8 aponta para 2.9 (ainda não existe).
-- Wokwi no Módulo 2: **em aberto** — não verificado se um projeto só com portas lógicas roda sem placa/aba de código. A aula 2.2 usa o simulador próprio; decisão com o professor.
-- Barras de negação nas aulas: usar `<span class="ov">…</span>` (CSS em `assets/css/style.scss`). Aparece no site (Pages); na visualização do GitHub a barra não aparece.
+- **Módulo 2 completo** (2.1–2.14 + 2.5 extra) em 09/12. Professor revisar.
+- Treinador de Karnaugh testado: solução mínima conferida contra busca exaustiva em 120 mapas aleatórios (com X), 0 divergências. **Validar.**
+- Códigos escolhidos na 2.9: BCD 8421, Excesso-3, Gray; codificador teclado → BCD.
+- Seguir: esboço do Módulo 3 (lógica sequencial).
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅

@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧰 Treinador de Mapas de Karnaugh</title>
+<style>
+  :root{--bg:#0f1e3a;--card:#16294d;--line:#2b4577;--txt:#e8eefc;--muted:#a9bce0;--acc:#3ddc84;--hl:#ffd166;--zero:#8a9cc4;--err:#ff8a8a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;font-size:17px}
+  main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+  h2{font-size:1.08rem;margin:0 0 10px;color:var(--hl)}
+  .passos{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .passos button{font:inherit;padding:9px 14px;border-radius:10px;border:2px solid var(--line);background:#0b1730;color:var(--txt);cursor:pointer}
+  .passos button[aria-current="step"]{border-color:var(--acc);color:var(--acc);font-weight:700}
+  button{font:inherit;cursor:pointer}
+  button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+  .btn{padding:8px 14px;border-radius:8px;border:2px solid var(--line);background:#0b1730;color:var(--txt)}
+  .btn.pri{border-color:var(--acc);color:var(--acc);font-weight:700}
+  .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  label{color:var(--muted);font-size:.92rem}
+  input[type=text]{font:inherit;font-family:ui-monospace,Consolas,monospace;font-size:1.1rem;padding:8px 10px;border-radius:8px;border:2px solid var(--line);background:#0b1730;color:var(--txt);min-width:260px;text-transform:uppercase}
+  select{font:inherit;padding:7px 10px;border-radius:8px;border:2px solid var(--line);background:#0b1730;color:var(--txt)}
+  .grid2{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+  @media (max-width:760px){.grid2{grid-template-columns:1fr}}
+  table{border-collapse:collapse;font-family:ui-monospace,Consolas,monospace}
+  .tv th,.tv td{border:1px solid var(--line);padding:3px 10px;text-align:center;font-size:.95rem}
+  .tv th{background:#0b1730;color:var(--muted)}
+  .tv tr.on td{background:#3a3210;color:var(--hl)}
+  .tv td.n{color:var(--muted);font-size:.8rem}
+  .tvb{font:inherit;font-family:ui-monospace,Consolas,monospace;width:2.4em;border-radius:6px;border:2px solid var(--line);background:#0b1730;color:var(--zero);padding:1px 0}
+  .tvb.v1{background:var(--acc);border-color:var(--acc);color:#08160e;font-weight:700}
+  .tvb.vX{background:#5b4a12;border-color:var(--hl);color:var(--hl);font-weight:700}
+  .mk{margin-top:6px}
+  .mk th{color:var(--muted);font-weight:600;padding:4px 8px;font-size:.95rem}
+  .mk th.canto{font-family:"Times New Roman",Georgia,serif;font-size:1.05rem;color:var(--txt);position:relative;width:70px;height:46px}
+  .mk td{border:2px solid var(--line);width:68px;height:62px;text-align:center;position:relative;padding:0}
+  .cel{width:100%;height:100%;border:0;background:transparent;color:var(--txt);font:700 1.4rem ui-monospace,Consolas,monospace;position:relative;padding:0}
+  .cel .idx{position:absolute;left:4px;top:2px;font-size:.7rem;color:var(--muted);font-weight:400}
+  .cel .gs{position:absolute;right:3px;bottom:2px;font-size:.72rem;font-weight:700;display:flex;gap:2px}
+  .cel .gs span{border-radius:4px;padding:0 3px;color:#08160e}
+  .cel.v0{color:var(--zero);font-weight:400}
+  .cel.vX{color:var(--hl)}
+  .cel.sel{outline:4px solid var(--hl);outline-offset:-4px}
+  .cel.liga{background:#3a3210}
+  .msg{margin:10px 0 0;font-size:1rem}
+  .ok{color:var(--acc);font-weight:700} .bad{color:var(--err);font-weight:700}
+  .eq{font-family:"Times New Roman",Georgia,serif;font-size:1.45rem}
+  .ov{display:inline-block;border-top:2px solid currentColor;line-height:1.1;padding-top:2px}
+  .grupos li{margin:6px 0}
+  .tag{display:inline-block;min-width:1.6em;text-align:center;border-radius:5px;padding:0 5px;font-weight:700;color:#08160e;margin-right:6px}
+  .expl{color:var(--muted);font-size:.95rem}
+  .expl table{margin-top:6px}
+  .expl td,.expl th{border:1px solid var(--line);padding:2px 8px;text-align:center}
+  .muda{color:var(--err)} .fica{color:var(--acc);font-weight:700}
+  .ref{color:var(--muted);font-size:.85rem;margin-top:22px}
+  .sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<main>
+  <h1>🧰 Treinador de Mapas de Karnaugh</h1>
+  <p class="sub">Construa o mapa, transfira a tabela verdade, faça os agrupamentos e veja a equação simplificada aparecer.</p>
+
+  <div class="card">
+    <h2>Escolha o problema</h2>
+    <div class="row">
+      <label for="nv">Variáveis</label>
+      <select id="nv"><option>2</option><option selected>3</option><option>4</option></select>
+      <label for="expr">ou digite uma equação</label>
+      <input type="text" id="expr" placeholder="ex.: A'.B.C + A.B'.C + A.B.C' + A.B.C" autocomplete="off" spellcheck="false">
+      <button class="btn" id="usar">Usar equação</button>
+      <button class="btn" id="sortear">🎲 Sortear exercício</button>
+    </div>
+    <p class="msg" id="msgprob" aria-live="polite"></p>
+  </div>
+
+  <nav class="passos" aria-label="Etapas">
+    <button data-p="1" aria-current="step">① Tabela → mapa</button>
+    <button data-p="2">② Agrupar</button>
+    <button data-p="3">③ Equação</button>
+  </nav>
+
+  <div class="card">
+    <div class="grid2">
+      <div>
+        <h2>Tabela verdade</h2>
+        <div id="tv"></div>
+        <p class="expl">Clique em <b>S</b> para trocar 0 → 1 → X → 0.<br>X = "tanto faz" (não importa).</p>
+      </div>
+      <div>
+        <h2 id="titmapa">Mapa de Karnaugh</h2>
+        <div id="mapa"></div>
+        <div id="painel" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="cardgrupos">
+    <h2>Seus agrupamentos</h2>
+    <ol class="grupos" id="grupos"></ol>
+    <div id="resultado" aria-live="polite"></div>
+  </div>
+
+  <p class="ref">Regras dos agrupamentos: só células com 1 (ou X); quantidade 1, 2, 4, 8 ou 16; forma retangular; as bordas se continuam (a última coluna encosta na primeira; a última linha encosta na primeira).<br>
+  Material de apoio — Sistemas Embarcados · IFRS Campus Rio Grande · Prof. Rogério Malta Branco</p>
+</main>
+
+<script>
+const VARS_OK = "ABCDE";
+
+function tokens(txt) {
+  const t = [];
+  for (const c0 of txt.toUpperCase()) {
+    const c = c0 === "·" || c0 === "*" ? "." : (c0 === "’" || c0 === "´" ? "'" : c0);
+    if (c === " ") continue;
+    if (VARS_OK.includes(c) || "01+.'()/".includes(c)) t.push(c);
+    else throw new Error(`O símbolo "${c0}" não é reconhecido. Use letras A a E, . + ' ( )`);
+  }
+  return t;
+}
+
+function analisa(txt) {
+  const t = tokens(txt);
+  if (!t.length) throw new Error("Digite uma equação.");
+  let i = 0;
+  const ver = () => t[i];
+  const come = c => { if (t[i] !== c) throw new Error(c === ")" ? "Falta fechar um parêntese ')'." : `Esperava "${c}".`); i++; };
+  const iniciaBase = c => c !== undefined && (VARS_OK.includes(c) || c === "0" || c === "1" || c === "(" || c === "/");
+
+  function ou() {
+    let n = e();
+    while (ver() === "+") { i++; if (!iniciaBase(ver())) throw new Error("Depois do '+' falta um termo."); n = {op: "+", a: n, b: e()}; }
+    return n;
+  }
+  function e() {
+    let n = nao();
+    while (ver() === "." || iniciaBase(ver())) {
+      if (ver() === ".") { i++; if (!iniciaBase(ver())) throw new Error("Depois do '.' falta um termo."); }
+      n = {op: ".", a: n, b: nao()};
+    }
+    return n;
+  }
+  function nao() {
+    let n = base();
+    while (ver() === "'") { i++; n = {op: "'", a: n}; }
+    return n;
+  }
+  function base() {
+    const c = ver();
+    if (c === undefined) throw new Error("A equação terminou antes do esperado.");
+    if (VARS_OK.includes(c)) { i++; return {v: c}; }
+    if (c === "0" || c === "1") { i++; return {k: +c}; }
+    if (c === "/") { i++; return {op: "'", a: base()}; }
+    if (c === "(") { i++; const n = ou(); come(")"); return {par: n}; }
+    if (c === ")") throw new Error("Há um ')' sem o '(' correspondente.");
+    throw new Error(`"${c}" está num lugar inesperado.`);
+  }
+  const arv = ou();
+  if (i < t.length) throw new Error(t[i] === ")" ? "Há um ')' sem o '(' correspondente." : `"${t[i]}" está num lugar inesperado.`);
+  return arv;
+}
+
+const tira = n => n.par ? tira(n.par) : n;
+function avalia(n, amb) {
+  if (n.par) return avalia(n.par, amb);
+  if (n.v) return amb[n.v];
+  if ("k" in n) return n.k;
+  if (n.op === "'") return 1 - avalia(n.a, amb);
+  if (n.op === ".") return avalia(n.a, amb) & avalia(n.b, amb);
+  return avalia(n.a, amb) | avalia(n.b, amb);
+}
+function variaveis(n, s = new Set()) {
+  if (n.par) variaveis(n.par, s);
+  else if (n.v) s.add(n.v);
+  else if (n.a) { variaveis(n.a, s); if (n.b) variaveis(n.b, s); }
+  return [...s].sort();
+}
+
+
+
+const $ = id => document.getElementById(id);
+const CORES = ["#3ddc84","#ffd166","#7cc4ff","#ff9e7a","#d7a6ff","#9ef0e0","#f5a3c7","#c8e06a"];
+const GRAY = [0, 1, 3, 2];
+let n = 3, S = [], grupos = [], sel = new Set(), passo = 1;
+
+/* ---------- geometria do mapa ---------- */
+function layout(n) {
+  // devolve {linhas:[{rot, bits}], colunas:[...], varsL, varsC}
+  if (n === 2) return {varsL: "A", varsC: "B", L: [0, 1], C: [0, 1], bl: 1, bc: 1};
+  if (n === 3) return {varsL: "A", varsC: "BC", L: [0, 1], C: GRAY, bl: 1, bc: 2};
+  return {varsL: "AB", varsC: "CD", L: GRAY, C: GRAY, bl: 2, bc: 2};
+}
+const bin = (v, k) => v.toString(2).padStart(k, "0");
+const idx = (lv, cv, g) => (lv << g.bc) | cv;   // número da linha da tabela verdade
+const VARS = () => "ABCD".slice(0, n).split("");
+
+/* ---------- tabela verdade ---------- */
+function desenhaTV() {
+  const V = VARS();
+  let h = `<table class="tv"><thead><tr><th>#</th>${V.map(v => `<th>${v}</th>`).join("")}<th>S</th></tr></thead><tbody>`;
+  for (let k = 0; k < 2 ** n; k++) {
+    h += `<tr data-k="${k}"><td class="n">${k}</td>${bin(k, n).split("").map(b => `<td>${b}</td>`).join("")}
+          <td><button class="tvb v${S[k]}" data-k="${k}" aria-label="linha ${k}, saída ${S[k]}">${S[k]}</button></td></tr>`;
+  }
+  $("tv").innerHTML = h + "</tbody></table>";
+  $("tv").querySelectorAll(".tvb").forEach(b => b.onclick = () => {
+    const k = +b.dataset.k; S[k] = S[k] === 0 ? 1 : S[k] === 1 ? "X" : 0;
+    grupos = grupos.filter(g => g.cells.every(c => S[c] !== 0)); sel.clear();
+    tudo(); $("tv").querySelector(`.tvb[data-k="${k}"]`).focus();
+  });
+  $("tv").querySelectorAll("tr[data-k]").forEach(tr => {
+    tr.onmouseenter = () => liga(+tr.dataset.k, true); tr.onmouseleave = () => liga(+tr.dataset.k, false);
+  });
+}
+function liga(k, on) {
+  const c = $("mapa").querySelector(`.cel[data-k="${k}"]`); if (c) c.classList.toggle("liga", on);
+  const r = $("tv").querySelector(`tr[data-k="${k}"]`); if (r) r.classList.toggle("on", on);
+}
+
+/* ---------- mapa ---------- */
+function desenhaMapa() {
+  const g = layout(n);
+  let h = `<table class="mk"><thead><tr><th class="canto"><span style="position:absolute;left:6px;bottom:2px">${g.varsL}</span><span style="position:absolute;right:6px;top:2px">${g.varsC}</span></th>`;
+  g.C.forEach(c => h += `<th>${bin(c, g.bc)}</th>`);
+  h += "</tr></thead><tbody>";
+  g.L.forEach(l => {
+    h += `<tr><th>${bin(l, g.bl)}</th>`;
+    g.C.forEach(c => {
+      const k = idx(l, c, g), v = S[k];
+      const gs = grupos.map((gr, i) => gr.cells.includes(k) ? `<span style="background:${CORES[i % 8]}">${i + 1}</span>` : "").join("");
+      const bg = grupos.findIndex(gr => gr.cells.includes(k));
+      const estilo = passo >= 2 && bg >= 0 ? `style="background:${CORES[bg % 8]}33"` : "";
+      const mostra = passo === 1 && !mostrarMapa ? "" : v;
+      h += `<td ${estilo}><button class="cel v${v} ${sel.has(k) ? "sel" : ""}" data-k="${k}" aria-label="célula ${k}${mostra === "" ? "" : ", valor " + v}${gs ? ", grupos " + grupos.map((gr, i) => gr.cells.includes(k) ? i + 1 : "").filter(Boolean).join(" e ") : ""}">
+            <span class="idx">${k}</span>${mostra}<span class="gs">${gs}</span></button></td>`;
+    });
+    h += "</tr>";
+  });
+  $("mapa").innerHTML = h + "</tbody></table>";
+  $("mapa").querySelectorAll(".cel").forEach(b => {
+    const k = +b.dataset.k;
+    b.onmouseenter = () => liga(k, true); b.onmouseleave = () => liga(k, false);
+    b.onclick = () => {
+      if (passo === 1) { preencher[k] = (preencher[k] ?? -1) + 1; return clicaTransfer(k); }
+      if (S[k] === 0) { $("painel").innerHTML = `<p class="msg bad">A célula ${k} vale 0. Agrupamentos só com 1 (ou X).</p>`; return; }
+      sel.has(k) ? sel.delete(k) : sel.add(k); tudo(); $("mapa").querySelector(`.cel[data-k="${k}"]`).focus();
+    };
+  });
+}
+
+/* ---------- passo 1: transferência ---------- */
+let mostrarMapa = false, preencher = {};
+function clicaTransfer(k) {
+  const v = S[k];
+  $("painel").innerHTML = `<p class="msg">A célula <b>${k}</b> corresponde à <b>linha ${k}</b> da tabela (${VARS().map((x, i) => `${x}=${bin(k, n)[i]}`).join(", ")}). Valor: <b>${v}</b>.</p>`;
+  liga(k, true); setTimeout(() => liga(k, false), 1200);
+}
+function painelPasso1() {
+  $("painel").innerHTML = `<p class="msg">Cada célula do mapa é uma <b>linha</b> da tabela. O número pequeno no canto é o número da linha.
+    Passe o mouse (ou clique) numa linha da tabela ou numa célula do mapa para ver a correspondência.</p>
+    <p class="expl">Repare na ordem das colunas: <b>00, 01, 11, 10</b> — de uma coluna para a vizinha, <b>só um bit muda</b>.</p>
+    <p><button class="btn pri" id="transf">${mostrarMapa ? "Esconder valores" : "Transferir os valores para o mapa"}</button></p>`;
+  $("transf").onclick = () => { mostrarMapa = !mostrarMapa; tudo(); };
+}
+
+/* ---------- passo 2: grupos ---------- */
+function analisaGrupo(cells) {
+  // devolve {ok, motivo, termo:[{v,val}], muda:[v]}
+  const V = VARS(), k = cells.length;
+  if (!k) return {ok: false, motivo: "Selecione células no mapa."};
+  if (cells.some(c => S[c] === 0)) return {ok: false, motivo: "O grupo tem célula com 0."};
+  if (![1, 2, 4, 8, 16].includes(k)) return {ok: false, motivo: `Um grupo precisa ter 1, 2, 4, 8 ou 16 células. Você selecionou ${k}.`};
+  const fica = [], muda = [];
+  V.forEach((v, i) => {
+    const vals = new Set(cells.map(c => bin(c, n)[i]));
+    vals.size === 1 ? fica.push({v, val: +[...vals][0]}) : muda.push(v);
+  });
+  if (2 ** muda.length !== k) return {ok: false, motivo: "As células não formam um retângulo válido (lembre que as bordas se continuam). Tente outro agrupamento."};
+  return {ok: true, fica, muda};
+}
+const termoHTML = fica => fica.length ? fica.map(f => f.val ? f.v : `<span class="ov">${f.v}</span>`).join("·") : "1";
+const termoTXT = fica => fica.length ? fica.map(f => f.v + (f.val ? "" : "'")).join(".") : "1";
+
+function painelPasso2() {
+  const cells = [...sel].sort((a, b) => a - b);
+  let h = `<p class="msg">Clique nas células para formar um grupo. Depois clique em <b>Adicionar grupo</b>.</p>`;
+  if (cells.length) {
+    const r = analisaGrupo(cells), V = VARS();
+    h += `<div class="expl"><table><tr><th>célula</th>${V.map(v => `<th>${v}</th>`).join("")}</tr>` +
+      cells.map(c => `<tr><td>${c}</td>${bin(c, n).split("").map(b => `<td>${b}</td>`).join("")}</tr>`).join("");
+    if (r.ok) h += `<tr><td>→</td>${V.map(v => r.muda.includes(v) ? `<td class="muda">muda</td>` : `<td class="fica">fica</td>`).join("")}</tr>`;
+    h += "</table></div>";
+    h += r.ok ? `<p class="msg ok">Grupo válido de ${cells.length}. ${r.muda.length ? `<b>${r.muda.join(", ")}</b> muda${r.muda.length > 1 ? "m" : ""} → sai${r.muda.length > 1 ? "em" : ""}.` : ""} Fica${r.fica.length > 1 ? "m" : ""} as que não mudam: termo <span class="eq">${termoHTML(r.fica)}</span></p>
+               <p><button class="btn pri" id="add">Adicionar grupo</button> <button class="btn" id="limpa">Limpar seleção</button></p>`
+             : `<p class="msg bad">${r.motivo}</p><p><button class="btn" id="limpa">Limpar seleção</button></p>`;
+  }
+  $("painel").innerHTML = h;
+  if ($("add")) $("add").onclick = () => {
+    const r = analisaGrupo(cells);
+    if (grupos.some(g => g.cells.join() === cells.join())) { $("painel").innerHTML += `<p class="msg bad">Esse grupo já existe.</p>`; return; }
+    grupos.push({cells, fica: r.fica}); sel.clear(); tudo();
+  };
+  if ($("limpa")) $("limpa").onclick = () => { sel.clear(); tudo(); };
+}
+
+/* ---------- solução mínima (para conferir) ---------- */
+function implicantes() {
+  const V = VARS(), lista = [];
+  for (let t = 0; t < 3 ** n; t++) {          // cada variável: 0, 1 ou "-" (sai)
+    const sp = []; let x = t;
+    for (let i = 0; i < n; i++) { sp.push(x % 3); x = Math.floor(x / 3); }
+    const cells = [];
+    for (let k = 0; k < 2 ** n; k++) if (bin(k, n).split("").every((b, i) => sp[i] === 2 || +b === sp[i])) cells.push(k);
+    if (cells.every(c => S[c] !== 0) && cells.some(c => S[c] === 1))
+      lista.push({cells, fica: V.map((v, i) => sp[i] === 2 ? null : {v, val: sp[i]}).filter(Boolean)});
+  }
+  // primos: não contidos em outro maior
+  return lista.filter(a => !lista.some(b => b.cells.length > a.cells.length && a.cells.every(c => b.cells.includes(c))));
+}
+function minima() {
+  const uns = S.map((v, k) => v === 1 ? k : -1).filter(k => k >= 0);
+  if (!uns.length) return [];
+  const P = implicantes();
+  let melhor = null;
+  const custo = sol => sol.length * 100 + sol.reduce((s, g) => s + g.fica.length, 0);
+  function busca(i, esc) {
+    if (melhor && custo(esc) >= custo(melhor)) return;
+    if (uns.every(u => esc.some(g => g.cells.includes(u)))) { melhor = [...esc]; return; }
+    if (i >= P.length) return;
+    esc.push(P[i]); busca(i + 1, esc); esc.pop(); busca(i + 1, esc);
+  }
+  busca(0, []);
+  return melhor;
+}
+
+/* ---------- passo 3 / resultado ---------- */
+function eqHTML(gs) { return gs.length ? gs.map(g => termoHTML(g.fica)).join(" + ") : "0"; }
+function desenhaGrupos() {
+  $("grupos").innerHTML = grupos.map((g, i) =>
+    `<li><span class="tag" style="background:${CORES[i % 8]}">${i + 1}</span> células ${g.cells.join(", ")} → <span class="eq">${termoHTML(g.fica)}</span>
+     <button class="btn" data-i="${i}" aria-label="remover grupo ${i + 1}">remover</button></li>`).join("") || `<li class="expl">Nenhum grupo ainda.</li>`;
+  $("grupos").querySelectorAll("button").forEach(b => b.onclick = () => { grupos.splice(+b.dataset.i, 1); tudo(); });
+
+  const uns = S.map((v, k) => v === 1 ? k : -1).filter(k => k >= 0);
+  const falta = uns.filter(u => !grupos.some(g => g.cells.includes(u)));
+  let h = "";
+  if (passo === 3) {
+    if (!uns.length) h = `<p class="msg">Nenhuma saída em 1: <span class="eq">S = 0</span>.</p>`;
+    else if (falta.length) h = `<p class="msg bad">Ainda há 1 fora de qualquer grupo: célula(s) ${falta.join(", ")}. Todo 1 precisa estar em pelo menos um grupo.</p>`;
+    else {
+      const m = minima();
+      const cu = gs => [gs.length, gs.reduce((s, g) => s + g.fica.length, 0)];
+      const [ng, nl] = cu(grupos), [mg, ml] = cu(m);
+      h = `<p class="msg">Sua equação: <span class="eq">S = ${eqHTML(grupos)}</span></p><p class="msg ok">✔ Correta: cobre todos os 1.</p>`;
+      if (ng > mg || (ng === mg && nl > ml)) h += `<p class="msg">💡 Dá para simplificar mais: a menor equação tem <b>${mg} termo${mg > 1 ? "s" : ""}</b> e <b>${ml} variáve${ml === 1 ? "l" : "is"}</b> no total (a sua: ${ng} e ${nl}). Dica: faça grupos <b>maiores</b> e use as <b>bordas</b>.</p>
+           <p><button class="btn" id="vesol">Ver uma solução mínima</button></p>`;
+      else h += `<p class="msg ok">🏆 É uma solução mínima!</p>`;
+    }
+  }
+  $("resultado").innerHTML = h;
+  if ($("vesol")) $("vesol").onclick = () => { grupos = minima().map(g => ({cells: g.cells, fica: g.fica})); tudo(); };
+}
+
+/* ---------- controle ---------- */
+function tudo() {
+  document.querySelectorAll(".passos button").forEach(b => b.setAttribute("aria-current", +b.dataset.p === passo ? "step" : "false"));
+  if (passo >= 2) mostrarMapa = true;
+  desenhaTV(); desenhaMapa();
+  $("titmapa").textContent = ["", "① Da tabela para o mapa", "② Agrupe os 1", "③ Equação simplificada"][passo];
+  if (passo === 1) painelPasso1(); else if (passo === 2) painelPasso2(); else $("painel").innerHTML = `<p class="msg">Cada grupo virou um termo. Os termos se juntam com <b>OU</b> (+).</p>`;
+  $("cardgrupos").hidden = passo === 1;
+  desenhaGrupos();
+}
+function novo(nn, saidas) { n = nn; S = saidas; grupos = []; sel.clear(); mostrarMapa = false; passo = 1; $("nv").value = n; tudo(); }
+
+document.querySelectorAll(".passos button").forEach(b => b.onclick = () => { passo = +b.dataset.p; sel.clear(); tudo(); });
+$("nv").onchange = () => { novo(+$("nv").value, Array(2 ** +$("nv").value).fill(0)); $("msgprob").textContent = "Mapa vazio: clique na coluna S da tabela para marcar os 1."; };
+$("sortear").onclick = () => {
+  const nn = +$("nv").value; let s;
+  do { s = Array.from({length: 2 ** nn}, () => Math.random() < .45 ? 1 : 0); } while (!s.includes(1) || !s.includes(0));
+  novo(nn, s); $("msgprob").textContent = `Exercício sorteado com ${nn} variáveis.`;
+};
+$("usar").onclick = () => {
+  try {
+    const a = analisa($("expr").value), vs = variaveis(a);
+    if (vs.some(v => !"ABCD".includes(v))) throw new Error("Use só as variáveis A, B, C e D.");
+    const nn = Math.max(2, vs.length ? "ABCD".indexOf(vs[vs.length - 1]) + 1 : 2);
+    const V = "ABCD".slice(0, nn).split("");
+    const s = [];
+    for (let k = 0; k < 2 ** nn; k++) { const amb = {}; V.forEach((v, i) => amb[v] = +bin(k, nn)[i]); s.push(avalia(a, amb)); }
+    novo(nn, s); $("msgprob").innerHTML = `<span class="ok">Tabela gerada a partir da equação (${nn} variáveis).</span>`;
+  } catch (e) { $("msgprob").innerHTML = `<span class="bad">⚠ ${e.message}</span>`; }
+};
+novo(3, [0, 0, 0, 1, 0, 1, 1, 1]);
+$("msgprob").textContent = "Exemplo: bomba com três sensores (aula 2.5). Troque à vontade.";
+</script>
+</body>
+</html>

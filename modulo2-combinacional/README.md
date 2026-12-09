@@ -11,4 +11,9 @@
 | [2.6](aula2-6-postulados.md) | Postulados |
 | [2.7](aula2-7-propriedades-e-identidades.md) | Propriedades, De Morgan e identidades auxiliares |
 | [2.8](aula2-8-simplificacao.md) | Simplificação de circuitos |
-| 2.9 a 2.14 | Códigos, decodificadores e Mapas de Karnaugh — *em construção* |
+| [2.9](aula2-9-codigos.md) | Códigos e codificadores |
+| [2.10](aula2-10-decodificadores.md) | Decodificadores |
+| [2.11](aula2-11-karnaugh-construcao.md) | Mapas de Karnaugh (1): construção e transferência |
+| [2.12](aula2-12-karnaugh-agrupamentos.md) | Mapas de Karnaugh (2): agrupamentos |
+| [2.13](aula2-13-karnaugh-equacao.md) | Mapas de Karnaugh (3): do grupo para a equação |
+| [2.14](aula2-14-karnaugh-decodificadores.md) | Karnaugh nos decodificadores |

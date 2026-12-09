@@ -39,7 +39,12 @@ No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele
 | [2.6](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-6-postulados) | Postulados |
 | [2.7](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-7-propriedades-e-identidades) | Propriedades, De Morgan e identidades auxiliares |
 | [2.8](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-8-simplificacao) | Simplificação de circuitos |
-| 2.9 a 2.14 | Códigos, decodificadores e Mapas de Karnaugh — *em construção* |
+| [2.9](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-9-codigos) | Códigos e codificadores |
+| [2.10](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-10-decodificadores) | Decodificadores |
+| [2.11](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-11-karnaugh-construcao) | Mapas de Karnaugh (1): construção e transferência |
+| [2.12](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-12-karnaugh-agrupamentos) | Mapas de Karnaugh (2): agrupamentos |
+| [2.13](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-13-karnaugh-equacao) | Mapas de Karnaugh (3): do grupo para a equação |
+| [2.14](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo2-combinacional/aula2-14-karnaugh-decodificadores) | Karnaugh nos decodificadores |
 
 ## Módulo 3 — Lógica sequencial
 *Em construção.*
