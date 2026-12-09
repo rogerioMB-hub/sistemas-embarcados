@@ -113,7 +113,9 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 | FF RS com clock | QiwH0fshlIQ |
 | FF JK com Preset e Clear | Y4M8TZ0qCbw |
 
-Faltam: Dúvidas #03, Tinkercad TTL, FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
+Tinkercad TTL: 14K8QGbMeek (informado pelo professor; título não conferido automaticamente).
+
+Faltam: Dúvidas #03, FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)
 2.1 · 2.8.c (identidades auxiliares) · 2.11.c (MK nos decodificadores) · 3.1 · 3.5 (contadores) · 4.1–4.5 · 4.8+ (ADC, PWM, interrupções, timers).

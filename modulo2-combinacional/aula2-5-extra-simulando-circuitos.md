@@ -46,8 +46,7 @@ No Tinkercad as portas vêm dentro de **circuitos integrados** (CIs), como na ba
 | 7432 | 4 portas OU de 2 entradas |
 | 7404 | 6 portas NÃO |
 
-🎬 Lógica combinatória: implementando circuitos lógicos com família TTL utilizando Tinkercad — 22 min <!-- TODO: ID do vídeo -->
-*(link do vídeo em breve — enquanto isso, procure-o na [playlist](https://www.youtube.com/playlist?list=PLlWeKm8QihiyOLJlzuuNU0RN2CWP5Ejto))*
+🎬 [Lógica combinatória: implementando circuitos lógicos com família TTL utilizando Tinkercad](https://youtu.be/14K8QGbMeek) — 22 min
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
