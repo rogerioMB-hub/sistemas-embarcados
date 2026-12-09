@@ -78,7 +78,7 @@ Nome dos arquivos de aula: `aulaM-N-tema.md` (ex.: `aula1-3-conversao-entre-base
 - Sempre como **link que abre em nova aba**, nunca incorporado (o Google Sites bloqueia).
 - Formato: `🎬 [Título do vídeo](https://youtu.be/ID)` + duração.
 - Trechos específicos: `https://youtu.be/ID?t=SEGUNDOS`.
-- Vídeos com código (ex.: 74HC595 com Arduino) antes do Módulo 4: indicar **só o trecho de teoria**.
+- **Vídeos em C/Arduino** (o curso usa MicroPython): aproveitar **só os trechos de teoria**, em qualquer módulo, e avisar claramente na aula: "⚠️ Este vídeo usa Arduino (linguagem C). Assista só até mm:ss — a parte de programação não faz parte deste curso."
 - Quando só parte do vídeo interessa, manter o link inteiro e indicar o trecho em texto (ex.: "até 1:40 …").
 - O README/index orienta o aluno a usar o resumo/perguntas do próprio YouTube.
 - Enquanto o ID não for conhecido, usar o link da playlist e marcar `<!-- TODO: ID -->`.

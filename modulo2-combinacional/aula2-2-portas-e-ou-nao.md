@@ -7,7 +7,7 @@ title: "2.2 — Portas lógicas E, OU e NÃO"
 
 > ⏱️ **Tempo estimado:** 30 a 40 minutos
 >
-> 📋 **Roteiro:** 1. Objetivos → 2. Porta E → 3. Porta OU → 4. Porta NÃO → 5. Vídeo → 6. Exemplo resolvido → 7. Pratique no simulador → 8. Exercícios → 9. Resumo
+> 📋 **Roteiro:** 1. Objetivos → 2. Porta E → 3. Porta OU → 4. Porta NÃO → 5. NÃO-E e NÃO-OU → 6. Vídeo → 7. Exemplo resolvido → 8. Pratique no simulador → 9. Exercícios → 10. Resumo
 
 ---
 
@@ -18,7 +18,8 @@ Ao final desta aula você será capaz de:
 - reconhecer o **símbolo** das portas E, OU e NÃO;
 - montar e ler a **tabela verdade** de cada uma;
 - relacionar cada porta com um **circuito de chaves e lâmpada**;
-- escrever a **equação** de cada porta usando `·`, `+` e a barra.
+- escrever a **equação** de cada porta usando `·`, `+` e a barra;
+- montar as portas **NÃO-E** e **NÃO-OU** combinando portas.
 
 ---
 
@@ -86,6 +87,25 @@ A **barra** sobre a letra indica a inversão. No símbolo, quem indica a invers�
 
 ![Circuitos elétricos equivalentes: chaves em série para a porta E, chaves em paralelo para a porta OU e chave em paralelo com a lâmpada para a porta NÃO](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/portas-equivalente-eletrico.svg)
 
+### Combinando portas: NÃO-E (NAND) e NÃO-OU (NOR)
+
+Se ligarmos uma porta **NÃO** na saída de uma porta **E**, a saída fica **invertida**. Essa combinação é tão usada que virou uma porta com nome próprio: **NÃO-E** (em inglês, **NAND**). O mesmo vale para **OU + NÃO** = **NÃO-OU** (**NOR**).
+
+No símbolo, basta colocar a **bolinha** de inversão na saída.
+
+![Uma porta E seguida de uma porta NÃO equivale à porta NÃO-E (E com bolinha na saída), S = A·B barrado; uma porta OU seguida de uma porta NÃO equivale à porta NÃO-OU (OU com bolinha na saída), S = A + B barrado](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo2/nand-nor.svg)
+
+| A | B | A·B | **NÃO-E**: S = <span class="ov">A·B</span> | A + B | **NÃO-OU**: S = <span class="ov">A + B</span> |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| 0 | 0 | 0 | **1** | 0 | **1** |
+| 0 | 1 | 0 | **1** | 1 | **0** |
+| 1 | 0 | 0 | **1** | 1 | **0** |
+| 1 | 1 | 1 | **0** | 1 | **0** |
+
+Para obter a tabela, é só **inverter** a coluna da porta E (ou da porta OU).
+
+> ⚠️ Repare: a barra cobre **o grupo todo** (A·B), e não cada letra. Na aula 2.7 vamos ver que <span class="ov">A·B</span> é diferente de <span class="ov">A</span>·<span class="ov">B</span>.
+
 ### Quatro formas de dizer a mesma coisa
 
 Para cada porta você viu: **regra em palavras**, **circuito**, **tabela verdade** e **equação**. As quatro descrevem o mesmo comportamento. Ao longo do Módulo 2 vamos aprender a passar de uma forma para a outra.
@@ -132,7 +152,7 @@ Abra o [🧰 Simulador de portas lógicas](https://rogeriomb-hub.github.io/siste
 2. Faça o mesmo com a **Porta OU**. Em quantas linhas a lâmpada acende?
 3. Na **Porta NÃO**, feche a chave A. O que acontece com a lâmpada? Por quê?
 
-Depois, no [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/gerador-tabela-verdade.html), digite `A.B`, depois `A+B`, depois `A'`, e compare com as tabelas desta aula.
+Depois, no [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/gerador-tabela-verdade.html), digite `A.B`, depois `A+B`, depois `A'`, e compare com as tabelas desta aula. Para as portas NÃO-E e NÃO-OU, digite `(A.B)'` e `(A+B)'`.
 
 ---
 
@@ -154,11 +174,13 @@ Depois, no [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sist
 
 **6.** Um alarme toca (S = 1) se o **sensor da janela** (J) **ou** o **sensor de presença** (P) for acionado. Que porta lógica representa esse alarme? Escreva a equação e a tabela verdade.
 
+**7.** Monte a tabela verdade de uma porta **NÃO-E de três entradas**, S = <span class="ov">A·B·C</span>. Em quantas linhas a saída é 0?
+
 🔴 **Desafio**
 
-**7.** Uma máquina só liga se a **tampa de proteção estiver fechada** (T = 1) **e** o botão de partida for apertado (B = 1). Escreva a equação e a tabela verdade. Depois, desenhe o circuito com chaves e lâmpada.
+**8.** Uma máquina só liga se a **tampa de proteção estiver fechada** (T = 1) **e** o botão de partida for apertado (B = 1). Escreva a equação e a tabela verdade. Depois, desenhe o circuito com chaves e lâmpada.
 
-**8.** Pense em uma situação do seu dia a dia que funcione como uma porta NÃO. Descreva a entrada, a saída e a tabela.
+**9.** Pense em uma situação do seu dia a dia que funcione como uma porta NÃO. Descreva a entrada, a saída e a tabela.
 
 ---
 
@@ -169,6 +191,8 @@ Depois, no [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sist
 | **E** | 1 só se **todas** forem 1 | chaves em **série** | S = A·B |
 | **OU** | 1 se **pelo menos uma** for 1 | chaves em **paralelo** | S = A + B |
 | **NÃO** | inverte a entrada | chave em paralelo com a carga | S = <span class="ov">A</span> |
+| **NÃO-E** | E seguida de NÃO | — | S = <span class="ov">A·B</span> |
+| **NÃO-OU** | OU seguida de NÃO | — | S = <span class="ov">A + B</span> |
 
 - Na lógica, `+` significa **OU** e `·` significa **E**. Não são soma e multiplicação comuns.
 - A **barra** (na equação) e a **bolinha** (no símbolo) indicam **inversão**.

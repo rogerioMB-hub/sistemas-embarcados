@@ -48,7 +48,13 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 - **Módulo 2 completo** (2.1–2.14 + 2.5 extra) em 09/12. Professor revisar.
 - Treinador de Karnaugh testado: solução mínima conferida contra busca exaustiva em 120 mapas aleatórios (com X), 0 divergências. **Validar.**
 - Códigos da 2.9 conferidos com o vídeo Códigos I (BCD, Excesso-3, Gray; 7 segmentos na 2.10). ✅
-- Seguir: esboço do Módulo 3 (lógica sequencial).
+- NAND/NOR incluídas na 2.2 como combinação E+NÃO / OU+NÃO. ✅
+- Vídeos com Arduino: só teoria, com aviso explícito (regra no GUIA). ✅
+
+## Módulo 3 — esboço aprovado (09/12)
+3.1 o que é sequencial · 3.2 FF RS em detalhe · 3.3 RS com clock (bloco) · 3.4 JK + Preset/Clear · 3.5 mestre-escravo e borda · 3.6 T e D (+ latch) · 3.7 registradores (→ 74HC595) · 3.8 contadores/divisores + **ESP32 caixa-preta no Wokwi** (contador no 74HC595, sem mostrar código).
+Ferramenta: simulador de flip-flops com diagrama de tempo desenhado a cada clique.
+Sem limite rígido de aulas. Aguardando do professor: IDs + resumos dos vídeos de FFs (prompt do Gemini já enviado).
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅
