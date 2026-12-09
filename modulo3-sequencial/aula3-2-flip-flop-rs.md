@@ -28,41 +28,41 @@ Ao final desta aula você será capaz de:
 
 ### O circuito
 
-O flip-flop RS é feito com **duas portas NÃO-OU** (aula 2.2). A saída de cada uma **volta** para a entrada da outra (realimentação).
+O flip-flop RS é feito com **duas portas NÃO-E** (aula 2.2) cujas saídas **voltam** para a entrada da outra (realimentação). Na frente de cada entrada há uma porta **NÃO**, para que S e R funcionem com **1**.
 
-![Duas portas NÃO-OU com as saídas cruzadas: R entra na porta de cima, que gera Q; S entra na porta de baixo, que gera Q barrado; Q volta para a porta de baixo e Q barrado volta para a de cima](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo3/rs-nor.svg)
+![Flip-flop RS: S passa por uma porta NÃO e chega à porta NÃO-E de cima, que gera Q; R passa por uma porta NÃO e chega à porta NÃO-E de baixo, que gera Q barrado; Q e Q barrado se cruzam e voltam para a outra porta](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo3/rs-nand.svg)
 
 - **S** (*set*) = **seta**: coloca Q em 1.
 - **R** (*reset*) = **reseta**: coloca Q em 0.
 
-Lembre a regra da NÃO-OU: **basta uma entrada em 1 para a saída ser 0**.
+Lembre a regra da NÃO-E: **basta uma entrada em 0 para a saída ser 1**. E como S e R passam por inversores, as portas NÃO-E recebem **<span class="ov">S</span>** e **<span class="ov">R</span>**.
 
 ### 1) Setar: S = 1, R = 0
 
-1. Na porta de baixo, S = 1 → a saída **Q̄ = 0** (basta uma entrada em 1).
-2. Q̄ = 0 volta para a porta de cima. Lá, R = 0 e Q̄ = 0 → a saída **Q = 1**.
+1. <span class="ov">S</span> = 0 chega à porta de cima → **Q = 1** (basta uma entrada em 0).
+2. Na porta de baixo: <span class="ov">R</span> = 1 e Q = 1 (realimentação) → **Q̄ = 0**.
 
 Resultado: **Q = 1**.
 
 ### 2) Memória: S = 0, R = 0
 
-Agora soltamos o S. Q era 1:
+Agora soltamos o S. As duas portas NÃO-E recebem 1 vindo dos inversores. Q era 1:
 
-1. Na porta de baixo: S = 0, mas Q = 1 chega pela realimentação → Q̄ continua **0**.
-2. Na porta de cima: R = 0 e Q̄ = 0 → Q continua **1**.
+1. Porta de baixo: <span class="ov">R</span> = 1 e Q = 1 → Q̄ continua **0**.
+2. Porta de cima: <span class="ov">S</span> = 1 e Q̄ = 0 → Q continua **1**.
 
 > 🔑 Com S = R = 0, o circuito **se segura sozinho** no valor que já tinha. Isso é a **memória**.
 
 ### 3) Resetar: S = 0, R = 1
 
-1. Na porta de cima, R = 1 → **Q = 0**.
-2. Q = 0 volta para a porta de baixo: S = 0 e Q = 0 → **Q̄ = 1**.
+1. <span class="ov">R</span> = 0 chega à porta de baixo → **Q̄ = 1**.
+2. Porta de cima: <span class="ov">S</span> = 1 e Q̄ = 1 → **Q = 0**.
 
 Resultado: **Q = 0**. Ao voltar R para 0, o circuito **guarda** o 0.
 
 ### 4) O estado proibido: S = 1, R = 1
 
-As duas portas têm uma entrada em 1 → **Q = 0 e Q̄ = 0**. Mas Q e Q̄ deveriam ser sempre **opostos**!
+As duas portas NÃO-E recebem um 0 → **Q = 1 e Q̄ = 1**. Mas Q e Q̄ deveriam ser sempre **opostos**!
 
 Pior: se S e R voltarem para 0 **ao mesmo tempo**, não dá para prever se Q ficará em 0 ou em 1.
 
@@ -79,7 +79,7 @@ Pior: se S e R voltarem para 0 **ao mesmo tempo**, não dá para prever se Q fic
 
 No símbolo, o flip-flop vira um **retângulo** com as entradas S e R à esquerda e as saídas Q e Q̄ à direita. Você vê esse símbolo no simulador.
 
-> 📖 Também existe o RS feito com portas **NÃO-E**. Nele, as entradas funcionam "ao contrário" (seta e reseta com 0). A ideia é a mesma.
+> 📖 Também é possível montar o RS com portas **NÃO-OU**, sem os inversores. A tabela é a mesma; só o estado proibido dá Q = Q̄ = 0 em vez de 1.
 
 ---
 
@@ -136,7 +136,7 @@ Abra o [🧰 Simulador de flip-flops](https://rogeriomb-hub.github.io/sistemas-e
 
 🔴 **Desafio**
 
-**5.** Explique, porta por porta, por que S = R = 1 deixa Q = Q̄ = 0.
+**5.** Explique, porta por porta, por que S = R = 1 deixa Q = Q̄ = 1.
 
 **6.** Compare o flip-flop RS com o **contato de selo** de um comando elétrico de partida de motor. O que corresponde a S, a R e a Q?
 
@@ -144,7 +144,7 @@ Abra o [🧰 Simulador de flip-flops](https://rogeriomb-hub.github.io/sistemas-e
 
 ## 📌 Resumo
 
-- Flip-flop RS: duas portas **NÃO-OU** com **realimentação**.
+- Flip-flop RS: duas portas **NÃO-E** com **realimentação** (e inversores nas entradas).
 - S = 1 **seta** (Q = 1) · R = 1 **reseta** (Q = 0) · S = R = 0 **memória**.
 - S = R = 1 é **proibido**.
 

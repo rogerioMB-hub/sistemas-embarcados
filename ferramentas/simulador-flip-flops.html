@@ -74,8 +74,8 @@ function reset() { e = {S: 0, R: 0, J: 0, K: 0, T: 0, D: 0, PR: 1, CL: 1}; clk =
 
 /* ---------- lógica ---------- */
 function rsAplica(S, R) {
-  if (S && R) { Q = 0; Qn = 0; indef = false; msg = '<span class="bad">S = R = 1: estado proibido! Q e Q̄ ficam iguais (0 e 0). Quando S e R voltarem a 0 ao mesmo tempo, não dá para saber o resultado.</span>'; return; }
-  if (Q === 0 && Qn === 0) { // saindo do proibido
+  if (S && R) { Q = 1; Qn = 1; indef = false; msg = '<span class="bad">S = R = 1: estado proibido! Q e Q̄ ficam iguais (1 e 1). Quando S e R voltarem a 0 ao mesmo tempo, não dá para saber o resultado.</span>'; return; }
+  if (Q === 1 && Qn === 1) { // saindo do proibido
     if (!S && !R) { indef = true; Q = Math.random() < .5 ? 1 : 0; Qn = 1 - Q; msg = '<span class="bad">Saiu de S = R = 1 direto para 0 e 0: o resultado é imprevisível (indeterminado).</span>'; return; }
   }
   indef = false;

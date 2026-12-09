@@ -55,7 +55,7 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 3.1 o que é sequencial · 3.2 FF RS em detalhe · 3.3 RS com clock (bloco) · 3.4 JK + Preset/Clear · 3.5 mestre-escravo e borda · 3.6 T e D (+ latch) · 3.7 registradores (→ 74HC595) · 3.8 contadores/divisores + **ESP32 caixa-preta no Wokwi** (contador no 74HC595, sem mostrar código).
 Ferramenta: simulador de flip-flops com diagrama de tempo desenhado a cada clique.
 Sem limite rígido de aulas. Links dos vídeos de FFs: ✅ (VIDEOS.md). Resumos com minutos: opcionais.
-- Feito: simulador de flip-flops (testado: RS, RS com clock, JK toggle + Clear, T, D) e aulas 3.1, 3.2. RS feito com NOR (nota sobre a versão NAND). Próximo: 3.3 a 3.8.
+- Feito: simulador de flip-flops (testado: RS, RS com clock, JK toggle + Clear, T, D) e aulas 3.1, 3.2. RS refeito com NÃO-E + inversores (como nos vídeos do professor; proibido = Q = Q̄ = 1). Aula 3.3 (RS com clock, 4 NÃO-E) feita. Próximo: 3.4 a 3.8.
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅
