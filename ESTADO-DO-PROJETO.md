@@ -132,6 +132,8 @@ Teoremas (8mZhkvgO23w): 2.6 → 0:26–8:20; 2.7 → 8:24–12:50 e 13:46; 2.8 �
 
 Códigos I (LbjFctXXovI): 2.9 → 1:23, 4:41, 7:13, 10:27; 2.10 → 14:00. ✅
 
+Códigos II (W1AtIoAacjA): 2.10 → 00:21, 12:16 (7442), 15:34; 2.14 → 02:22, 07:00 (Excesso-3 com X). 7442 incluído na 2.10. ✅
+
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)

@@ -72,7 +72,9 @@ Grupos (usando os X para crescer):
 ## 🎬 Vídeos de revisão
 
 - 🎬 [Mapas de Karnaugh (parte I)](https://youtu.be/9utSVAJsyQs) — 42 min
-- 🎬 [Códigos (parte II - decodificadores)](https://youtu.be/W1AtIoAacjA) — 20 min
+- 🎬 Códigos (parte II) — trechos desta aula:
+  - [02:22 — equações dos segmentos com Mapas de Karnaugh](https://youtu.be/W1AtIoAacjA?t=142) (até 06:42)
+  - [07:00 — conversor para Excesso-3 usando X ("don't care")](https://youtu.be/W1AtIoAacjA?t=420) (até 11:45)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
@@ -106,7 +108,9 @@ No [🧰 Treinador de Mapas de Karnaugh](https://rogeriomb-hub.github.io/sistema
 
 **5.** Simplifique os segmentos **d**, **e**, **f** e **g**.
 
-**6.** Some o número de portas dos 7 segmentos antes e depois de simplificar. Quanto o circuito diminuiu?
+**6.** Monte um **conversor BCD → Excesso-3**: 4 entradas, 4 saídas, X nas linhas 10 a 15. Simplifique cada saída com o mapa. (O vídeo resolve este exercício a partir de 07:00 — tente antes de assistir!)
+
+**7.** Some o número de portas dos 7 segmentos antes e depois de simplificar. Quanto o circuito diminuiu?
 
 > ✅ Para conferir: **b = <span class="ov">B</span> + <span class="ov">C</span>·<span class="ov">D</span> + C·D** e **c = B + <span class="ov">C</span> + D**. Os outros segmentos, confira no treinador.
 

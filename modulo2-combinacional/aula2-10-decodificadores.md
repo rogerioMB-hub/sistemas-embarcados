@@ -7,7 +7,7 @@ title: "2.10 — Decodificadores"
 
 > ⏱️ **Tempo estimado:** 40 minutos (pode ser dividida em duas sessões: 2→4 e 74138 / BCD → 7 segmentos)
 >
-> 📋 **Roteiro:** 1. Objetivos → 2. O que é um decodificador → 3. Decodificador 2→4 → 4. O CI 74138 → 5. BCD → 7 segmentos → 6. Vídeos → 7. Exercícios → 8. Resumo
+> 📋 **Roteiro:** 1. Objetivos → 2. O que é um decodificador → 3. Decodificador 2→4 → 4. O CI 74138 → 5. O CI 7442 → 6. BCD → 7 segmentos → 7. Vídeos → 8. Exercícios → 9. Resumo
 
 ---
 
@@ -17,7 +17,7 @@ Ao final desta aula você será capaz de:
 
 - explicar o que faz um **decodificador**;
 - montar a tabela e as equações de um decodificador **2 → 4**;
-- ler a tabela do CI **74138**;
+- ler a tabela dos CIs **74138** e **7442**;
 - montar a tabela de um decodificador **BCD → 7 segmentos**.
 
 ---
@@ -58,6 +58,15 @@ O 74138 é um decodificador pronto, em circuito integrado:
 
 > ⚠️ "Ativa em nível baixo" é muito comum em CIs. A barra no nome do pino (como <span class="ov">G2A</span>) avisa isso.
 
+### O CI 7442: BCD → decimal
+
+Recebe um número em **BCD** (4 bits) e ativa **uma de 10 saídas** (0 a 9) — uma para cada algarismo.
+
+- As saídas são **ativas em nível baixo**, como no 74138: a saída escolhida vai para **0**.
+- Para os códigos que **não existem** em BCD (1010 a 1111), **nenhuma** saída é ativada.
+
+> ⚠️ Na montagem com LEDs, por causa do nível baixo, o LED acende quando a saída vai para 0: ligue o **anodo** do LED (com resistor) no positivo e o **catodo** na saída do CI. O vídeo mostra essa montagem.
+
 ### Decodificador BCD → 7 segmentos
 
 Um **display de 7 segmentos** mostra algarismos acendendo segmentos chamados **a** a **g**.
@@ -94,7 +103,12 @@ a = <span class="ov">A</span>·<span class="ov">B</span>·<span class="ov">C</sp
 ## 🎬 Vídeos
 
 - 🎬 [Códigos (parte I) — 14:00: o código de 7 segmentos e o display de catodo comum](https://youtu.be/LbjFctXXovI?t=840)
-- 🎬 [Lógica combinatória: códigos (parte II - decodificadores)](https://youtu.be/W1AtIoAacjA) — 20 min
+- 🎬 Códigos (parte II - decodificadores) — trechos desta aula:
+  - [00:21 — decodificação BCD → 7 segmentos](https://youtu.be/W1AtIoAacjA?t=21) (até 02:10)
+  - [12:16 — o CI 7442: BCD → decimal](https://youtu.be/W1AtIoAacjA?t=736)
+  - [15:34 — montagem prática: saídas ativas em nível baixo e os LEDs](https://youtu.be/W1AtIoAacjA?t=934)
+
+  *(Os trechos de 02:22 e 07:00 usam Mapas de Karnaugh e ficam para a aula 2.14.)*
 - 🎬 [Lógica combinatória: códigos (parte III - decodificadores) - 74xx138](https://youtu.be/a2Wh_rh0D7Y) — 7 min
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
@@ -144,6 +158,7 @@ No [🧰 Gerador de tabela verdade](https://rogeriomb-hub.github.io/sistemas-emb
 - **Decodificador:** recebe um código e ativa a saída correspondente.
 - **2 → 4:** cada saída é um único termo E.
 - **74138:** 3 → 8, saídas **ativas em nível baixo**, com três entradas de habilitação.
+- **7442:** BCD → decimal (10 saídas), também ativas em nível baixo.
 - **BCD → 7 segmentos:** uma equação para cada segmento. Sem simplificar, elas ficam **muito grandes**.
 
 ---
