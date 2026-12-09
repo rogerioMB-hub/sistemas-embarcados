@@ -1,0 +1,40 @@
+---
+layout: default
+title: Sistemas Embarcados
+---
+
+# Sistemas Embarcados
+
+Disciplina do Curso Técnico em Automação Industrial, no IFRS Campus Rio Grande.
+
+O curso começa **sem programação**. Primeiro estudamos como os sistemas digitais representam e processam informação. Depois chegamos aos microcontroladores e ao MicroPython.
+
+🎬 vídeo-aula · 🧰 ferramenta para praticar · 📝 exercícios
+
+### Dica para os vídeos 🎬
+
+No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele (botão **"Perguntar"** / **"Resumo"**, quando disponível). Use para revisar antes de uma atividade ou para achar o trecho que explica a sua dúvida.
+
+---
+
+## Módulo 1 — Sistemas de numeração
+
+| Aula | Tema |
+|---|---|
+| [1.1](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-1-sistema-decimal) | O sistema decimal e a formação de um número |
+| [1.2](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-2-bases-2-8-16) | As bases 2, 8 e 16 |
+| [1.3](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-3-conversao-entre-bases) | Conversão entre bases |
+| [1.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo1-numeracao/aula1-4-qualquer-base-para-decimal) | De qualquer base para o decimal |
+
+## Módulo 2 — Lógica combinatória
+*Em construção.*
+
+## Módulo 3 — Lógica sequencial
+*Em construção.*
+
+## Módulo 4 — Dispositivos programáveis e MicroPython
+*Em construção.*
+
+---
+
+[🧰 Ferramentas](https://rogeriomb-hub.github.io/sistemas-embarcados/ferramentas/) · [📚 Biblioteca](https://rogeriomb-hub.github.io/sistemas-embarcados/biblioteca) · [🎬 Playlist](https://www.youtube.com/playlist?list=PLlWeKm8QihiyOLJlzuuNU0RN2CWP5Ejto)

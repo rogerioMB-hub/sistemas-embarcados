@@ -1,0 +1,83 @@
+# Estado do projeto
+
+> Leia este arquivo ao retomar o trabalho.
+
+**Última atualização:** 09/12/2026
+
+## Feito
+- Esboço v2 aprovado (4 módulos, ferramentas fechadas nos Módulos 1 a 3, vídeos do canal mapeados).
+- Esqueleto do repositório, GUIA-CONSTRUCAO, este arquivo.
+- Módulo 1: aulas 1.1 a 1.4 (rascunho) e a ferramenta 🧰 Conversor de bases.
+
+## Pendente imediato
+- [x] IDs dos vídeos do Módulo 1 aplicados.
+- [x] Aula 1.2: vídeos mantidos inteiros (nota: 2#6 foca no binário a partir de 1:40).
+- [ ] Validar a ferramenta `ferramentas/conversor-bases.html`.
+- [ ] Banner (`assets/banner.png`).
+- [ ] Criar o repositório no GitHub e confirmar o nome (`sistemas-embarcados`?).
+- [ ] Lista de exercícios do Módulo 1 com gabarito.
+
+## Próximo
+Módulo 2 — Lógica combinatória.
+
+## Mapeamento dos vídeos (playlist de Eletrônica Digital)
+
+| Tópico | Vídeo |
+|---|---|
+| 1.1 | Sistemas de numeração (1#6): sistema decimal e formação de numerais |
+| 1.2 / 1.4 | (2#6): qualquer base → decimal |
+| 1.2 / 1.3 | (3#6): decimal → base qualquer |
+| 1.3 | (4#6): conversão rápida binário↔hexa e binário↔octal |
+| 🧰 M1 | (5#6) e (6#6): planilhas |
+| 2.2 | Portas lógicas E, OU e NÃO |
+| 2.3 | Tabela verdade a partir de equação · Dúvidas #03 |
+| 2.4 | Equação a partir de circuito · Circuitos a partir de equações |
+| 2.5 | Equação a partir de tabela verdade |
+| 2.6–2.8 | Teoremas da álgebra booleana · Teoremas de De Morgan |
+| 2.9 | Códigos (parte I) |
+| 2.10 | Códigos (parte II) · Códigos (parte III) 74xx138 |
+| 2.11 | Mapas de Karnaugh (parte I e II) |
+| 🧰 M2 | Logic Circuit · Tinkercad TTL |
+| 3.2 | FF RS · RS com clock · JK · JK Preset/Clear · Master/Slave |
+| 3.3 | FFs T e D · FF D (introdução) · Latch |
+| 3.4 | Registradores de deslocamento |
+| 4.2 | Memórias: expansão de endereços (parte I) |
+| 4.7 | 74HC595 com Arduino (só o trecho de teoria) |
+| Exercícios | Resolução das provas do 1º bimestre (2022) |
+
+## IDs dos vídeos (youtu.be/ID)
+
+| Vídeo | ID |
+|---|---|
+| Numeração 5#6 (planilhas, base → decimal) | bOrNGpmgJPw ✅ aplicado |
+| Numeração 6#6 (planilhas, decimal → base) | 7BJs387XZ2o ✅ aplicado |
+| Numeração 1#6 | 71VUgjdIS8U ✅ |
+| Numeração 2#6 | oozUWq7uWe8 ✅ |
+| Numeração 3#6 | faXwjHwmtI8 ✅ |
+| Numeração 4#6 | 7lIRMD2Q-to ✅ |
+| Portas E, OU, NÃO | 1ju5MyIFjD4 |
+| Simulando com Logic Circuit | tpCRCtG8QYY |
+| TV a partir de equação | yRWL_Eg2ghU |
+| Circuitos a partir de equações | fO-P9bS3Sqc |
+| Equação a partir de circuito | xjUAkbFar50 |
+| Equação a partir de TV | uImBpgFBylY |
+| Teoremas da álgebra booleana | 8mZhkvgO23w |
+| Teoremas de De Morgan | VQXLuodRhg8 |
+| Karnaugh parte I | 9utSVAJsyQs |
+| Karnaugh parte II | O8ci61EfWEI |
+| Códigos parte I | LbjFctXXovI |
+| Códigos parte II (decodificadores) | W1AtIoAacjA |
+| Códigos parte III (74xx138) | a2Wh_rh0D7Y |
+| FF RS | PJ0CZQNGN-g |
+| FF RS com clock | QiwH0fshlIQ |
+| FF JK com Preset e Clear | Y4M8TZ0qCbw |
+
+Faltam: Dúvidas #03, Tinkercad TTL, FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
+
+## A produzir (sem vídeo)
+2.1 · 2.8.c (identidades auxiliares) · 2.11.c (MK nos decodificadores) · 3.1 · 3.5 (contadores) · 4.1–4.5 · 4.8+ (ADC, PWM, interrupções, timers).
+
+## Ferramentas planejadas
+- [x] Conversor de bases (passo a passo)
+- [ ] Gerador de tabela verdade
+- [ ] Treinador de Karnaugh

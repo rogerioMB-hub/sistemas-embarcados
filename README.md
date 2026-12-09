@@ -1,0 +1,67 @@
+![Sistemas Embarcados](assets/banner.png)
+
+# Sistemas Embarcados
+
+Material da disciplina de **Sistemas Embarcados** do Curso Técnico em Automação Industrial, no IFRS Campus Rio Grande.
+
+Prof. Rogério Malta Branco
+
+---
+
+## Como o curso funciona
+
+O curso começa **sem programação**. Primeiro você aprende como os sistemas digitais representam e processam informação: números, portas lógicas, memória. Só depois chegamos aos microcontroladores e ao MicroPython.
+
+Em cada aula dos Módulos 1 a 3 você encontra:
+
+| Ícone | O que é |
+|---|---|
+| 🎬 | Vídeo-aula do canal do professor |
+| 🧰 | Ferramenta pronta para praticar (página interativa, planilha ou simulação) |
+| 📝 | Exercícios |
+
+---
+
+### Dica para os vídeos 🎬
+
+No YouTube você pode pedir um **resumo do vídeo** ou fazer perguntas sobre ele (botão **"Perguntar"** / **"Resumo"**, quando disponível). Use para revisar antes de uma atividade ou para achar o trecho que explica a sua dúvida.
+
+---
+
+## Módulos
+
+### Módulo 1 — Sistemas de numeração
+
+| Aula | Tema |
+|---|---|
+| [1.1](modulo1-numeracao/aula1-1-sistema-decimal.md) | O sistema decimal e a formação de um número |
+| [1.2](modulo1-numeracao/aula1-2-bases-2-8-16.md) | As bases 2, 8 e 16 |
+| [1.3](modulo1-numeracao/aula1-3-conversao-entre-bases.md) | Conversão entre bases |
+| [1.4](modulo1-numeracao/aula1-4-qualquer-base-para-decimal.md) | De qualquer base para o decimal |
+
+### Módulo 2 — Lógica combinatória
+*Em construção.*
+
+### Módulo 3 — Lógica sequencial
+*Em construção.*
+
+### Módulo 4 — Dispositivos programáveis e MicroPython
+*Em construção.* A partir deste módulo o curso se conecta aos minicursos:
+
+| Minicurso | Tema |
+|---|---|
+| [MC01](https://rogeriomb-hub.github.io/minicurso_01-embarcados/) | GPIO, bits e lógica |
+| [MC02](https://rogeriomb-hub.github.io/minicurso_02-embarcados/) | UART |
+| [MC03](https://rogeriomb-hub.github.io/minicurso_03-embarcados/) | I2C (LCD e OLED) |
+| [MC04](https://rogeriomb-hub.github.io/minicurso_04-embarcados/) | SPI (display TFT) |
+| [MC05](https://rogeriomb-hub.github.io/minicurso_05-embarcados/) | LEDs, displays e efeitos visuais |
+| [MC06](https://rogeriomb-hub.github.io/minicurso_06-embarcados/) | ESP-NOW |
+
+---
+
+## Também neste repositório
+
+- [🧰 Ferramentas](ferramentas/) — páginas interativas para praticar
+- [📝 Exercícios](exercicios/) — listas e gabaritos
+- [📚 Biblioteca](biblioteca.md) — datasheets e documentação
+- [🎬 Playlist de Eletrônica Digital](https://www.youtube.com/playlist?list=PLlWeKm8QihiyOLJlzuuNU0RN2CWP5Ejto)
