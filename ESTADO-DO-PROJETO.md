@@ -115,7 +115,9 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 
 Tinkercad TTL: 14K8QGbMeek ✅ confirmado pelo professor.
 
-Faltam: Dúvidas #03, FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
+Dúvidas #03: vczWMybMCYU ✅ (aula 2.3).
+
+Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)
 2.1 · 2.8.c (identidades auxiliares) · 2.11.c (MK nos decodificadores) · 3.1 · 3.5 (contadores) · 4.1–4.5 · 4.8+ (ADC, PWM, interrupções, timers).

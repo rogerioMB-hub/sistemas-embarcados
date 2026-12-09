@@ -89,9 +89,10 @@ Como a coluna **S** é um OU, ela vale 1 sempre que **A·B** ou **<span class="o
 
 ---
 
-## 🎬 Vídeo
+## 🎬 Vídeos
 
-🎬 [Lógica combinatória: obtendo tabela verdade a partir de equação lógica](https://youtu.be/yRWL_Eg2ghU) — 16 min
+- 🎬 [Lógica combinatória: obtendo tabela verdade a partir de equação lógica](https://youtu.be/yRWL_Eg2ghU) — 16 min
+- 🎬 [Aula sobre dúvidas #03: de uma situação problema para a tabela verdade](https://youtu.be/vczWMybMCYU) — 13 min *(complemento: como sair de uma situação real e chegar à tabela)*
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
