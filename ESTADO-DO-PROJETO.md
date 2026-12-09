@@ -55,7 +55,9 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 3.1 o que é sequencial · 3.2 FF RS em detalhe · 3.3 RS com clock (bloco) · 3.4 JK + Preset/Clear · 3.5 mestre-escravo e borda · 3.6 T e D (+ latch) · 3.7 registradores (→ 74HC595) · 3.8 contadores/divisores + **ESP32 caixa-preta no Wokwi** (contador no 74HC595, sem mostrar código).
 Ferramenta: simulador de flip-flops com diagrama de tempo desenhado a cada clique.
 Sem limite rígido de aulas. Links dos vídeos de FFs: ✅ (VIDEOS.md). Resumos com minutos: opcionais.
-- Feito: simulador de flip-flops (testado: RS, RS com clock, JK toggle + Clear, T, D) e aulas 3.1, 3.2. RS refeito com NÃO-E + inversores (como nos vídeos do professor; proibido = Q = Q̄ = 1). Aulas 3.3 a 3.6 feitas, com trechos dos vídeos do professor. Próximo: 3.7 (registradores) e 3.8 (contadores + ESP32 caixa-preta).
+- Feito: simulador de flip-flops (testado: RS, RS com clock, JK toggle + Clear, T, D) e aulas 3.1, 3.2. RS refeito com NÃO-E + inversores (como nos vídeos do professor; proibido = Q = Q̄ = 1). Aulas 3.3 a 3.8 feitas. **Módulo 3 completo** (09/12).
+- 3.7 e 3.8 sem trechos de vídeo (professor tentando resumos de registradores, latch e D pelo Gemini).
+- Projeto Wokwi `wokwi/contador-74hc595/` (ESP32 GPIO23/18/19 → 74HC595 → 8 LEDs, conta 0–255 a cada 0,5 s). **Professor: montar no Wokwi, validar, e me passar o link** (vai para a 3.8 e assets/wokwi-links.md).
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅

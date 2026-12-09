@@ -8,4 +8,5 @@
 | [3.4](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-4-flip-flop-jk) | Flip-flop JK (com Preset e Clear) |
 | [3.5](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-5-mestre-escravo-e-borda) | Mestre-escravo e disparo por borda |
 | [3.6](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-6-flip-flops-t-e-d) | Flip-flops T e D |
-| 3.7 e 3.8 | Registradores, contadores e divisores — *em construção* |
+| [3.7](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-7-registradores) | Registradores |
+| [3.8](https://rogeriomb-hub.github.io/sistemas-embarcados/modulo3-sequencial/aula3-8-contadores-e-divisores) | Contadores e divisores de frequência |
