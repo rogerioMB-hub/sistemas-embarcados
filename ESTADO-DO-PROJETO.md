@@ -116,6 +116,14 @@ Tinkercad TTL: 14K8QGbMeek ✅ confirmado pelo professor.
 
 Dúvidas #03: vczWMybMCYU ✅ (aula 2.3).
 
+Módulo 4 — vídeo "Sistemas microcontrolados e microprocessados" (Lpu1YhLejHg, ~17 min) ✅ informado pelo professor:
+- 0:57–6:43 microprocessador: CPU, unidade de controle, registradores, ULA → **aula 4.3** (e 4.2 registradores)
+- 6:44–9:44 microcontrolador ("canivete suíço": memória, temporizadores, conversores) → **aula 4.3**
+- 9:45–12:35 barramentos de dados, endereços e controle → **aula 4.1/4.3**
+- 12:36–15:19 von Neumann × Harvard → **aula 4.1**
+- 15:20–16:54 exemplo Arduino (8 bits, Harvard) → 4.1/4.4 (comparativo)
+- Usar links com `?t=` (ex.: https://youtu.be/Lpu1YhLejHg?t=756 para Harvard).
+
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
 ## A produzir (sem vídeo)
