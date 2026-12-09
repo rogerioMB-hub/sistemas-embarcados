@@ -2,7 +2,7 @@
 
 > Leia este arquivo ao retomar o trabalho.
 
-**Última atualização:** 09/12/2026
+**Última atualização:** 09/12/2026 (tarde)
 
 ## Feito
 - Esboço v2 aprovado (4 módulos, ferramentas fechadas nos Módulos 1 a 3, vídeos do canal mapeados).
@@ -13,12 +13,35 @@
 - [x] IDs dos vídeos do Módulo 1 aplicados.
 - [x] Aula 1.2: vídeos mantidos inteiros (nota: 2#6 foca no binário a partir de 1:40).
 - [ ] Validar a ferramenta `ferramentas/conversor-bases.html`.
-- [ ] Banner (`assets/banner.png`).
+- [ ] Banner (`assets/banner.png`) — o README referencia e a imagem ainda não existe (aparece quebrada).
 - [ ] Criar o repositório no GitHub e confirmar o nome (`sistemas-embarcados`?).
 - [ ] Lista de exercícios do Módulo 1 com gabarito.
 
-## Próximo
-Módulo 2 — Lógica combinatória.
+## Módulo 2 — esboço aprovado (09/12/2026)
+
+| Aula | Tema | Prática |
+|---|---|---|
+| 2.1 | O que é lógica combinatória | — |
+| 2.2 | Portas E, OU, NÃO (TV, símbolo, equivalente elétrico, operadores) | simulador de portas |
+| 2.3 | Equação → TV (TV serve para qualquer circuito) | Gerador de TV |
+| 2.4 | Circuito ↔ equação | Logic Circuit / simulador |
+| 2.5 | TV → equação (soma de produtos) | Gerador de TV (inverso) |
+| 2.5-extra | Simulando: Logic Circuit e Tinkercad TTL | Tinkercad |
+| 2.6 | Postulados | Gerador de TV |
+| 2.7 | Propriedades e identidades auxiliares (De Morgan) | Gerador de TV |
+| 2.8 | Simplificação: postulados reduzem, propriedades organizam | Gerador de TV |
+| 2.9 | Códigos (BCD, Gray, Excesso-3 — a confirmar) | — |
+| 2.10 | Decodificadores (2→4, BCD→7seg, 74xx138), sem simplificar | 7 segmentos |
+| 2.11 | Karnaugh 1: construção e transferência da TV | Treinador de Karnaugh |
+| 2.12 | Karnaugh 2: agrupamentos e continuidades | Treinador |
+| 2.13 | Karnaugh 3: do grupo para o termo + exercícios | Treinador |
+| 2.14 | Karnaugh nos decodificadores (BCD→7seg simplificado) | Treinador |
+
+Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprovação) → 2.1, 2.3–2.8 → Treinador → 2.9–2.14.
+
+## Novas diretrizes (09/12/2026)
+- Acessibilidade TDAH/TEA (DUA), desenhos SVG, animações controladas pelo aluno, referências verificadas — ver GUIA-CONSTRUCAO.
+- Módulo 1 foi feito antes dessas diretrizes: **adaptar depois** que a aula piloto 2.2 for aprovada (tempo/roteiro, desenhos, degraus nos exercícios, 📚 Para saber mais).
 
 ## Mapeamento dos vídeos (playlist de Eletrônica Digital)
 

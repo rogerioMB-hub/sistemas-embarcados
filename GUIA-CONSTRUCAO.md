@@ -9,10 +9,49 @@ Convenções do repositório da disciplina. Leia antes de produzir material novo
 - **Módulo 4 (aula 4.5):** "abrindo a caixa". O primeiro código lido é o do contador da aula 3.5, que o aluno já conhece pelo comportamento.
 - Depois: modificar um número, depois uma linha, depois escrever.
 
+## Acessibilidade: estudantes com TDAH e TEA
+
+A turma tem estudantes com TDAH e TEA. O material segue o **Desenho Universal para a Aprendizagem (DUA)** — ver `REFERENCIAS.md` (Sebastián-Heredero, RBEE, 2020) — que pede três coisas: **várias formas de representar** o conteúdo, **várias formas de o aluno responder** e **várias formas de engajar**. Na prática:
+
+**Previsibilidade (estrutura sempre igual)**
+- Toda aula tem as mesmas seções, na mesma ordem, com os mesmos ícones (🎯 💡 🎬 ✏️ 🧰 📝 📌).
+- Logo abaixo do título: **⏱️ tempo estimado** e **📋 roteiro** (lista curta das etapas da aula), para o aluno saber o que vem.
+- Um conceito por aula. Novidade só aparece dentro de algo já conhecido.
+
+**Texto enxuto**
+- Frases curtas e diretas. Sem ironia, metáforas ambíguas ou "pegadinhas" (o aluno com TEA tende a ler literalmente).
+- Parágrafos de no máximo 3–4 linhas. Termos novos em **negrito** na primeira vez, sempre com definição.
+- Destaques em caixas (`>`) só para o que é essencial — se tudo é destaque, nada é.
+
+**Representação visual (desenhos)**
+- Todo conceito central tem um **desenho** (SVG próprio, desenhado para o curso) além do texto.
+- Toda imagem tem **texto alternativo** descrevendo o que mostra.
+- Cores nunca são a única forma de informação (usar também rótulo, forma ou posição). Contraste alto.
+
+**Animações**
+- Preferir **passo a passo controlado pelo aluno** (botões "◀ anterior / próximo ▶") em páginas HTML, em vez de GIF em loop.
+- Se usar GIF: ele **para sozinho em até 5 s** ou fica numa página própria; e ao lado dele vai a **sequência de quadros estáticos** (WCAG 2.2.2 — ver `REFERENCIAS.md`).
+- Nada pisca. Respeitar `prefers-reduced-motion` nas páginas HTML.
+
+**Várias formas de responder**
+- Exercícios mistos: calcular, completar tabela, desenhar, escolher, explicar com as próprias palavras.
+- Exercícios em **degraus** (do mais simples ao mais difícil), com a indicação 🟢 🟡 🔴.
+- Ferramentas 🧰 servem para **conferir** a resposta, dando retorno imediato.
+
+## Referências e fontes
+
+- Preferência: **livros-texto** (Idoeta & Capuano; Tocci) e **artigos** (SciELO, IEEE, periódicos da CAPES, materiais do MEC) — antes de sites.
+- Só citar o que foi **efetivamente consultado** e teve os dados verificados.
+- O texto das aulas é **escrito com palavras próprias**; citação direta só curta e entre aspas, com a fonte.
+- Cada aula termina com uma seção **📚 Para saber mais**, com as referências usadas.
+- Lista geral em `REFERENCIAS.md`.
+
 ## Estrutura das aulas
 
 ### Módulos 1 a 3 (teoria)
-Front matter Jekyll → **Objetivos** → **Conceito** → 🎬 **Vídeo** → **Exemplo resolvido** → 🧰 **Pratique** → 📝 **Exercícios** → **Resumo** → navegação ← →
+Front matter Jekyll → ⏱️ tempo + 📋 roteiro → 🎯 **Objetivos** → 💡 **Conceito** (com desenhos) → 🎬 **Vídeo** → ✏️ **Exemplo resolvido** → 🧰 **Pratique** → 📝 **Exercícios** (🟢🟡🔴) → 📌 **Resumo** → 📚 **Para saber mais** → navegação ← →
+
+Desenhos da aula ficam em `assets/img/moduloN/` (SVG).
 
 ### Módulo 4 (prática)
 Mesma estrutura dos minicursos: Objetivos → Conceito → Circuito → `diagram.json` → Código → Experimento → Desafio → Resumo → navegação.
