@@ -53,6 +53,13 @@ Nome dos arquivos de aula: `aulaM-N-tema.md` (ex.: `aula1-3-conversao-entre-base
 - Tema Cayman. Links da tabela do `index.md` são **absolutos**: `https://rogeriomb-hub.github.io/sistemas-embarcados/...`
 - No `README.md` os links são relativos (o GitHub resolve).
 
+## Sincronização (repositório ↔ pasta do Mac)
+
+- Existem duas cópias: o repositório no GitHub e a pasta `Embedded Systems/sistemas-embarcados` no iCloud do professor.
+- **Antes de editar:** comparar as duas e trabalhar sobre a mais nova.
+- **Em caso de dúvida ou divergência: o repositório é a referência.**
+- **Depois de cada entrega:** atualizar o repositório e a pasta do Mac.
+
 ## Publicação
 
 - Fluxo por PR: Claude cria branch, faz commits e abre PR; o professor revisa e faz o merge.
