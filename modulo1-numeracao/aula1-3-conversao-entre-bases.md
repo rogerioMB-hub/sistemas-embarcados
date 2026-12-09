@@ -5,6 +5,12 @@ title: "1.3 — Conversão entre bases"
 
 # 1.3 — Conversão entre bases
 
+> ⏱️ **Tempo estimado:** 40 minutos (pode ser dividida em duas sessões: divisões sucessivas / atalho por agrupamento)
+>
+> 📋 **Roteiro:** 1. Objetivos → 2. Divisões sucessivas (base 2, 8, 16, n) → 3. Atalho: agrupamento de bits → 4. Vídeos → 5. Pratique → 6. Exercícios → 7. Resumo
+
+---
+
 ## 🎯 Objetivos
 
 Ao final desta aula você será capaz de:
@@ -45,6 +51,8 @@ Converter **45₁₀** para binário:
 Lendo de baixo para cima: **45₁₀ = 101101₂**
 
 > Em binário o resto só pode ser 0 ou 1, ou seja: número par → resto 0; ímpar → resto 1.
+
+![Divisões sucessivas de 45 por 2, com os restos 1, 0, 1, 1, 0, 1 e uma seta indicando a leitura de baixo para cima: 101101](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo1/divisoes-sucessivas.svg)
 
 ### Base 8
 
@@ -99,6 +107,8 @@ Binário → octal (grupos de 3)        Binário → hexa (grupos de 4)
    5   5     →  55₈                     2    D    →  2D₁₆
 ```
 
+![101101 separado em grupos de 3 bits vira 55 em octal; completado como 00101101 e separado em grupos de 4 bits vira 2D em hexadecimal](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo1/agrupamento-bits.svg)
+
 O caminho inverso também funciona: troque cada algarismo octal por 3 bits, ou cada algarismo hexa por 4 bits.
 
 ```
@@ -126,6 +136,8 @@ O caminho inverso também funciona: troque cada algarismo octal por 3 bits, ou c
 - 🎬 [Sistemas de numeração (4#6): conversão rápida entre sistemas binário-hexadecimal e binário-octal](https://youtu.be/7lIRMD2Q-to) — 13 min
 - 🎬 [Sistemas de numeração (6#6): uso de planilhas para converter do sistema decimal para base qualquer](https://youtu.be/7BJs387XZ2o) — 11 min
 
+💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
+
 ---
 
 ## 🧰 Pratique
@@ -138,11 +150,19 @@ No [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados
 
 ## 📝 Exercícios
 
+🟢 **Para começar**
+
 1. Converta para binário: **a)** 13 **b)** 64 **c)** 100 **d)** 255
 2. Converta para octal: **a)** 30 **b)** 100 **c)** 511
+
+🟡 **Aplicando**
+
 3. Converta para hexadecimal: **a)** 31 **b)** 200 **c)** 255
 4. Converta 50₁₀ para a base 5.
 5. Agrupando bits, converta 11010110₂ para octal e para hexadecimal.
+
+🔴 **Desafio**
+
 6. Converta para binário: **a)** A7₁₆ **b)** 63₈
 7. Por que 255₁₀ fica tão "redondo" em binário e em hexa?
 
@@ -153,6 +173,17 @@ No [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarcados
 - **Decimal → base n:** divisões sucessivas por n; restos lidos de **baixo para cima**.
 - Restos de 10 a 15 na base 16 viram **A a F**.
 - **Binário ↔ octal:** grupos de **3 bits**. **Binário ↔ hexa:** grupos de **4 bits**, sempre a partir da direita.
+
+---
+
+## 📚 Para saber mais
+
+Leituras recomendadas (procure o capítulo sobre **sistemas de numeração**):
+
+- IDOETA, Ivan V.; CAPUANO, Francisco G. **Elementos de eletrônica digital**. São Paulo: Érica.
+- TOCCI, Ronald J.; WIDMER, Neal S.; MOSS, Gregory L. **Sistemas digitais: princípios e aplicações**. Pearson.
+
+Referências completas em [REFERENCIAS.md](https://github.com/rogerioMB-hub/sistemas-embarcados/blob/main/REFERENCIAS.md).
 
 ---
 

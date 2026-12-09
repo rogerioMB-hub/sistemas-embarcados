@@ -42,14 +42,17 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 ## Feito em 09/12 (tarde)
 - 🧰 Gerador de tabela verdade (testado: 407 expressões aleatórias + ida e volta tabela→equação, 0 falhas) — **validar**.
 - 🧰 Simulador de portas E/OU/NÃO (chaves, lâmpada, símbolo, TV) — **validar**.
-- Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aguardando aprovação** antes das demais.
+- Aula piloto 2.2 no novo padrão + 2 desenhos SVG — **aprovada** (formato).
+
+## Próximo
+Módulo 2: aula 2.1, depois 2.3 a 2.8.
 - Wokwi no Módulo 2: **em aberto** — não verificado se um projeto só com portas lógicas roda sem placa/aba de código. A aula 2.2 usa o simulador próprio; decisão com o professor.
 - Barras de negação nas aulas: usar `<span class="ov">…</span>` (CSS em `assets/css/style.scss`). Aparece no site (Pages); na visualização do GitHub a barra não aparece.
 
 ## Decisões do professor (09/12, 15:39)
 - Animações: passo a passo controlado pelo aluno; GIF só parando em até 5 s, com quadros estáticos ao lado. ✅
 - Wokwi no Módulo 2: seguir com o simulador próprio. ✅
-- Adaptar o Módulo 1 ao novo padrão. ✅ (próxima tarefa)
+- Adaptar o Módulo 1 ao novo padrão. ✅ feito: tempo/roteiro, 5 desenhos SVG, exercícios em degraus, 📚 Para saber mais, dica do resumo no YouTube.
 - Professor vai procurar: IDs dos vídeos Dúvidas #03 e Tinkercad; edições dos livros na biblioteca.
 
 ## Novas diretrizes (09/12/2026)

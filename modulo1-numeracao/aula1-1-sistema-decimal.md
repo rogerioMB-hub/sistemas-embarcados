@@ -5,6 +5,12 @@ title: "1.1 — O sistema decimal e a formação de um número"
 
 # 1.1 — O sistema decimal e a formação de um número
 
+> ⏱️ **Tempo estimado:** 25 a 30 minutos
+>
+> 📋 **Roteiro:** 1. Objetivos → 2. Símbolos e base → 3. Posição e peso → 4. Forma polinomial → 5. Vídeo → 6. Exemplo → 7. Pratique → 8. Exercícios → 9. Resumo
+
+---
+
 ## 🎯 Objetivos
 
 Ao final desta aula você será capaz de:
@@ -46,6 +52,8 @@ Cada posição tem um **peso**, que é uma potência da base:
 
 As posições são contadas **da direita para a esquerda, começando em zero**.
 
+![O número 3752 em quatro caixas: cada algarismo multiplicado pelo peso da sua posição (1000, 100, 10 e 1) dá 3000, 700, 50 e 2, que somados resultam 3752](https://rogeriomb-hub.github.io/sistemas-embarcados/assets/img/modulo1/pesos-decimal.svg)
+
 ### A forma polinomial
 
 Juntando tudo:
@@ -62,6 +70,8 @@ Essa escrita é chamada de **forma polinomial** (ou expansão posicional). Guard
 ## 🎬 Vídeo
 
 🎬 [Sistemas de numeração (1#6): o sistema decimal e formação de numerais](https://youtu.be/71VUgjdIS8U) — 8 min
+
+💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
 ---
 
@@ -90,10 +100,18 @@ Abra o [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarc
 
 ## 📝 Exercícios
 
+🟢 **Para começar**
+
 1. Quantos símbolos tem o sistema decimal? Por que ele se chama "base 10"?
 2. No número 8 205, qual é o **peso** da posição do algarismo 2? Quanto ele **vale**?
+
+🟡 **Aplicando**
+
 3. Escreva na forma polinomial: **a)** 507 **b)** 6 030 **c)** 91 284
 4. Que número é este? `2·10³ + 0·10² + 4·10¹ + 9·10⁰`
+
+🔴 **Desafio**
+
 5. Por que o zero é importante, mesmo sem acrescentar nada à soma?
 
 ---
@@ -104,6 +122,17 @@ Abra o [🧰 Conversor de bases](https://rogeriomb-hub.github.io/sistemas-embarc
 - Cada **posição** tem um **peso** = base elevada ao número da posição.
 - Posições contadas da direita para a esquerda, a partir de **zero**.
 - Todo número pode ser escrito como **soma de algarismo × peso** (forma polinomial).
+
+---
+
+## 📚 Para saber mais
+
+Leituras recomendadas (procure o capítulo sobre **sistemas de numeração**):
+
+- IDOETA, Ivan V.; CAPUANO, Francisco G. **Elementos de eletrônica digital**. São Paulo: Érica.
+- TOCCI, Ronald J.; WIDMER, Neal S.; MOSS, Gregory L. **Sistemas digitais: princípios e aplicações**. Pearson.
+
+Referências completas em [REFERENCIAS.md](https://github.com/rogerioMB-hub/sistemas-embarcados/blob/main/REFERENCIAS.md).
 
 ---
 
