@@ -25,7 +25,7 @@ Ao final desta aula você será capaz de:
 
 ### O que é um código
 
-Um **código** é uma **regra combinada** para representar informações com bits. O binário puro (Módulo 1) é um código. Mas existem outros, cada um com uma vantagem.
+Um **código** é uma **regra combinada** para representar informações com bits. O **código Morse**, com seus pontos e traços, é um exemplo antigo. O binário puro (Módulo 1) também é um código. Mas existem outros, cada um com uma vantagem.
 
 ### BCD 8421
 
@@ -49,7 +49,7 @@ Cada algarismo é escrito como **o seu BCD + 3**.
 
 Exemplo: o algarismo 5 → 5 + 3 = 8 → **1000**.
 
-**Vantagem:** facilita alguns circuitos de soma e subtração decimal.
+**Vantagem:** é um código **autocomplementar** — trocando todos os bits de um algarismo, obtém-se o código de 9 menos ele (por exemplo, 2 = 0101 → invertendo: 1010 = 7). Isso facilita a **subtração** decimal.
 
 ### Código Gray
 
@@ -95,7 +95,14 @@ Cada saída é **uma porta OU**. A tecla T0 não aparece em nenhuma equação: c
 
 ## 🎬 Vídeo
 
-🎬 [Lógica combinatória: códigos (parte I)](https://youtu.be/LbjFctXXovI) — 20 min
+🎬 Lógica combinatória: códigos (parte I) — trechos desta aula:
+
+- [1:23 — o que é um código (exemplo do código Morse)](https://youtu.be/LbjFctXXovI?t=83)
+- [4:41 — código BCD](https://youtu.be/LbjFctXXovI?t=281)
+- [7:13 — código Excesso-3](https://youtu.be/LbjFctXXovI?t=433)
+- [10:27 — código Gray](https://youtu.be/LbjFctXXovI?t=627)
+
+*(O trecho de 14:00 em diante, sobre o display de 7 segmentos, é usado na aula 2.10.)*
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

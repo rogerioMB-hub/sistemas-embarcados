@@ -93,6 +93,7 @@ a = <span class="ov">A</span>·<span class="ov">B</span>·<span class="ov">C</sp
 
 ## 🎬 Vídeos
 
+- 🎬 [Códigos (parte I) — 14:00: o código de 7 segmentos e o display de catodo comum](https://youtu.be/LbjFctXXovI?t=840)
 - 🎬 [Lógica combinatória: códigos (parte II - decodificadores)](https://youtu.be/W1AtIoAacjA) — 20 min
 - 🎬 [Lógica combinatória: códigos (parte III - decodificadores) - 74xx138](https://youtu.be/a2Wh_rh0D7Y) — 7 min
 

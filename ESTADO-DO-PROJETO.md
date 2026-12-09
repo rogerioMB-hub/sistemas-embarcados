@@ -47,7 +47,7 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 ## Próximo
 - **Módulo 2 completo** (2.1–2.14 + 2.5 extra) em 09/12. Professor revisar.
 - Treinador de Karnaugh testado: solução mínima conferida contra busca exaustiva em 120 mapas aleatórios (com X), 0 divergências. **Validar.**
-- Códigos escolhidos na 2.9: BCD 8421, Excesso-3, Gray; codificador teclado → BCD.
+- Códigos da 2.9 conferidos com o vídeo Códigos I (BCD, Excesso-3, Gray; 7 segmentos na 2.10). ✅
 - Seguir: esboço do Módulo 3 (lógica sequencial).
 
 ## Decisões do professor (09/12, 15:39)
@@ -129,6 +129,8 @@ Karnaugh parte I (9utSVAJsyQs): trechos aplicados nas aulas 2.11 (01:23, 06:35, 
 Karnaugh parte II (O8ci61EfWEI): trechos na 2.13 (0:24, 1:43, 3:22, 5:11). O vídeo usa AB nas linhas e C nas colunas no mapa de 3 variáveis → nota na 2.11 e na 2.13. Termos "laço" e "empréstimo" incluídos como sinônimos na 2.12.
 
 Teoremas (8mZhkvgO23w): 2.6 → 0:26–8:20; 2.7 → 8:24–12:50 e 13:46; 2.8 → 13:46–fim. ✅
+
+Códigos I (LbjFctXXovI): 2.9 → 1:23, 4:41, 7:13, 10:27; 2.10 → 14:00. ✅
 
 Faltam: FFs JK, Master/Slave, FFs T e D, FF D intro, Latch, Registradores de deslocamento, 74HC595, Provas 2022, Memórias.
 
