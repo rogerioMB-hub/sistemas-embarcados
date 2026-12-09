@@ -7,7 +7,7 @@ title: "3.1 — O que é lógica sequencial"
 
 > ⏱️ **Tempo estimado:** 20 minutos
 >
-> 📋 **Roteiro:** 1. Objetivos → 2. Um circuito que lembra → 3. Estado → 4. Realimentação → 5. Clock → 6. O caminho do módulo → 7. Exercícios → 8. Resumo
+> 📋 **Roteiro:** 1. Objetivos → 2. Um circuito que lembra → 3. Estado → 4. Realimentação → 5. Clock → 6. O caminho do módulo → 7. Vídeo → 8. Exemplo → 9. Exercícios → 10. Resumo
 
 ---
 
@@ -64,6 +64,14 @@ Os flip-flops com clock só **mudam de estado no momento que o clock manda**. En
 | 3.8 | contadores | flip-flops que contam |
 
 Cada flip-flop é construído **a partir do anterior**, como um bloco que vai ganhando peças em volta.
+
+---
+
+## 🎬 Vídeo
+
+🎬 [Lógica sequencial: o flip-flop RS — 1:12: combinacional × sequencial](https://youtu.be/PJ0CZQNGN-g?t=72) (até 2:08)
+
+💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
 ---
 

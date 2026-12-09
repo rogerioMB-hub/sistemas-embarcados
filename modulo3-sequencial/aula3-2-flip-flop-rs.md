@@ -85,7 +85,11 @@ No símbolo, o flip-flop vira um **retângulo** com as entradas S e R à esquerd
 
 ## 🎬 Vídeo
 
-🎬 [Lógica sequencial: o flip-flop RS](https://youtu.be/PJ0CZQNGN-g) — 18 min
+🎬 Lógica sequencial: o flip-flop RS — trechos:
+
+- [3:31 — análise dos estados, porta por porta](https://youtu.be/PJ0CZQNGN-g?t=211) (até 13:04)
+- [13:35 — a tabela resumida: memória, reseta, seta e proibido](https://youtu.be/PJ0CZQNGN-g?t=815) (até 15:34)
+- [16:41 — para que serve: base de registradores, memórias e do JK](https://youtu.be/PJ0CZQNGN-g?t=1001)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 
