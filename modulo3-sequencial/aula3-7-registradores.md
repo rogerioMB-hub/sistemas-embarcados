@@ -58,6 +58,15 @@ Registrador começa zerado. Enviamos o número **1011**, começando pelo bit da 
 
 Depois de **4 bordas**, o número inteiro está dentro do registrador. Lendo de Q3 para Q0: **1 0 1 1**. ✔️
 
+### As quatro formas de entrar e sair
+
+| Entrada → saída | Como funciona | Uso típico |
+|---|---|---|
+| **Série → paralelo** | bits entram um a um; saem todos juntos | expandir saídas (74HC595) |
+| **Paralelo → paralelo** | entram todos juntos; saem todos juntos | guardar um número (CIs 74273, 74373) |
+| **Paralelo → série** | entram todos juntos; saem um a um | ler muitas entradas com poucos fios |
+| **Série → série** | entram e saem um a um | atrasar um sinal |
+
 ### Série e paralelo
 
 O registrador de deslocamento permite **trocar a forma** de transmitir:
@@ -81,8 +90,16 @@ Por causa da trava, os LEDs ligados nas saídas **não piscam** enquanto os bits
 
 ## 🎬 Vídeos
 
-- 🎬 [Lógica sequencial: registradores de deslocamento](https://youtu.be/A7F25KTV-z0) — 19 min
-- 🎬 [Lógica sequencial: estruturas trava (latch)](https://youtu.be/RyOLviizcdg) — 13 min *(complemento: a "trava" do 74HC595)*
+- 🎬 Registradores de deslocamento (19 min) — trechos:
+  - [1:40 — como os dados entram e andam](https://youtu.be/A7F25KTV-z0?t=100)
+  - [2:17 — série → paralelo](https://youtu.be/A7F25KTV-z0?t=137)
+  - [4:31 — exemplo passo a passo: a ordem dos bits](https://youtu.be/A7F25KTV-z0?t=271)
+  - [6:57 — paralelo → paralelo](https://youtu.be/A7F25KTV-z0?t=417)
+  - [7:42 — paralelo → série](https://youtu.be/A7F25KTV-z0?t=462)
+  - [12:35 — série → série](https://youtu.be/A7F25KTV-z0?t=755)
+- 🎬 Estruturas trava (latch) (13 min) — trechos:
+  - [1:21 — o CI 74273: oito flip-flops D em paralelo](https://youtu.be/RyOLviizcdg?t=81)
+  - [4:01 — saída tri-state e o CI 74373](https://youtu.be/RyOLviizcdg?t=241)
 - 🎬 [Registrador de deslocamento 74HC595: teoria de funcionamento e aplicação com Arduino](https://youtu.be/hJx7iNvL83A) — 25 min
 
 > ⚠️ O vídeo do 74HC595 usa Arduino (linguagem C). Assista **só a parte de teoria** (pinos e funcionamento) — a parte de programação não faz parte deste curso.

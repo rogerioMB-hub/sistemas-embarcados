@@ -64,6 +64,10 @@ O flip-flop D é uma **célula de memória de 1 bit**: o clock diz **quando** gu
 - Vários D lado a lado = um **registrador** (aula 3.7).
 - Milhões deles = parte da **memória** de um microcontrolador (Módulo 4).
 
+### Na prática: o CI 7474
+
+O **7474** traz **dois flip-flops D** num só chip, cada um com clock e com **Preset** e **Clear** — que, como no JK, têm **prioridade** sobre o clock e sobre o D.
+
 ### E o latch?
 
 Existe uma versão do D que responde por **nível** (enquanto o clock está em 1, Q acompanha D). Ela se chama **latch** (trava). O vídeo de estruturas trava mostra como ela é usada para **segurar** um valor.
@@ -77,8 +81,12 @@ Existe uma versão do D que responde por **nível** (enquanto o clock está em 1
   - [3:11 — o divisor de frequência por 2](https://youtu.be/7krshjt_24g?t=191)
   - [4:28 — flip-flop D: J e K opostos](https://youtu.be/7krshjt_24g?t=268)
   - [8:12 — memória de 1 bit e registradores](https://youtu.be/7krshjt_24g?t=492)
-- 🎬 [Lógica sequencial: flip-flop tipo D – breve introdução](https://youtu.be/vZQWCGPgz3s) — 8 min
-- 🎬 [Lógica sequencial: estruturas trava (latch)](https://youtu.be/RyOLviizcdg) — 13 min *(complemento)*
+- 🎬 Flip-flop tipo D – breve introdução (8 min) — trechos:
+  - [0:55 — D ligado ao J e invertido no K](https://youtu.be/vZQWCGPgz3s?t=55)
+  - [1:40 — o CI 7474: dois flip-flops D com Preset e Clear](https://youtu.be/vZQWCGPgz3s?t=100)
+- 🎬 Estruturas trava (latch) (13 min) — trechos *(complemento)*:
+  - [0:24 — relembrando o flip-flop D](https://youtu.be/RyOLviizcdg?t=24)
+  - [7:19 — exemplo prático: jogo de reflexos que "trava" quem apertou primeiro](https://youtu.be/RyOLviizcdg?t=439)
 
 💡 Dica: no YouTube você pode pedir um **resumo** do vídeo ou fazer perguntas sobre ele, quando o recurso estiver disponível.
 

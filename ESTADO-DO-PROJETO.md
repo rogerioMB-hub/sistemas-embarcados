@@ -7,7 +7,7 @@
 ## ▶ Retomar aqui (10/12)
 1. Esboço do **Módulo 4 — Por dentro do microcontrolador** (sem código; vídeos já mapeados em VIDEOS.md).
 2. Depois: Módulo 5 = migração do **MC01** (ler os repositórios `rogerioMB-hub/minicurso_0X-embarcados` direto pelo GitHub).
-3. Pendências com o professor: carga horária (núcleo × aprofundamento); link do projeto Wokwi da 3.8; resumos dos vídeos de registradores, latch e FF D; validar as 4 ferramentas 🧰.
+3. Pendências com o professor: carga horária (núcleo × aprofundamento); link do projeto Wokwi da 3.8; validar as 4 ferramentas 🧰.
 4. Ordem de módulos proposta: 4 µC por dentro · 5 primeiros programas (MC01) · 6 periféricos internos (novo) · 7 saídas visuais (MC05) · 8 UART (MC02) · 9 I2C/SPI (MC03, MC04) · 10 ESP-NOW (MC06).
 
 ## Feito
@@ -62,7 +62,7 @@ Ordem de produção: Gerador de TV → aula piloto 2.2 (novo padrão, para aprov
 Ferramenta: simulador de flip-flops com diagrama de tempo desenhado a cada clique.
 Sem limite rígido de aulas. Links dos vídeos de FFs: ✅ (VIDEOS.md). Resumos com minutos: opcionais.
 - Feito: simulador de flip-flops (testado: RS, RS com clock, JK toggle + Clear, T, D) e aulas 3.1, 3.2. RS refeito com NÃO-E + inversores (como nos vídeos do professor; proibido = Q = Q̄ = 1). Aulas 3.3 a 3.8 feitas. **Módulo 3 completo** (09/12).
-- 3.7 e 3.8 sem trechos de vídeo (professor tentando resumos de registradores, latch e D pelo Gemini).
+- Trechos dos vídeos D, latch e registradores aplicados em 3.6 e 3.7 (+ 7474, 74273/373 e as 4 formas de registrador). ✅
 - Projeto Wokwi `wokwi/contador-74hc595/` (ESP32 GPIO23/18/19 → 74HC595 → 8 LEDs, conta 0–255 a cada 0,5 s). **Professor: montar no Wokwi, validar, e me passar o link** (vai para a 3.8 e assets/wokwi-links.md).
 
 ## Decisões do professor (09/12, 15:39)
